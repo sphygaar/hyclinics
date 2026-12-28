@@ -2,6 +2,8 @@ import HomeMobile from "@/components/mobile/pages/HomeMobile";
 import Link from "next/link";
 import { Icon } from "@/components/Icons";
 import { NavPill } from "@/components/SiteNav";
+import { BusinessProfileScreen, DentalSeoScreen, WebsiteScreen } from "@/components/ServiceScreens";
+import ContactForm from "@/components/ContactForm";
 import ServiceFaq from "@/components/ServiceFaq";
 import LocalVisibilityAnimation from "@/components/motion/LocalVisibilityAnimation";
 import PatientQuestionMotion from "@/components/motion/PatientQuestionMotion";
@@ -20,8 +22,6 @@ const imgImage1 = "/assets/452614ad1a44ef1d.png";
 const imgImage2 = "/assets/3c0b1ab3b6212a15.png";
 const imgContainer = "/assets/b3c68184a96f0607.png";
 const imgContainer1 = "/assets/b98696036a49dd00.png";
-const imgImageDentalClinicPracticePhoto = "/assets/f6c1b5d4463c0fd6.png";
-const imgImageAPatientAtADentalPractice = "/assets/b6a5660efbe3b81b.png";
 const imgContainer2 = "/assets/5155b09e4abbdcc7.png";
 const imgImageADentalProfessionalWithAPatientInAClinic = "/assets/ead42df52bed6498.png";
 const imgHyClinicsHome = "/assets/54a05553b49a26cd.svg";
@@ -89,26 +89,6 @@ function Button({
       {isSecondaryAndDefault && <p className="[word-break:break-word] font-inter font-medium leading-[normal] not-italic relative shrink-0 text-[15px] text-[color:var(--hyclinics-white,white)] whitespace-nowrap" data-node-id="64:3072">
           {label}
         </p>}
-    </div>;
-}
-type FormTextFieldProps = {
-  className?: string;
-  field?: string;
-  hint?: string;
-};
-function FormTextField({
-  className,
-  field = "Practice name",
-  hint = "Enter your practice name"
-}: FormTextFieldProps) {
-  return <div className={className || "h-[84px] relative w-[440px]"} data-node-id="1:26" data-name="Form / Text field">
-      <p className="[word-break:break-word] absolute font-inter font-medium leading-[21px] left-0 not-italic text-[16px] text-[color:var(--white,white)] top-0 tracking-[-1%] whitespace-nowrap" data-node-id="1:27">
-        {field}
-      </p>
-      <div className="absolute bg-[var(--surface,#23342c)] border border-[#53685e] border-solid h-[50px] left-0 right-0 rounded-[10px] top-[31px]" data-node-id="1:28" data-name="Input surface" />
-      <p className="[word-break:break-word] absolute font-inter font-medium leading-[21px] left-[16px] not-italic text-[16px] text-[color:var(--muted,#d1ded5)] top-[45px] tracking-[-1%] whitespace-nowrap" data-node-id="1:29">
-        {hint}
-      </p>
     </div>;
 }
 function Homepage() {
@@ -446,7 +426,7 @@ function Homepage() {
           <div className="content-stretch flex flex-col gap-[26px] items-start relative shrink-0 w-full" data-node-id="554:11552" data-name="Header">
             <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="554:11553" data-name="Paragraph">
               <p className="[word-break:break-word] font-inter font-bold leading-[18px] not-italic relative shrink-0 text-[24px] text-[color:var(--seafoam,#5eaf8e)] tracking-[1.05px] uppercase whitespace-nowrap" data-node-id="554:11554">
-                What we deliver in 3 months
+                What we work to deliver in 3 months
               </p>
             </div>
             <div className="content-stretch flex flex-col h-[58px] items-start pt-[7px] relative shrink-0 w-[1249px]" data-node-id="554:11555" data-name="Heading 1">
@@ -457,7 +437,7 @@ function Homepage() {
           </div>
           <div className="border border-[#d9e9df] border-solid content-stretch flex items-center pb-[30px] pl-[var(--spacing-8,32px)] pr-[30px] pt-[31px] relative rounded-[26px] shrink-0 w-[1249px]" data-node-id="554:11557" style={{
             backgroundImage: "url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 1249 280' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(5.6339 -20.261 -90.38 -7.3585 568.59 202.61)'><stop stop-color='rgba(51,120,92,1)' offset='0.02'/><stop stop-color='rgba(87,147,111,1)' offset='0.43'/><stop stop-color='rgba(119,180,164,1)' offset='0.77'/><stop stop-color='rgba(158,199,188,1)' offset='0.88002'/><stop stop-color='rgba(196,217,212,1)' offset='0.99003'/></radialGradient></defs></svg>\")"
-          }} data-name="Section - What we deliver in 3 months">
+          }} data-name="Section - What we work to deliver in 3 months">
             <div className="content-stretch flex flex-col items-start relative shrink-0 w-[1186px]" data-node-id="554:11558">
               <div className="content-stretch flex gap-[40px] items-center justify-center relative shrink-0" data-node-id="554:11559" data-name="Container">
                 <div className="bg-[var(--color-action-secondary-hover-bg,white)] border border-[#e5eee8] border-solid content-stretch drop-shadow-[0px_4px_7px_#294b3912] flex flex-col items-start min-h-[216px] p-[10px] relative rounded-[17px] shrink-0 w-[267px]" data-node-id="554:11560" data-name="Article">
@@ -935,130 +915,7 @@ function Homepage() {
                 </div>
               </div>
             </div>
-            <div data-service-screen aria-hidden="true" className="bg-[#fbfdfb] border border-[#c9dbd1] border-solid content-stretch flex flex-col h-[537px] items-start overflow-clip relative rounded-[14px] shrink-0 w-[755px]" data-node-id="554:11759" data-name="Dental SEO browser visual">
-              <div className="bg-[#e3eee7] border-[#dce8e0] border-b border-solid content-stretch flex h-[43px] items-center justify-between px-[15px] relative shrink-0 w-full" data-node-id="554:11760" data-name="Container">
-                <div className="bg-[#f5faf6] content-stretch flex flex-col items-start px-[13px] py-[5px] relative rounded-[5px] shrink-0" data-node-id="554:11761" data-name="Text">
-                  <p className="[word-break:break-word] font-inter font-normal leading-[normal] not-italic relative shrink-0 text-[#31473c] text-[13px] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap" data-node-id="554:11762">
-                    Your practice
-                  </p>
-                </div>
-                <div className="content-stretch flex flex-col items-start relative shrink-0" data-node-id="554:11763" data-name="Text">
-                  <p className="[word-break:break-word] font-inter font-normal leading-[normal] not-italic relative shrink-0 text-[#31473c] text-[17px] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-pre" data-node-id="554:11764"><Icon name="minus" className="mr-[0.5em] inline-block h-[1em] w-[1em] align-[-0.14em]" /><Icon name="square" className="mr-[0.5em] inline-block h-[1em] w-[1em] align-[-0.14em]" /><Icon name="x" className="mr-[0.5em] inline-block h-[1em] w-[1em] align-[-0.14em]" /></p>
-                </div>
-              </div>
-              <div className="bg-[#f5f9f6] border-[#dce8e0] border-b border-solid content-stretch flex gap-[12px] h-[43px] items-center px-[15px] relative shrink-0 w-[753px]" data-node-id="554:11765" data-name="Container">
-                <div className="content-stretch flex flex-col items-start relative shrink-0" data-node-id="554:11766" data-name="Text">
-                  <p className="[word-break:break-word] font-inter font-normal leading-[normal] not-italic relative shrink-0 text-[#31473c] text-[13px] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-pre" data-node-id="554:11767"><Icon name="arrowLeft" className="mr-[0.5em] inline-block h-[1em] w-[1em] align-[-0.14em]" /><Icon name="refresh" className="mr-[0.5em] inline-block h-[1em] w-[1em] align-[-0.14em]" /></p>
-                </div>
-                <div className="bg-[var(--color-action-secondary-hover-bg,white)] border border-[#dce8e0] border-solid content-stretch flex flex-[651_0_0] flex-col items-start min-w-px px-[11px] py-[6px] relative rounded-[6px]" data-node-id="554:11768" data-name="Text">
-                  <p className="[word-break:break-word] font-inter font-normal leading-[normal] not-italic relative shrink-0 text-[#52665b] text-[13px] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap" data-node-id="554:11769">
-                    yourpractice.co.us
-                  </p>
-                </div>
-              </div>
-              <div className="content-stretch flex flex-col items-start pb-[var(--spacing-6,24px)] pt-[20px] px-[25px] relative shrink-0 w-full" data-node-id="554:11770" data-name="Container">
-                <div data-service-reveal className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="554:11771" data-name="Paragraph">
-                  <p className="[word-break:break-word] font-inter font-bold leading-[18px] not-italic relative shrink-0 text-[#247052] text-[11px] tracking-[var(--static\/display-medium\/tracking,0px)] uppercase whitespace-nowrap" data-node-id="554:11772">
-                    Search visibility
-                  </p>
-                </div>
-                <div data-service-reveal className="content-stretch flex flex-col h-[40px] items-start pt-[3px] relative shrink-0 w-[703px]" data-node-id="554:11773" data-name="Heading 3">
-                  <Link href="/services/dental-seo" className="contents"><p className="[word-break:break-word] font-inter font-bold leading-[37px] not-italic relative shrink-0 text-[31px] text-[color:var(--hyclinics-forest,#0f1a16)] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap" data-node-id="554:11774">
-                    Dental SEO
-                  </p></Link>
-                </div>
-                <div data-service-reveal className="content-stretch flex flex-col items-start pt-[13px] relative shrink-0 w-full" data-node-id="554:11775" data-name="Container:margin">
-                  <div className="gap-x-[13px] gap-y-[13px] grid grid-cols-[__392.58px_297.41px] grid-rows-[_297px] relative shrink-0 w-full" data-node-id="554:11776" data-name="Container">
-                    <div className="bg-[var(--color-action-secondary-hover-bg,white)] border border-[#dce8df] border-solid col-1 content-stretch flex flex-col items-start justify-self-stretch p-[15px] relative rounded-[11px] row-1 self-stretch shrink-0" data-node-id="554:11777" data-name="Container">
-                      <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="554:11778" data-name="Heading 4">
-                        <p className="[word-break:break-word] font-inter font-bold leading-[22px] not-italic relative shrink-0 text-[16px] text-[color:var(--hyclinics-forest,#0f1a16)] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap" data-node-id="554:11779">
-                          Local keyword research
-                        </p>
-                      </div>
-                      <div className="content-stretch flex flex-col items-start pt-[9px] relative shrink-0 w-full" data-node-id="554:11780" data-name="Container:margin">
-                        <div className="bg-[#f2f7f3] border border-[#dce7df] border-solid content-stretch flex flex-col items-start px-[10px] py-[7px] relative rounded-[22px] shrink-0 w-full" data-node-id="554:11781" data-name="Container">
-                          <p className="[word-break:break-word] font-inter font-normal leading-[normal] not-italic relative shrink-0 text-[13px] text-[color:var(--slate,#455a50)] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-pre" data-node-id="554:11782"><Icon name="seo" className="mr-[0.5em] inline-block h-[1em] w-[1em] align-[-0.14em]" />Dentist near me</p>
-                        </div>
-                      </div>
-                      <div className="border-[#eaf0ea] border-b border-solid content-stretch flex flex-col items-start px-[2px] py-[9px] relative shrink-0 w-full" data-node-id="554:11783" data-name="Container">
-                        <p className="[word-break:break-word] font-inter font-bold leading-[normal] not-italic relative shrink-0 text-[13px] text-[color:var(--hyclinics-forest,#0f1a16)] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap" data-node-id="554:11784">
-                          Your Practice · Dental Care
-                        </p>
-                        <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="554:11785" data-name="Small">
-                          <p className="[word-break:break-word] font-inter font-normal leading-[17px] not-italic relative shrink-0 text-[#2c6b50] text-[12px] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap" data-node-id="554:11786">
-                            yourpractice.co.us
-                          </p>
-                        </div>
-                        <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="554:11787" data-name="Paragraph">
-                          <p className="[word-break:break-word] font-inter font-normal leading-[17px] not-italic relative shrink-0 text-[12px] text-[color:var(--slate,#455a50)] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap" data-node-id="554:11788">
-                            Explore treatments, opening hours and appointments.
-                          </p>
-                        </div>
-                      </div>
-                      <div className="border-[#eaf0ea] border-b border-solid content-stretch flex flex-col items-start px-[2px] py-[9px] relative shrink-0 w-full" data-node-id="554:11789" data-name="Container">
-                        <p className="[word-break:break-word] font-inter font-bold leading-[normal] not-italic relative shrink-0 text-[13px] text-[color:var(--hyclinics-forest,#0f1a16)] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap" data-node-id="554:11790">
-                          Your Practice · Dental Implants
-                        </p>
-                        <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="554:11791" data-name="Small">
-                          <p className="[word-break:break-word] font-inter font-normal leading-[17px] not-italic relative shrink-0 text-[#2c6b50] text-[12px] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap" data-node-id="554:11792">
-                            Treatment page
-                          </p>
-                        </div>
-                      </div>
-                      <div className="content-stretch flex flex-col items-start pt-[9px] px-[2px] relative shrink-0 w-full" data-node-id="554:11793" data-name="Container">
-                        <p className="[word-break:break-word] font-inter font-bold leading-[normal] not-italic relative shrink-0 text-[13px] text-[color:var(--hyclinics-forest,#0f1a16)] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap" data-node-id="554:11794">
-                          Your Practice · Emergency Dentistry
-                        </p>
-                        <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="554:11795" data-name="Small">
-                          <p className="[word-break:break-word] font-inter font-normal leading-[17px] not-italic relative shrink-0 text-[#2c6b50] text-[12px] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap" data-node-id="554:11796">
-                            Treatment page
-                          </p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-[var(--color-action-secondary-hover-bg,white)] border border-[#dce8df] border-solid col-2 content-stretch flex flex-col items-start justify-self-stretch p-[15px] relative rounded-[11px] row-1 self-stretch shrink-0" data-node-id="554:11797" data-name="Container">
-                      <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="554:11798" data-name="Heading 4">
-                        <p className="[word-break:break-word] font-inter font-bold leading-[22px] not-italic relative shrink-0 text-[16px] text-[color:var(--hyclinics-forest,#0f1a16)] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap" data-node-id="554:11799">
-                          SEO checklist
-                        </p>
-                      </div>
-                      <div className="content-stretch flex flex-col items-start pt-[9px] relative shrink-0 w-full" data-node-id="554:11800" data-name="Container:margin">
-                        <div className="bg-[#eaf4ed] content-stretch flex flex-col items-start px-[10px] py-[9px] relative rounded-[7px] shrink-0 w-full" data-node-id="554:11801" data-name="Container">
-                          <p className="[word-break:break-word] font-inter font-normal leading-[normal] not-italic relative shrink-0 text-[#265b43] text-[12px] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-pre" data-node-id="554:11802"><Icon name="check" className="mr-[0.5em] inline-block h-[1em] w-[1em] align-[-0.14em]" />Local intent mapped</p>
-                        </div>
-                      </div>
-                      <div className="content-stretch flex flex-col items-start pt-[7px] relative shrink-0 w-full" data-node-id="554:11803" data-name="Container:margin">
-                        <div className="bg-[#eaf4ed] content-stretch flex flex-col items-start px-[10px] py-[9px] relative rounded-[7px] shrink-0 w-full" data-node-id="554:11804" data-name="Container">
-                          <p className="[word-break:break-word] font-inter font-normal leading-[normal] not-italic relative shrink-0 text-[#265b43] text-[12px] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-pre" data-node-id="554:11805"><Icon name="check" className="mr-[0.5em] inline-block h-[1em] w-[1em] align-[-0.14em]" />Treatment pages optimized</p>
-                        </div>
-                      </div>
-                      <div className="content-stretch flex flex-col items-start pt-[7px] relative shrink-0 w-full" data-node-id="554:11806" data-name="Container:margin">
-                        <div className="bg-[#eaf4ed] content-stretch flex flex-col items-start px-[10px] py-[9px] relative rounded-[7px] shrink-0 w-full" data-node-id="554:11807" data-name="Container">
-                          <p className="[word-break:break-word] font-inter font-normal leading-[normal] not-italic relative shrink-0 text-[#265b43] text-[12px] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-pre" data-node-id="554:11808"><Icon name="check" className="mr-[0.5em] inline-block h-[1em] w-[1em] align-[-0.14em]" />Internal links reviewed</p>
-                        </div>
-                      </div>
-                      <div className="content-stretch flex flex-col items-start pt-[7px] relative shrink-0 w-full" data-node-id="554:11809" data-name="Container:margin">
-                        <div className="bg-[#eaf4ed] content-stretch flex flex-col items-start px-[10px] py-[9px] relative rounded-[7px] shrink-0 w-full" data-node-id="554:11810" data-name="Container">
-                          <p className="[word-break:break-word] font-inter font-normal leading-[normal] not-italic relative shrink-0 text-[#265b43] text-[12px] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-pre" data-node-id="554:11811"><Icon name="check" className="mr-[0.5em] inline-block h-[1em] w-[1em] align-[-0.14em]" />Technical health checked</p>
-                        </div>
-                      </div>
-                      <div className="content-stretch flex flex-col items-start pt-[12px] relative shrink-0 w-full" data-node-id="554:11812" data-name="Container:margin">
-                        <div className="bg-[#eaf4ed] content-stretch flex flex-col items-start px-[10px] py-[9px] relative rounded-[7px] shrink-0 w-full" data-node-id="554:11813" data-name="Container">
-                          <p className="[word-break:break-word] font-inter font-bold leading-[normal] not-italic relative shrink-0 text-[#265b43] text-[12px] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap" data-node-id="554:11814">
-                            Local discovery
-                          </p>
-                          <div className="content-stretch flex flex-col items-start pt-[2px] relative shrink-0 w-full" data-node-id="554:11815" data-name="Paragraph">
-                            <p className="[word-break:break-word] font-inter font-normal leading-[17px] not-italic relative shrink-0 text-[12px] text-[color:var(--slate,#455a50)] tracking-[var(--static\/display-medium\/tracking,0px)] w-[245.406px]" data-node-id="554:11816">
-                              Connect the treatments you offer with the terms patients search.
-                            </p>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
+            <DentalSeoScreen />
           </div>
           <div data-service-step className="border-[#e5ece7] border-solid border-t content-stretch flex gap-[66px] items-center pt-[48px] relative shrink-0" data-node-id="554:11817" data-name="Section">
             <div data-service-copy className="content-stretch flex gap-[18px] items-start relative shrink-0 w-[428px]" data-node-id="554:11818" data-name="Container">
@@ -1126,163 +983,7 @@ function Homepage() {
                 </div>
               </div>
             </div>
-            <div data-service-screen aria-hidden="true" className="bg-[#fbfdfb] border border-[#c9dbd1] border-solid content-stretch flex flex-col h-[537px] items-start overflow-clip relative rounded-[14px] shrink-0 w-[755px]" data-node-id="554:11846" data-name="Google Business Profile browser visual">
-              <div className="bg-[#e3eee7] border-[#dce8e0] border-b border-solid content-stretch flex h-[43px] items-center justify-between px-[15px] relative shrink-0 w-full" data-node-id="554:11847" data-name="Container">
-                <div className="bg-[#f5faf6] content-stretch flex flex-col items-start px-[13px] py-[5px] relative rounded-[5px] shrink-0" data-node-id="554:11848" data-name="Text">
-                  <p className="[word-break:break-word] font-inter font-normal leading-[normal] not-italic relative shrink-0 text-[#31473c] text-[13px] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap" data-node-id="554:11849">
-                    Your practice
-                  </p>
-                </div>
-                <div className="content-stretch flex flex-col items-start relative shrink-0" data-node-id="554:11850" data-name="Text">
-                  <p className="[word-break:break-word] font-inter font-normal leading-[normal] not-italic relative shrink-0 text-[#31473c] text-[17px] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-pre" data-node-id="554:11851"><Icon name="minus" className="mr-[0.5em] inline-block h-[1em] w-[1em] align-[-0.14em]" /><Icon name="square" className="mr-[0.5em] inline-block h-[1em] w-[1em] align-[-0.14em]" /><Icon name="x" className="mr-[0.5em] inline-block h-[1em] w-[1em] align-[-0.14em]" /></p>
-                </div>
-              </div>
-              <div className="bg-[#f5f9f6] border-[#dce8e0] border-b border-solid content-stretch flex gap-[12px] h-[43px] items-center px-[15px] relative shrink-0 w-[753px]" data-node-id="554:11852" data-name="Container">
-                <div className="content-stretch flex flex-col items-start relative shrink-0" data-node-id="554:11853" data-name="Text">
-                  <p className="[word-break:break-word] font-inter font-normal leading-[normal] not-italic relative shrink-0 text-[#31473c] text-[13px] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-pre" data-node-id="554:11854"><Icon name="arrowLeft" className="mr-[0.5em] inline-block h-[1em] w-[1em] align-[-0.14em]" /><Icon name="refresh" className="mr-[0.5em] inline-block h-[1em] w-[1em] align-[-0.14em]" /></p>
-                </div>
-                <div className="bg-[var(--color-action-secondary-hover-bg,white)] border border-[#dce8e0] border-solid content-stretch flex flex-[651_0_0] flex-col items-start min-w-px px-[11px] py-[6px] relative rounded-[6px]" data-node-id="554:11855" data-name="Text">
-                  <p className="[word-break:break-word] font-inter font-normal leading-[normal] not-italic relative shrink-0 text-[#52665b] text-[13px] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap" data-node-id="554:11856">
-                    yourpractice.co.us
-                  </p>
-                </div>
-              </div>
-              <div className="content-stretch flex flex-col items-start pb-[var(--spacing-6,24px)] pt-[20px] px-[25px] relative shrink-0 w-full" data-node-id="554:11857" data-name="Container">
-                <div data-service-reveal className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="554:11858" data-name="Paragraph">
-                  <p className="[word-break:break-word] font-inter font-bold leading-[18px] not-italic relative shrink-0 text-[#247052] text-[11px] tracking-[var(--static\/display-medium\/tracking,0px)] uppercase whitespace-nowrap" data-node-id="554:11859">
-                    Practice listing
-                  </p>
-                </div>
-                <div data-service-reveal className="content-stretch flex flex-col h-[40px] items-start pt-[3px] relative shrink-0 w-[703px]" data-node-id="554:11860" data-name="Heading 3">
-                  <p className="[word-break:break-word] font-inter font-bold leading-[37px] not-italic relative shrink-0 text-[31px] text-[color:var(--hyclinics-forest,#0f1a16)] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap" data-node-id="554:11861">
-                    Google Business Profile
-                  </p>
-                </div>
-                <div data-service-reveal className="content-stretch flex flex-col items-start pt-[13px] relative shrink-0 w-full" data-node-id="554:11862" data-name="Container:margin">
-                  <div className="gap-x-[13px] gap-y-[13px] grid grid-cols-[__392.58px_297.41px] grid-rows-[_293px] relative shrink-0 w-full" data-node-id="554:11863" data-name="Container">
-                    <div className="bg-[var(--color-action-secondary-hover-bg,white)] border border-[#dce8df] border-solid col-1 content-stretch flex flex-col items-start justify-self-stretch p-[15px] relative rounded-[11px] row-1 self-stretch shrink-0" data-node-id="554:11864" data-name="Container">
-                      <div className="h-[109px] relative rounded-[6px] shrink-0 w-full" data-node-id="554:11865" data-name="Image - Dental clinic practice photo">
-                        <div aria-hidden className="absolute inset-0 pointer-events-none rounded-[6px]">
-                          <div className="absolute bg-[#d1e5d9] inset-0 rounded-[6px]" />
-                          <div className="absolute inset-0 overflow-hidden rounded-[6px]">
-                            <img alt="" className="absolute h-[220.58%] left-0 max-w-none top-[-94.97%] w-full" src={imgImageDentalClinicPracticePhoto} />
-                          </div>
-                        </div>
-                      </div>
-                      <div className="content-stretch flex flex-col h-[31px] items-start pt-[9px] relative shrink-0 w-[360.578px]" data-node-id="554:11866" data-name="Heading 4">
-                        <p className="[word-break:break-word] font-inter font-bold leading-[22px] not-italic relative shrink-0 text-[16px] text-[color:var(--hyclinics-forest,#0f1a16)] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap" data-node-id="554:11867">
-                          Your Dental Clinic
-                        </p>
-                      </div>
-                      <div className="content-stretch flex flex-col h-[19px] items-start pt-[2px] relative shrink-0 w-[360.578px]" data-node-id="554:11868" data-name="Paragraph">
-                        <p className="[word-break:break-word] font-inter font-normal leading-[17px] not-italic relative shrink-0 text-[12px] text-[color:var(--slate,#455a50)] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap" data-node-id="554:11869">
-                          Dental clinic · Local listing
-                        </p>
-                      </div>
-                      <div className="content-stretch flex gap-[7px] h-[29px] items-start pt-[var(--spacing-2,8px)] relative shrink-0 w-[360.578px]" data-node-id="554:11870" data-name="Container">
-                        <div className="bg-[#e7f2ea] content-stretch flex flex-col items-start px-[var(--spacing-2,8px)] py-[4px] relative rounded-[12px] shrink-0" data-node-id="554:11871" data-name="Text">
-                          <p className="[word-break:break-word] font-inter font-normal leading-[normal] not-italic relative shrink-0 text-[#235e44] text-[11px] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap" data-node-id="554:11872">
-                            Call
-                          </p>
-                        </div>
-                        <div className="bg-[#e7f2ea] content-stretch flex flex-col items-start px-[var(--spacing-2,8px)] py-[4px] relative rounded-[12px] shrink-0" data-node-id="554:11873" data-name="Text">
-                          <p className="[word-break:break-word] font-inter font-normal leading-[normal] not-italic relative shrink-0 text-[#235e44] text-[11px] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap" data-node-id="554:11874">
-                            Directions
-                          </p>
-                        </div>
-                        <div className="bg-[#e7f2ea] content-stretch flex flex-col items-start px-[var(--spacing-2,8px)] py-[4px] relative rounded-[12px] shrink-0" data-node-id="554:11875" data-name="Text">
-                          <p className="[word-break:break-word] font-inter font-normal leading-[normal] not-italic relative shrink-0 text-[#235e44] text-[11px] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap" data-node-id="554:11876">
-                            Website
-                          </p>
-                        </div>
-                      </div>
-                      <div className="content-stretch flex flex-col items-center pt-[var(--spacing-2,8px)] relative shrink-0 w-full" data-node-id="554:11877" data-name="Container:margin">
-                        <div className="border-[#e6eee8] border-b border-solid content-stretch flex items-center justify-between py-[var(--spacing-2,8px)] relative shrink-0 w-full" data-node-id="554:11878" data-name="Container">
-                          <div className="content-stretch flex flex-col items-start relative shrink-0" data-node-id="554:11879" data-name="Text">
-                            <p className="[word-break:break-word] font-inter font-normal leading-[normal] not-italic relative shrink-0 text-[12px] text-[color:var(--slate,#455a50)] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap" data-node-id="554:11880">
-                              Opening hours
-                            </p>
-                          </div>
-                          <div className="content-stretch flex flex-col items-start relative shrink-0" data-node-id="554:11881" data-name="Bold Text">
-                            <p className="[word-break:break-word] font-inter font-bold leading-[normal] not-italic relative shrink-0 text-[#20362b] text-[12px] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap" data-node-id="554:11882">
-                              Up to date
-                            </p>
-                          </div>
-                        </div>
-                      </div>
-                      <div className="border-[#e6eee8] border-b border-solid content-stretch flex items-center justify-between py-[var(--spacing-2,8px)] relative shrink-0 w-full" data-node-id="554:11883" data-name="Container">
-                        <div className="content-stretch flex flex-col items-start relative shrink-0" data-node-id="554:11884" data-name="Text">
-                          <p className="[word-break:break-word] font-inter font-normal leading-[normal] not-italic relative shrink-0 text-[12px] text-[color:var(--slate,#455a50)] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap" data-node-id="554:11885">
-                            Practice information
-                          </p>
-                        </div>
-                        <div className="content-stretch flex flex-col items-start relative shrink-0" data-node-id="554:11886" data-name="Bold Text">
-                          <p className="[word-break:break-word] font-inter font-bold leading-[normal] not-italic relative shrink-0 text-[#20362b] text-[12px] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap" data-node-id="554:11887">
-                            Verified
-                          </p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="bg-[var(--color-action-secondary-hover-bg,white)] border border-[#dce8df] border-solid col-2 content-stretch flex flex-col items-start justify-self-stretch p-[15px] relative rounded-[11px] row-1 self-stretch shrink-0" data-node-id="554:11888" data-name="Container">
-                      <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="554:11889" data-name="Heading 4">
-                        <p className="[word-break:break-word] font-inter font-bold leading-[22px] not-italic relative shrink-0 text-[16px] text-[color:var(--hyclinics-forest,#0f1a16)] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap" data-node-id="554:11890">
-                          Profile activity
-                        </p>
-                      </div>
-                      <div className="content-stretch flex flex-col items-start pt-[9px] relative shrink-0 w-full" data-node-id="554:11891" data-name="Container:margin">
-                        <div className="bg-[#eaf4ed] content-stretch flex flex-col items-start px-[10px] py-[9px] relative rounded-[7px] shrink-0 w-full" data-node-id="554:11892" data-name="Container">
-                          <p className="[word-break:break-word] font-inter font-normal leading-[normal] not-italic relative shrink-0 text-[#265b43] text-[12px] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-pre" data-node-id="554:11893"><Icon name="check" className="mr-[0.5em] inline-block h-[1em] w-[1em] align-[-0.14em]" />Profile setup</p>
-                        </div>
-                      </div>
-                      <div className="content-stretch flex flex-col items-start pt-[7px] relative shrink-0 w-full" data-node-id="554:11894" data-name="Container:margin">
-                        <div className="bg-[#eaf4ed] content-stretch flex flex-col items-start px-[10px] py-[9px] relative rounded-[7px] shrink-0 w-full" data-node-id="554:11895" data-name="Container">
-                          <p className="[word-break:break-word] font-inter font-normal leading-[normal] not-italic relative shrink-0 text-[#265b43] text-[12px] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-pre" data-node-id="554:11896"><Icon name="check" className="mr-[0.5em] inline-block h-[1em] w-[1em] align-[-0.14em]" />Practice photos</p>
-                        </div>
-                      </div>
-                      <div className="content-stretch flex flex-col items-start pt-[7px] relative shrink-0 w-full" data-node-id="554:11897" data-name="Container:margin">
-                        <div className="bg-[#eaf4ed] content-stretch flex flex-col items-start px-[10px] py-[9px] relative rounded-[7px] shrink-0 w-full" data-node-id="554:11898" data-name="Container">
-                          <p className="[word-break:break-word] font-inter font-normal leading-[normal] not-italic relative shrink-0 text-[#265b43] text-[12px] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-pre" data-node-id="554:11899"><Icon name="check" className="mr-[0.5em] inline-block h-[1em] w-[1em] align-[-0.14em]" />Services and treatments</p>
-                        </div>
-                      </div>
-                      <div className="content-stretch flex flex-col items-start pt-[12px] relative shrink-0 w-full" data-node-id="554:11900" data-name="Container:margin">
-                        <div className="bg-[#eaf4ed] content-stretch flex flex-col items-start px-[10px] py-[9px] relative rounded-[7px] shrink-0 w-full" data-node-id="554:11901" data-name="Container">
-                          <p className="[word-break:break-word] font-inter font-bold leading-[normal] not-italic relative shrink-0 text-[#265b43] text-[12px] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap" data-node-id="554:11902">
-                            Monthly post plan
-                          </p>
-                          <div className="content-stretch flex flex-col h-[19px] items-start pt-[2px] relative shrink-0 w-[245.406px]" data-node-id="554:11903" data-name="Paragraph">
-                            <p className="[word-break:break-word] font-inter font-normal leading-[17px] not-italic relative shrink-0 text-[12px] text-[color:var(--slate,#455a50)] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap" data-node-id="554:11904">
-                              4 Google posts
-                            </p>
-                          </div>
-                          <div className="content-stretch flex gap-[7px] h-[37px] items-start py-[var(--spacing-2,8px)] relative shrink-0 w-[245.406px]" data-node-id="554:11905" data-name="Container">
-                            <div className="bg-[#e7f2ea] content-stretch flex flex-col items-start px-[var(--spacing-2,8px)] py-[4px] relative rounded-[12px] shrink-0" data-node-id="554:11906" data-name="Text">
-                              <p className="[word-break:break-word] font-inter font-normal leading-[normal] not-italic relative shrink-0 text-[#235e44] text-[11px] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap" data-node-id="554:11907">
-                                W1
-                              </p>
-                            </div>
-                            <div className="bg-[#e7f2ea] content-stretch flex flex-col items-start px-[var(--spacing-2,8px)] py-[4px] relative rounded-[12px] shrink-0" data-node-id="554:11908" data-name="Text">
-                              <p className="[word-break:break-word] font-inter font-normal leading-[normal] not-italic relative shrink-0 text-[#235e44] text-[11px] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap" data-node-id="554:11909">
-                                W2
-                              </p>
-                            </div>
-                            <div className="bg-[#e7f2ea] content-stretch flex flex-col items-start px-[var(--spacing-2,8px)] py-[4px] relative rounded-[12px] shrink-0" data-node-id="554:11910" data-name="Text">
-                              <p className="[word-break:break-word] font-inter font-normal leading-[normal] not-italic relative shrink-0 text-[#235e44] text-[11px] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap" data-node-id="554:11911">
-                                W3
-                              </p>
-                            </div>
-                            <div className="bg-[#e7f2ea] content-stretch flex flex-col items-start px-[var(--spacing-2,8px)] py-[4px] relative rounded-[12px] shrink-0" data-node-id="554:11912" data-name="Text">
-                              <p className="[word-break:break-word] font-inter font-normal leading-[normal] not-italic relative shrink-0 text-[#235e44] text-[11px] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap" data-node-id="554:11913">
-                                W4
-                              </p>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
+            <BusinessProfileScreen />
           </div>
           <div data-service-step className="border-[#e5ece7] border-solid border-t content-stretch flex gap-[66px] items-center pt-[48px] relative shrink-0" data-node-id="554:11914" data-name="Section">
             <div data-service-copy className="content-stretch flex gap-[18px] items-start relative shrink-0 w-[428px]" data-node-id="554:11915" data-name="Container">
@@ -1348,114 +1049,7 @@ function Homepage() {
                 </div>
               </div>
             </div>
-            <div data-service-screen aria-hidden="true" className="bg-[#fbfdfb] border border-[#c9dbd1] border-solid content-stretch flex flex-col h-[537px] items-start overflow-clip relative rounded-[14px] shrink-0 w-[755px]" data-node-id="554:11943" data-name="Website Design & Development browser visual">
-              <div className="bg-[#e3eee7] border-[#dce8e0] border-b border-solid content-stretch flex h-[43px] items-center justify-between px-[15px] relative shrink-0 w-full" data-node-id="554:11944" data-name="Container">
-                <div className="bg-[#f5faf6] content-stretch flex flex-col items-start px-[13px] py-[5px] relative rounded-[5px] shrink-0" data-node-id="554:11945" data-name="Text">
-                  <p className="[word-break:break-word] font-inter font-normal leading-[normal] not-italic relative shrink-0 text-[#31473c] text-[13px] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap" data-node-id="554:11946">
-                    Your practice
-                  </p>
-                </div>
-                <div className="content-stretch flex flex-col items-start relative shrink-0" data-node-id="554:11947" data-name="Text">
-                  <p className="[word-break:break-word] font-inter font-normal leading-[normal] not-italic relative shrink-0 text-[#31473c] text-[17px] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-pre" data-node-id="554:11948"><Icon name="minus" className="mr-[0.5em] inline-block h-[1em] w-[1em] align-[-0.14em]" /><Icon name="square" className="mr-[0.5em] inline-block h-[1em] w-[1em] align-[-0.14em]" /><Icon name="x" className="mr-[0.5em] inline-block h-[1em] w-[1em] align-[-0.14em]" /></p>
-                </div>
-              </div>
-              <div className="bg-[#f5f9f6] border-[#dce8e0] border-b border-solid content-stretch flex gap-[12px] h-[43px] items-center px-[15px] relative shrink-0 w-[753px]" data-node-id="554:11949" data-name="Container">
-                <div className="content-stretch flex flex-col items-start relative shrink-0" data-node-id="554:11950" data-name="Text">
-                  <p className="[word-break:break-word] font-inter font-normal leading-[normal] not-italic relative shrink-0 text-[#31473c] text-[13px] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-pre" data-node-id="554:11951"><Icon name="arrowLeft" className="mr-[0.5em] inline-block h-[1em] w-[1em] align-[-0.14em]" /><Icon name="refresh" className="mr-[0.5em] inline-block h-[1em] w-[1em] align-[-0.14em]" /></p>
-                </div>
-                <div className="bg-[var(--color-action-secondary-hover-bg,white)] border border-[#dce8e0] border-solid content-stretch flex flex-[651_0_0] flex-col items-start min-w-px px-[11px] py-[6px] relative rounded-[6px]" data-node-id="554:11952" data-name="Text">
-                  <p className="[word-break:break-word] font-inter font-normal leading-[normal] not-italic relative shrink-0 text-[#52665b] text-[13px] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap" data-node-id="554:11953">
-                    yourpractice.co.us
-                  </p>
-                </div>
-              </div>
-              <div className="content-stretch flex flex-col items-start pb-[var(--spacing-6,24px)] pt-[20px] px-[25px] relative shrink-0 w-full" data-node-id="554:11954" data-name="Container">
-                <div data-service-reveal className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="554:11955" data-name="Paragraph">
-                  <p className="[word-break:break-word] font-inter font-bold leading-[18px] not-italic relative shrink-0 text-[#247052] text-[11px] tracking-[var(--static\/display-medium\/tracking,0px)] uppercase whitespace-nowrap" data-node-id="554:11956">
-                    Practice website
-                  </p>
-                </div>
-                <div data-service-reveal className="content-stretch flex flex-col h-[40px] items-start pt-[3px] relative shrink-0 w-[703px]" data-node-id="554:11957" data-name="Heading 3">
-                  <p className="[word-break:break-word] font-inter font-bold leading-[37px] not-italic relative shrink-0 text-[31px] text-[color:var(--hyclinics-forest,#0f1a16)] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap" data-node-id="554:11958">{`Website Design & Development`}</p>
-                </div>
-                <div data-service-reveal className="content-stretch flex flex-col items-start pt-[13px] relative shrink-0 w-full" data-node-id="554:11959" data-name="Container:margin">
-                  <div className="bg-[var(--color-action-secondary-hover-bg,white)] border border-[#dce8df] border-solid content-stretch flex flex-col items-start p-[12px] relative rounded-[11px] shrink-0 w-full" data-node-id="554:11960" data-name="Container">
-                    <div className="content-stretch flex items-center justify-between relative shrink-0 w-full" data-node-id="554:11961" data-name="Container">
-                      <div className="content-stretch flex flex-col items-start relative shrink-0" data-node-id="554:11962" data-name="Bold Text">
-                        <p className="[word-break:break-word] font-inter font-bold leading-[normal] not-italic relative shrink-0 text-[#3f574a] text-[12px] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap" data-node-id="554:11963">
-                          Your Dental Clinic
-                        </p>
-                      </div>
-                      <div className="content-stretch flex flex-col items-start relative shrink-0" data-node-id="554:11964" data-name="Text">
-                        <p className="[word-break:break-word] font-inter font-normal leading-[normal] not-italic relative shrink-0 text-[#3f574a] text-[12px] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-pre" data-node-id="554:11965">{`Treatments   ·   Contact`}</p>
-                      </div>
-                      <div className="bg-[#255f45] content-stretch flex flex-col items-start px-[10px] py-[6px] relative rounded-[14px] shrink-0" data-node-id="554:11966" data-name="Text">
-                        <p className="[word-break:break-word] font-inter font-normal leading-[normal] not-italic relative shrink-0 text-[11px] text-[color:var(--color-text-secondary,white)] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap" data-node-id="554:11967">
-                          Book an appointment
-                        </p>
-                      </div>
-                    </div>
-                    <div className="content-stretch flex flex-col items-start pt-[10px] relative shrink-0 w-full" data-node-id="554:11968" data-name="Container:margin">
-                      <div className="bg-[#e9f2ec] gap-x-[15px] gap-y-[15px] grid grid-cols-[__317px_317px] grid-rows-[_129px] p-[14px] relative rounded-[8px] shrink-0 w-full" data-node-id="554:11969" data-name="Container">
-                        <div className="col-1 content-stretch flex flex-col items-start justify-self-stretch relative row-1 self-stretch shrink-0" data-node-id="554:11970" data-name="Container">
-                          <p className="[word-break:break-word] font-inter font-normal leading-[normal] not-italic relative shrink-0 text-[#32674f] text-[9px] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap" data-node-id="554:11971">
-                            YOUR LOCAL DENTAL TEAM
-                          </p>
-                          <div className="content-stretch flex flex-col items-start pb-[10px] pt-[4px] relative shrink-0 w-full" data-node-id="554:11972" data-name="Heading 4">
-                            <p className="[word-break:break-word] font-inter font-bold leading-[26px] not-italic relative shrink-0 text-[24px] text-[color:var(--hyclinics-forest,#0f1a16)] tracking-[var(--static\/display-medium\/tracking,0px)] w-[317px]" data-node-id="554:11973">
-                              Dental care for a healthier smile.
-                            </p>
-                          </div>
-                          <div className="h-[43px] relative shrink-0 w-full" data-node-id="554:11974" data-name="Container">
-                            <div className="absolute bg-[#255f45] h-[26px] left-0 rounded-[14px] top-[-1px] w-[134px]" data-node-id="554:11975" data-name="Text">
-                              <p className="[word-break:break-word] absolute font-inter font-normal leading-[normal] left-[10px] not-italic text-[11px] text-[color:var(--color-text-secondary,white)] top-[6px] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap" data-node-id="554:11976">
-                                Book an appointment
-                              </p>
-                            </div>
-                          </div>
-                        </div>
-                        <div className="col-2 h-[129px] justify-self-stretch relative rounded-[6px] row-1 self-start shrink-0" data-node-id="554:11977" data-name="Image - A patient at a dental practice">
-                          <div aria-hidden className="absolute inset-0 pointer-events-none rounded-[6px]">
-                            <div className="absolute bg-[#d1e5d9] inset-0 rounded-[6px]" />
-                            <div className="absolute inset-0 overflow-hidden rounded-[6px]">
-                              <img alt="" className="absolute h-[115.64%] left-0 max-w-none top-[-6.88%] w-full" src={imgImageAPatientAtADentalPractice} />
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="[word-break:break-word] font-inter font-normal h-[24px] leading-[normal] not-italic relative shrink-0 text-[#365743] text-[11px] tracking-[var(--static\/display-medium\/tracking,0px)] w-full whitespace-nowrap" data-node-id="554:11978" data-name="Container">
-                      <p className="absolute left-[70.16px] top-[10px]" data-node-id="554:11979">
-                        Treatments
-                      </p>
-                      <p className="absolute left-[276.48px] top-[10px]" data-node-id="554:11980">
-                        Practice information
-                      </p>
-                      <p className="absolute left-[530.83px] top-[10px]" data-node-id="554:11981">
-                        Appointments
-                      </p>
-                    </div>
-                  </div>
-                </div>
-                <div data-service-reveal className="content-stretch flex gap-[7px] h-[37px] items-start py-[var(--spacing-2,8px)] relative shrink-0 w-[703px]" data-node-id="554:11982" data-name="Container">
-                  <div className="bg-[#e7f2ea] content-stretch flex flex-col items-start px-[var(--spacing-2,8px)] py-[4px] relative rounded-[12px] shrink-0" data-node-id="554:11983" data-name="Text">
-                    <p className="[word-break:break-word] font-inter font-normal leading-[normal] not-italic relative shrink-0 text-[#235e44] text-[11px] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap" data-node-id="554:11984">
-                      <Icon name="check" className="inline-block h-[1em] w-[1em] align-[-0.14em]" /> Mobile-ready
-                    </p>
-                  </div>
-                  <div className="bg-[#e7f2ea] content-stretch flex flex-col items-start px-[var(--spacing-2,8px)] py-[4px] relative rounded-[12px] shrink-0" data-node-id="554:11985" data-name="Text">
-                    <p className="[word-break:break-word] font-inter font-normal leading-[normal] not-italic relative shrink-0 text-[#235e44] text-[11px] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap" data-node-id="554:11986">
-                      <Icon name="check" className="inline-block h-[1em] w-[1em] align-[-0.14em]" /> Treatment pages
-                    </p>
-                  </div>
-                  <div className="bg-[#e7f2ea] content-stretch flex flex-col items-start px-[var(--spacing-2,8px)] py-[4px] relative rounded-[12px] shrink-0" data-node-id="554:11987" data-name="Text">
-                    <p className="[word-break:break-word] font-inter font-normal leading-[normal] not-italic relative shrink-0 text-[#235e44] text-[11px] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap" data-node-id="554:11988">
-                      <Icon name="check" className="inline-block h-[1em] w-[1em] align-[-0.14em]" /> Appointment inquiries
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
+            <WebsiteScreen />
           </div>
           <div data-service-step className="border-[#e5ece7] border-solid border-t content-stretch flex gap-[66px] items-center pt-[48px] relative shrink-0" data-node-id="554:11989" data-name="Section">
             <div data-service-copy className="content-stretch flex gap-[18px] items-start relative shrink-0 w-[428px]" data-node-id="554:11990" data-name="Container">
@@ -2695,7 +2289,7 @@ function Homepage() {
         </div>
       </div></div>
       <ServiceFaq slug="home" actions />
-      <div className="relative w-full shrink-0 bg-[var(--forest,#0f1a16)] mb-[-1px] shrink-0"><div className="relative mx-auto w-full max-w-[1441px] h-[559px]" data-node-id="554:12584" data-name="Listing review">
+      <div className="relative w-full shrink-0 bg-[var(--forest,#0f1a16)] mb-[-1px] shrink-0"><div className="relative mx-auto w-full max-w-[1441px] min-h-[559px] pb-[106px] pt-[103px]" data-node-id="554:12584" data-name="Listing review">
         <div className="[word-break:break-word] absolute h-[335px] left-[76px] top-[102px] w-[620px]" data-node-id="554:12585" data-name="Review introduction">
           <p className="absolute font-inter font-bold leading-[16px] left-0 not-italic text-[24px] text-[color:var(--muted,#d1ded5)] top-0 tracking-[7.5%] w-[530px]" data-node-id="554:12586">
             PRACTICE SUPPORT
@@ -2714,11 +2308,8 @@ function Homepage() {
             <span className="leading-[28px] text-[19px]">review how your listing appears to nearby patients.</span>
           </p>
         </div>
-        <div className="absolute h-[350px] left-[805px] top-[103px] w-[559px]" data-node-id="554:12589" data-name="Listing review form">
-          <FormTextField className="absolute h-[84px] left-0 top-0 w-[559px]" />
-          <FormTextField className="absolute h-[84px] left-0 top-[97px] w-[559px]" field="Work email" hint="name@practice.com" />
-          <FormTextField className="absolute h-[84px] left-0 top-[194px] w-[559px]" field="Profile link (optional)" hint="Paste your listing URL" />
-          <div className="absolute left-0 top-[302px]"><HyClinicsButton href="/contact" variant="secondary" surface="dark">Get in touch</HyClinicsButton></div>
+        <div className="ml-[805px] w-[559px]" data-node-id="554:12589" data-name="Listing review form">
+          <ContactForm />
         </div>
       </div></div>
       <div className="relative w-full shrink-0 bg-[#0f1a16] shrink-0"><div className="relative mx-auto w-full max-w-[1441px] content-stretch flex flex-col h-[409px] items-start pb-[36px] pt-[56px] px-[76px]" data-node-id="584:19226" data-name="Main Content - Hyclinics footer (Hyclinics · Footer redesign)">

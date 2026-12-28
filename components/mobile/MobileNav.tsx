@@ -26,14 +26,14 @@ function Brand({ leixir }: { leixir?: boolean }) {
   return (
     <Link href="/" aria-label="HyClinics home" className="flex items-center">
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src="/assets/54a05553b49a26cd.svg" alt="" className="h-[28px] w-[124px] max-w-none" />
-      <span className="-ml-[78px] font-manrope text-[20px] font-bold text-white">HyClinics</span>
+      <img src="/assets/54a05553b49a26cd.svg" alt="" className="h-[23px] w-[102px] max-w-none" />
+      <span className="-ml-[67px] font-manrope text-[16px] font-bold text-white">HyClinics</span>
     </Link>
   );
 }
 
-const pillCls = "absolute left-4 right-4 top-[14px] flex h-[56px] items-center justify-between rounded-[28px] bg-[#142b22b8] pl-[18px] pr-2 backdrop-blur-sm";
-const roundBtn = "flex h-[44px] w-[44px] items-center justify-center rounded-full bg-white/[.16] text-white";
+const pillCls = "absolute left-[17px] right-[18px] top-[22px] flex h-[50px] items-center justify-between rounded-[25px] bg-[#0f1a16]/55 pl-[24px] pr-[10px] backdrop-blur-sm";
+const roundBtn = "flex h-[44px] w-[44px] items-center justify-center rounded-full text-white";
 
 export default function MobileNav({ leixir = false }: { leixir?: boolean }) {
   const path = usePathname() ?? "/";
@@ -50,7 +50,7 @@ export default function MobileNav({ leixir = false }: { leixir?: boolean }) {
       <div className={`${pillCls} z-30`}>
         <Brand leixir={leixir} />
         <button type="button" aria-label="Open menu" aria-expanded={open} onClick={() => setOpen(true)} className={roundBtn}>
-          <svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><path d="M3 6h16M3 11h16M3 16h16" /></svg>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round"><path d="M1.3 4h13.4M1.3 8h13.4M1.3 12h13.4" /></svg>
         </button>
       </div>
       {open && (

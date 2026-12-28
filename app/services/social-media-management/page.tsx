@@ -39,7 +39,7 @@ function SocialMediaManagement() {
         <div className="content-stretch flex flex-col items-center relative shrink-0 w-full" data-node-id="468:3994" data-name="Container:margin">
           <div className="content-stretch flex flex-col items-start max-w-[1249px] relative shrink-0 w-[1249px]" data-node-id="468:3995" data-name="Container">
             <div className="h-[83px] relative shrink-0 w-full" data-node-id="468:3996" data-name="Container">
-              <div className="pt-[22px]"><HyClinicsButton href="/services" variant="secondary"><Icon name="arrowLeft" className="inline-block h-[1em] w-[1em]" />All services</HyClinicsButton></div>
+              <div className="pt-[22px]"><Link href="/services" className="block w-fit font-inter text-[13px] font-bold leading-[20px] text-white whitespace-nowrap"><svg width="13" height="13" viewBox="0 0 13 13" fill="none" className="mr-[6px] inline-block align-[-2px]"><path d="M11 6.5H2M6 2.5l-4 4 4 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/></svg>All services</Link></div>
             </div>
             <div className="content-stretch flex gap-[53px] items-center relative shrink-0 w-[1249px]" data-node-id="468:3999" data-name="Container">
               <div className="content-stretch flex flex-[584_0_0] flex-col items-start min-w-px relative" data-node-id="468:4000" data-name="Container">

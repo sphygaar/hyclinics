@@ -84,7 +84,7 @@ function AboutUs() {
         </div>
         <div className="border border-[#d9e9df] border-solid content-stretch flex items-center pb-[30px] pl-[var(--spacing-8,32px)] pr-[30px] pt-[31px] relative rounded-[26px] shrink-0 w-[1249px]" data-node-id="554:12697" style={{
           backgroundImage: "url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 1249 280' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(5.6339 -20.261 -90.38 -7.3585 568.59 202.61)'><stop stop-color='rgba(51,120,92,1)' offset='0.02'/><stop stop-color='rgba(87,147,111,1)' offset='0.43'/><stop stop-color='rgba(119,180,164,1)' offset='0.77'/><stop stop-color='rgba(158,199,188,1)' offset='0.88002'/><stop stop-color='rgba(196,217,212,1)' offset='0.99003'/></radialGradient></defs></svg>\")"
-        }} data-name="Section - What we deliver in 3 months">
+        }} data-name="Section - What we work to deliver in 3 months">
           <div className="content-stretch flex flex-col items-start relative shrink-0 w-[1186px]" data-node-id="554:12698">
             <div className="content-stretch flex gap-[40px] items-center justify-center relative shrink-0" data-node-id="554:12699" data-name="Container">
               <div className="bg-[var(--color-action-secondary-hover-bg,white)] border border-[#e5eee8] border-solid content-stretch drop-shadow-[0px_4px_7px_#294b3912] flex flex-col items-start min-h-[216px] p-[10px] relative rounded-[17px] shrink-0 w-[267px]" data-node-id="554:12700" data-name="Article">

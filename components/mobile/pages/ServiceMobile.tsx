@@ -43,7 +43,7 @@ export default function ServiceMobile({ slug }: { slug: keyof typeof pages }) {
       <section className="relative flex flex-col gap-4 bg-[linear-gradient(180deg,#c6dcd1_0%,#7db39b_18%,#3d7c62_62%,#4f9a7b_100%)] px-5 pb-11 pt-24 text-white">
         <MobileNav />
         <div className="mt-[10px]">
-          <Link href="/services" className="inline-flex min-h-[44px] items-center rounded-[22px] border border-white/55 px-[18px] text-[15px] text-white">← All services</Link>
+          <Link href="/services" className="inline-flex min-h-[44px] items-center text-[14px] font-semibold text-white">← All services</Link>
         </div>
         <h1 className={`m-0 ${HEAD} text-[42px] leading-[1.04] text-white`}>{p.title}</h1>
         <p className="m-0 text-[17px] leading-[1.5]">{p.sub}</p>

@@ -44,48 +44,50 @@ export function MobileAuditCta() {
   );
 }
 
-export function MobileFooter() {
+const FOOT_HEAD = "m-0 font-manrope text-[17px] font-medium leading-[23px] text-[#f7fcf9]";
+const FOOT_LINK = "block text-[14px] leading-[28px] text-[#d5e5dd]";
+
+function FooterLinks({ title }: { title: string }) {
+  const col = footerCols.find((c) => c.title === title);
+  if (!col) return null;
   return (
-    <footer className="bg-[linear-gradient(180deg,#173529,#0f1a16)] px-5 pb-7 pt-12 text-white">
+    <div>
+      <h3 className={FOOT_HEAD}>{col.title}</h3>
+      <div className="mt-[10px]">
+        {col.links.map(([l, h]) => <Link key={h} href={h} className={FOOT_LINK}>{l}</Link>)}
+      </div>
+    </div>
+  );
+}
+
+export function MobileFooter() {
+  const btn = "flex h-10 items-center justify-center rounded-full text-[13px]";
+  return (
+    <footer className="bg-[#0f1a16] px-5 pb-[29px] pt-[56px] text-white">
       <div className="mx-auto w-full max-w-[640px]">
-        <Link href="/" aria-label="HyClinics home" className="flex items-center">
+        <Link href="/" aria-label="HyClinics home" className="flex h-[36px] items-center">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src="/assets/54a05553b49a26cd.svg" alt="" className="h-[28px] w-[124px] max-w-none" />
-          <span className="-ml-[78px] font-manrope text-[20px] font-bold text-white">HyClinics</span>
+          <span className="-ml-[75px] font-manrope text-[20px] font-bold text-white">HyClinics</span>
         </Link>
-        <p className="m-0 mt-4 font-manrope text-[24px] font-semibold leading-[1.2]">Good care deserves to be found.</p>
-        <div className="mt-[22px] flex gap-[10px]">
-          <MBtn href="/free-audit" kind="light">Free Audit</MBtn>
-          <MBtn href="/contact" kind="ghost">Get in touch</MBtn>
+        <p className="m-0 mt-[22px] text-[17px] leading-[24px] text-[#d4e8e4]">Good care deserves to be found.</p>
+        <div className="mt-[43px] flex justify-center gap-[9px]">
+          <Link href="/free-audit" className={`${btn} w-[98px] bg-white font-semibold text-[#0f1a16]`}>Free Audit</Link>
+          <Link href="/contact" className={`${btn} w-[107px] border border-[#668478] text-white`}>Get in touch</Link>
         </div>
-        <div className="mt-9 grid grid-cols-2 gap-6">
-          {footerCols.slice(0, 2).map((c) => (
-            <div key={c.title}>
-              <div className="text-[12px] font-bold uppercase tracking-[.14em] text-[#9fc9b4]">{c.title}</div>
-              <div className="mt-2">
-                {c.links.map(([l, h]) => (
-                  <Link key={h} href={h} className="block py-[9px] text-[15px] text-[#dcebe3]">{l}</Link>
-                ))}
-              </div>
-            </div>
-          ))}
+        <div className="mt-[38px] grid grid-cols-[minmax(0,196fr)_minmax(0,204fr)]">
+          <FooterLinks title="Explore" />
+          <FooterLinks title="Specialty Marketing" />
         </div>
-        <div className="mt-6">
-          <div className="text-[12px] font-bold uppercase tracking-[.14em] text-[#9fc9b4]">{footerCols[2].title}</div>
-          <div className="mt-2">
-            {footerCols[2].links.map(([l, h]) => (
-              <Link key={h} href={h} className="block py-[9px] text-[15px] text-[#dcebe3]">{l}</Link>
-            ))}
-          </div>
+        <div className="mt-[43px]"><FooterLinks title="Services" /></div>
+        <div className="mt-[24px] flex items-center justify-between text-[14px] leading-[28px] text-[#d5e5dd]">
+          <a href="https://www.instagram.com/hyclinics/" target="_blank" rel="noreferrer">Instagram</a>
+          <a href="http://facebook.com/people/HyClinics/61595463295738/" target="_blank" rel="noreferrer">Facebook</a>
+          <span aria-hidden="true" className="h-5 w-px bg-[#668478]" />
+          <Link href="/privacy">Privacy Policy</Link>
+          <Link href="/terms">Terms</Link>
         </div>
-        <div className="mt-8 flex flex-wrap items-center justify-between gap-x-4 gap-y-2 border-t border-white/[.18] pt-5 text-[13px] text-[#b9d3c6]">
-          <span>© 2026 HyClinics</span>
-          <span className="flex gap-4">
-            <a href="https://www.instagram.com/hyclinics/" target="_blank" rel="noreferrer">Instagram</a>
-            <a href="http://facebook.com/people/HyClinics/61595463295738/" target="_blank" rel="noreferrer">Facebook</a>
-          </span>
-          <span className="flex gap-4"><Link href="/privacy">Privacy</Link><Link href="/terms">Terms</Link></span>
-        </div>
+        <p className="m-0 mt-[30px] text-center text-[13px] leading-[20px] text-[#c1d5cc]">© 2026 HyClinics</p>
       </div>
     </footer>
   );
