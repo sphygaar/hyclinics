@@ -11,7 +11,7 @@ import { MBtn, MPage, MobileFooter } from "@/components/mobile/ui";
 import { BusinessProfileScreen, DentalSeoScreen, WebsiteScreen } from "@/components/ServiceScreens";
 
 // Layout follows the Figma export "mobile: homepage" (440px wide). By the designer's note, three parts differ from it:
-// "Top influences" scrolls sideways, "What we deliver" and "Why it works" keep the earlier layout.
+// "Top influences" scrolls sideways without its green box, "What we deliver" and "Why it works" keep the earlier layout.
 
 const EYEBROW = "m-0 text-[15px] font-bold uppercase leading-[16px]";
 const H2 = "m-0 font-manrope text-[20px] font-medium leading-[23px]";
@@ -138,11 +138,11 @@ export default function HomeMobile() {
           <LocalVisibilityAnimation className="mx-auto mt-[36px] w-[92%] max-w-[368px]" />
           <p className="m-0 mt-[33px] text-center font-manrope text-[20px] font-medium capitalize leading-[24px] tracking-[0.02em] text-[#33785c] max-[439px]:text-[18px] max-[389px]:text-[16px]">We focus on the 3-5 miles around you.</p>
         </div>
-        <div className="mx-[11.36%] mt-[42px] overflow-hidden rounded-[27px] border border-[#d8e7df] bg-[#90b8a4] bg-[radial-gradient(ellipse_48%_62%_at_46%_52%,#428167_0%,#6b9c88_50%,#98bdac_100%)] pb-[26px]">
-          <RevealText as="h3" once text="Top influences when patients choose a new doctor." className="m-0 px-[37px] pt-[29px] max-[399px]:px-[20px] font-manrope text-[18px] font-medium leading-[21px] text-[#063f35]" />
-          <div tabIndex={0} role="region" aria-label="Top influences, scroll sideways" className="mt-[26px] flex snap-x snap-mandatory scroll-px-[37px] gap-[13px] overflow-x-auto px-[37px] pb-[4px] max-[399px]:scroll-px-[20px] max-[399px]:px-[20px] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+        <div className="mt-[42px]">
+          <RevealText as="h3" once text="Top influences when patients choose a new doctor." className="m-0 max-w-[310px] px-5 sm:max-w-none font-manrope text-[18px] font-medium leading-[21px] text-[#063f35]" />
+          <div tabIndex={0} role="region" aria-label="Top influences, scroll sideways" className="mt-[20px] flex snap-x snap-mandatory scroll-px-5 gap-[13px] overflow-x-auto px-5 pb-[4px] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
             {INFLUENCES.map((c) => (
-              <div key={c.title} className="w-[269px] max-w-[calc(100%+17px)] max-[399px]:max-w-[calc(100%-6px)] flex-none snap-start rounded-[17px] border border-[#e7efe9] bg-white p-[8px] pb-[14px]">
+              <div key={c.title} className="w-[269px] flex-none snap-start rounded-[17px] border border-[#e7efe9] bg-white p-[8px] pb-[14px]">
                 <div className="relative h-[167px] overflow-hidden rounded-[10px]">
                   <div className="absolute" style={{ width: c.w, height: c.h, left: -c.x, top: -c.y }}>
                     <Image src={c.src} alt="" fill sizes={`${c.w}px`} className="object-fill" />
