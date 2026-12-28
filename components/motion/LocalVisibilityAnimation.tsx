@@ -1,23 +1,20 @@
-import Image from 'next/image';
-
-type LocalVisibilityAnimationProps = {
-  className?: string;
-  src?: string;
-};
-
-export default function LocalVisibilityAnimation({
-  className,
-  src = '/hyclinics/local-visibility.svg',
-}: LocalVisibilityAnimationProps) {
+/**
+ * Animated map: buildings rise, the 3 and 5 mile rings draw, then six routes reach their pins (4.8s loop, inside the SVG).
+ * The artwork has wide empty sides (1441x440), so object-cover crops it to the drawing.
+ */
+export default function LocalVisibilityAnimation({ className = "" }: { className?: string }) {
   return (
-    <Image
-      className={className}
-      src={src}
-      alt="A dental clinic connected to six nearby locations within a 3–5 mile service area."
-      width={1032}
-      height={495}
-      unoptimized
-      style={{ display: 'block', width: '100%', maxWidth: 960, height: 'auto', marginInline: 'auto' }}
-    />
+    <picture className={`block ${className}`}>
+      <source media="(prefers-reduced-motion: reduce)" srcSet="/hyclinics/patients-map-static.svg" />
+      {/* eslint-disable-next-line @next/next/no-img-element -- an animated SVG gains nothing from next/image */}
+      <img
+        src="/hyclinics/patients-map.svg"
+        alt="Six routes from a dental clinic to nearby locations within three and five miles."
+        width={800}
+        height={440}
+        loading="lazy"
+        className="block aspect-[800/440] h-auto w-full object-cover"
+      />
+    </picture>
   );
 }

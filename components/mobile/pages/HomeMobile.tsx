@@ -3,6 +3,7 @@ import Image from "next/image";
 import MobileNav from "@/components/mobile/MobileNav";
 import FlowingHeroGradient from "@/components/motion/FlowingHeroGradient";
 import HeroHeadlineReveal from "@/components/motion/HeroHeadlineReveal";
+import LocalVisibilityAnimation from "@/components/motion/LocalVisibilityAnimation";
 import RevealText from "@/components/motion/RevealText";
 import ContactForm from "@/components/ContactForm";
 import { HomeFaq } from "@/components/mobile/HomeInteractive";
@@ -134,9 +135,8 @@ export default function HomeMobile() {
         <div className="px-5">
           <p className={`${EYEBROW} text-[#5eaf8e]`}>How patients choose</p>
           <RevealText text="Finding a dentist close to home often starts with Google and AI." className={`${H2} mt-[18px] text-[#0f1a16]`} />
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/hyclinics/local-visibility.svg" alt="Practice at the centre of a 3 and 5 mile radius" loading="lazy" className="mx-auto mt-[44px] block h-auto w-full max-w-[400px]" />
-          <p className="m-0 mt-[35px] text-center font-manrope text-[20px] font-medium capitalize leading-[24px] tracking-[0.02em] text-[#33785c] max-[439px]:text-[18px] max-[389px]:text-[16px]">We focus on the 3-5 miles around you.</p>
+          <LocalVisibilityAnimation className="mx-auto mt-[36px] w-[92%] max-w-[368px]" />
+          <p className="m-0 mt-[33px] text-center font-manrope text-[20px] font-medium capitalize leading-[24px] tracking-[0.02em] text-[#33785c] max-[439px]:text-[18px] max-[389px]:text-[16px]">We focus on the 3-5 miles around you.</p>
         </div>
         <div className="mx-[11.36%] mt-[42px] overflow-hidden rounded-[27px] border border-[#d8e7df] bg-[#90b8a4] bg-[radial-gradient(ellipse_48%_62%_at_46%_52%,#428167_0%,#6b9c88_50%,#98bdac_100%)] pb-[26px]">
           <RevealText as="h3" once text="Top influences when patients choose a new doctor." className="m-0 px-[37px] pt-[29px] max-[399px]:px-[20px] font-manrope text-[18px] font-medium leading-[21px] text-[#063f35]" />

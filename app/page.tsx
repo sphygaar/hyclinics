@@ -130,7 +130,7 @@ function Homepage() {
           <RevealText as="h2" text="Finding a dentist close to home often starts with Google and AI." className="font-manrope font-medium leading-[50px] min-w-full relative shrink-0 text-[#0f1a16] text-[42px] w-[min-content]" />
         </div>
         <div className="content-stretch flex flex-col gap-[23px] h-[533px] items-center relative shrink-0 w-[1237px]" data-node-id="554:10808">
-          <LocalVisibilityAnimation />
+          <LocalVisibilityAnimation className="w-[836px] shrink-0" />
           <p className="[word-break:break-word] capitalize font-inter font-medium h-[48px] leading-[34px] not-italic relative shrink-0 text-[#3e8269] text-[40px] text-center w-[981px]" data-node-id="554:11433">
             We focus on the 3-5 miles around you.
           </p>
