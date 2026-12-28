@@ -2,12 +2,14 @@
 import { useState } from "react";
 import Link from "next/link";
 import faqs from "@/lib/service-faqs.json";
+import RevealText from "@/components/motion/RevealText";
 import HyClinicsButton from "@/components/hyclinics-button/HyClinicsButton";
 
 type Item = { q: string; a: string | null };
 
 /** "Help center" FAQ block shown on each service page (content from Figma). */
 export default function ServiceFaq({ slug, actions = false }: { slug: keyof typeof faqs; actions?: boolean }) {
+  const heading = "font-manrope text-[42px] font-medium leading-[52px] tracking-[-0.044em] text-[#0f1a16]";
   const items = faqs[slug] as Item[];
   const [open, setOpen] = useState<number | null>(0);
   return (
@@ -15,7 +17,7 @@ export default function ServiceFaq({ slug, actions = false }: { slug: keyof type
       <div className="mx-auto flex w-full max-w-[1249px] flex-col gap-[26px] pb-[72px] pt-[62px]">
         <div className="flex flex-col gap-[26px]">
           <p className="font-inter text-[24px] font-bold uppercase leading-[16px] tracking-[1.54px] text-[#5eaf8e]">Help center</p>
-          <h2 className="font-manrope text-[42px] font-medium leading-[52px] tracking-[-0.044em] text-[#0f1a16]">Frequently asked questions</h2>
+          {slug === "home" ? <RevealText text="Frequently asked questions" className={heading} /> : <h2 className={heading}>Frequently asked questions</h2>}
           <p className="font-inter text-[19px] leading-[27px] text-[#455a50]">Find answers about HyClinics, our work, what you get with a free audit and more.</p>
         </div>
         <div className="flex w-[1249px] max-w-full flex-col gap-[16px] pt-[32px]">

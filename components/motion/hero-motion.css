@@ -1,0 +1,73 @@
+/* Hero motion from the designer's "HyClinics Hero Text Reveal" package. */
+/* A flex column stops the rows' negative margins from collapsing into each other. */
+.hc-reveal-headline { display: flex; flex-direction: column; }
+.hc-reveal-row {
+  display: block;
+  overflow: hidden;
+  /* Room for letters like "g", without changing the line spacing. */
+  padding-block: 0.16em;
+  margin-block: -0.16em;
+}
+.hc-reveal-text { display: block; }
+
+/* Any heading (RevealText): each word is its own mask, and words on the same line move together.
+   clip-path rather than overflow, because overflow would shift the text baseline. */
+.hc-word { display: inline-block; clip-path: inset(-0.16em -0.1em); }
+.hc-word-text { display: inline-block; }
+
+.hc-flow {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  background: #528d77;
+}
+.hc-flow-image { position: absolute; inset: 0; }
+
+@media (prefers-reduced-motion: no-preference) {
+  [data-reveal-active] .hc-reveal-text { animation: hc-headline-rise 5.5s infinite backwards; }
+  [data-reveal-active] .hc-reveal-row:nth-child(2) .hc-reveal-text { animation-delay: 0.11s; }
+
+  [data-reveal="wait"] .hc-word-text { opacity: 0; }
+  [data-reveal="loop"] .hc-word-text { animation: hc-headline-rise 5.5s calc(var(--hc-line, 0) * 0.11s) infinite backwards; }
+  [data-reveal="once"] .hc-word-text { animation: hc-headline-rise-once 0.77s calc(var(--hc-line, 0) * 0.11s) backwards; }
+
+  .hc-flow-image { inset: -16%; animation: hc-gradient-flow 14s ease-in-out infinite; }
+  .hc-flow::after {
+    content: "";
+    position: absolute;
+    inset: -34%;
+    background:
+      radial-gradient(ellipse 23% 33% at 34% 45%, #a7cfc1 0%, transparent 100%),
+      radial-gradient(ellipse 29% 40% at 64% 53%, #185942 0%, transparent 100%),
+      radial-gradient(ellipse 25% 35% at 61% 72%, #62af88 0%, transparent 100%);
+    opacity: 0.48;
+    animation: hc-gradient-current 14s ease-in-out infinite;
+  }
+}
+/* The ripple filter redraws the whole hero every frame, so phones and tablets get the drift without it. */
+@media (min-width: 1024px) and (prefers-reduced-motion: no-preference) {
+  .hc-flow-image { filter: var(--hc-water-filter); }
+}
+
+@keyframes hc-headline-rise {
+  0% { transform: translateY(0.92em); opacity: 0; animation-timing-function: cubic-bezier(0.22, 0.72, 0.22, 1); }
+  14%, 86% { transform: translateY(0); opacity: 1; }
+  94%, 100% { transform: translateY(-0.18em); opacity: 0; }
+}
+@keyframes hc-headline-rise-once {
+  0% { transform: translateY(0.92em); opacity: 0; animation-timing-function: cubic-bezier(0.22, 0.72, 0.22, 1); }
+  100% { transform: translateY(0); opacity: 1; }
+}
+@keyframes hc-gradient-flow {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  25% { transform: translate(-8%, 5%) scale(1.01); }
+  50% { transform: translate(2%, -6%) scale(1.055); }
+  75% { transform: translate(8%, 4%) scale(1.02); }
+}
+@keyframes hc-gradient-current {
+  0%, 100% { transform: translate(-8%, -3%) rotate(-7deg); }
+  25% { transform: translate(12%, 2%) rotate(7deg); }
+  50% { transform: translate(3%, -10%) rotate(2deg); }
+  75% { transform: translate(-15%, 6%) rotate(-10deg); }
+}

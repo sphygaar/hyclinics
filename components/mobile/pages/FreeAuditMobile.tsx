@@ -55,7 +55,7 @@ export default function FreeAuditMobile() {
           <Field label="Locality" required><input className={inp} name="locality" maxLength={AUDIT_MAX.locality} type="text" placeholder="e.g. South Tampa" value={f.locality} onChange={set("locality")} required /></Field>
           <Field label="Town or city" required><input className={inp} name="city" maxLength={AUDIT_MAX.city} type="text" placeholder="Enter town or city" value={f.city} onChange={set("city")} required /></Field>
           <div className="grid grid-cols-2 gap-3">
-            <Field label="State or county" required><input className={inp} name="state" maxLength={AUDIT_MAX.state} type="text" placeholder="State or county" value={f.state} onChange={set("state")} required /></Field>
+            <Field label="State" required><input className={inp} name="state" maxLength={AUDIT_MAX.state} type="text" placeholder="State" value={f.state} onChange={set("state")} required /></Field>
             <Field label="Postal / Zip code" required><input className={inp} name="postal" maxLength={AUDIT_MAX.postal} type="text" placeholder="Postal code" value={f.postal} onChange={set("postal")} required /></Field>
           </div>
           <Field label="Country" required>

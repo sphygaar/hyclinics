@@ -1,3 +1,14 @@
+/** The card's text elements, top to bottom, without the repeated browser bar. */
+function textLines(step: HTMLElement) {
+  const found = new Set<HTMLElement>();
+  step.querySelectorAll<HTMLElement>('[data-service-screen] [data-service-reveal]').forEach((group) => {
+    [group, ...group.querySelectorAll<HTMLElement>('p')].forEach((el) => {
+      if (el.tagName === 'P' && el.textContent?.trim()) found.add(el);
+    });
+  });
+  return [...found];
+}
+
 export function connectServiceScroll(rail: HTMLElement) {
   const stage = rail.querySelector<HTMLElement>('[data-service-stage]');
   const shell = rail.querySelector<HTMLElement>('[data-service-shell]');
@@ -7,7 +18,7 @@ export function connectServiceScroll(rail: HTMLElement) {
   const layers = steps.map((step) => ({
     copy: step.querySelector<HTMLElement>('[data-service-copy]'),
     screen: step.querySelector<HTMLElement>('[data-service-screen]'),
-    groups: Array.from(step.querySelectorAll<HTMLElement>('[data-service-reveal]')),
+    texts: textLines(step),
   }));
   if (layers.some(({ copy, screen }) => !copy || !screen)) return;
 
@@ -16,6 +27,21 @@ export function connectServiceScroll(rail: HTMLElement) {
   let frame = 0;
   let animations: Animation[] = [];
 
+  // Only the card's text moves. Each line rises from behind its own edge, like the hero headline; boxes and images stay put.
+  function play() {
+    animations.forEach((animation) => animation.cancel());
+    animations = (layers[active]?.texts ?? []).map((text, i) => {
+      const h = text.offsetHeight;
+      return text.animate(
+        [
+          { opacity: 0, translate: `0 ${h}px`, clipPath: `inset(-4px -4px ${h}px -4px)` },
+          { opacity: 1, translate: '0 0', clipPath: 'inset(-4px -4px -4px -4px)' },
+        ],
+        { duration: 770, delay: Math.min(i * 60, 720), easing: 'cubic-bezier(.22,.72,.22,1)', fill: 'backwards' },
+      );
+    });
+  }
+
   function show(index: number) {
     if (index === active) return;
     const previous = active;
@@ -23,14 +49,7 @@ export function connectServiceScroll(rail: HTMLElement) {
     animations.forEach((animation) => animation.cancel());
     layers.forEach(({ screen }, i) => screen?.toggleAttribute('data-service-active', i === index));
     if (previous < 0) return;
-    const { groups } = layers[index];
-    animations = groups.map((group, i) => group.animate(
-      [
-        { opacity: .18, translate: '0 7px' },
-        { opacity: 1, translate: '0 0' },
-      ],
-      { duration: 240, delay: Math.min(i * 34, 102), easing: 'cubic-bezier(.22,.65,.3,1)', fill: 'backwards' },
-    ));
+    play();
   }
 
   function sync() {
@@ -75,12 +94,18 @@ export function connectServiceScroll(rail: HTMLElement) {
   layers.forEach(({ copy }, i) => copy?.style.setProperty('--service-row', String(i + 1)));
   const resizeObserver = typeof ResizeObserver === 'undefined' ? null : new ResizeObserver(measure);
   resizeObserver?.observe(stage);
+  // The first card is already in place when the section arrives, so play its text then.
+  const arrival = typeof IntersectionObserver === 'undefined' ? null : new IntersectionObserver(([entry]) => {
+    if (entry.isIntersecting && rail.hasAttribute('data-service-pinned')) play();
+  }, { threshold: .4 });
+  arrival?.observe(shell);
   desktop.addEventListener('change', measure);
   window.addEventListener('resize', measure);
   window.addEventListener('scroll', schedule, { passive: true });
   measure();
   return () => {
     resizeObserver?.disconnect();
+    arrival?.disconnect();
     desktop.removeEventListener('change', measure);
     window.removeEventListener('resize', measure);
     window.removeEventListener('scroll', schedule);

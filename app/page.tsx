@@ -5,9 +5,12 @@ import { NavPill } from "@/components/SiteNav";
 import { BusinessProfileScreen, DentalSeoScreen, WebsiteScreen } from "@/components/ServiceScreens";
 import ContactForm from "@/components/ContactForm";
 import ServiceFaq from "@/components/ServiceFaq";
+import FlowingHeroGradient from "@/components/motion/FlowingHeroGradient";
+import HeroHeadlineReveal from "@/components/motion/HeroHeadlineReveal";
 import LocalVisibilityAnimation from "@/components/motion/LocalVisibilityAnimation";
 import PatientQuestionMotion from "@/components/motion/PatientQuestionMotion";
 import WhyItWorksMotion from "@/components/motion/WhyItWorksMotion";
+import RevealText from "@/components/motion/RevealText";
 import ServiceScrollMotion from "@/components/motion/ServiceScrollMotion";
 import ComparisonMotion from "@/components/motion/ComparisonMotion";
 import HyClinicsButton from "@/components/hyclinics-button/HyClinicsButton";
@@ -93,7 +96,7 @@ function Button({
 }
 function Homepage() {
   return <div className="content-stretch flex flex-col items-end relative w-full" data-node-id="554:10779" data-name="homepage">
-      <div className="relative w-full shrink-0 mb-[-1px] overflow-clip shrink-0"><img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={img01FreeAiVisibilityAudit} /><div className="relative mx-auto w-full max-w-[1441px] content-stretch flex flex-col min-h-[max(762px,100svh)] items-center pb-[25px] pt-[23px]" data-node-id="554:10780" data-name="01 · Free AI visibility audit">
+      <div className="relative w-full shrink-0 mb-[-1px] overflow-clip shrink-0"><FlowingHeroGradient><img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={img01FreeAiVisibilityAudit} /></FlowingHeroGradient><div className="relative mx-auto w-full max-w-[1441px] content-stretch flex flex-col min-h-[max(762px,100svh)] items-center pb-[25px] pt-[23px]" data-node-id="554:10780" data-name="01 · Free AI visibility audit">
         
         <div className="content-stretch flex flex-col flex-1 gap-[55px] items-center relative shrink-0 w-[1160px]" data-node-id="554:10781">
           <NavPill />
@@ -102,9 +105,7 @@ function Homepage() {
               YOUR ONE-STOP DENTAL MARKETING PARTNER
             </p>
           </div>
-          <p className="[word-break:break-word] font-manrope font-medium leading-[89px] relative shrink-0 text-[88px] text-[color:var(--white,white)] text-center tracking-[-5%] w-[754px]" data-node-id="554:10798">
-            Good care deserves to be known.
-          </p>
+          <HeroHeadlineReveal lines={["Good care deserves", "to be known."]} className="[word-break:break-word] font-manrope font-medium leading-[89px] relative shrink-0 text-[88px] text-[color:var(--white,white)] text-center tracking-[-5%] w-[754px]" />
           <p className="[word-break:break-word] font-inter font-normal leading-[28px] not-italic relative shrink-0 text-[24px] text-[color:var(--white,white)] text-center tracking-[-1.9%] w-[652px]" data-node-id="554:10799">
             We help nearby patients find and choose your practice on Google Search, Maps and AI.
           </p>
@@ -126,9 +127,7 @@ function Homepage() {
           <p className="font-inter font-bold leading-[18px] not-italic relative shrink-0 text-[24px] text-[color:var(--seafoam,#5eaf8e)] tracking-[9%] w-[1248px]" data-node-id="554:10806">
             HOW PATIENTS CHOOSE
           </p>
-          <p className="font-manrope font-medium leading-[50px] min-w-full relative shrink-0 text-[#0f1a16] text-[42px] w-[min-content]" data-node-id="554:10807">
-            Finding a dentist close to home often starts with Google and AI.
-          </p>
+          <RevealText as="h2" text="Finding a dentist close to home often starts with Google and AI." className="font-manrope font-medium leading-[50px] min-w-full relative shrink-0 text-[#0f1a16] text-[42px] w-[min-content]" />
         </div>
         <div className="content-stretch flex flex-col gap-[23px] h-[533px] items-center relative shrink-0 w-[1237px]" data-node-id="554:10808">
           <LocalVisibilityAnimation />
@@ -141,9 +140,7 @@ function Homepage() {
             backgroundImage: "url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 1249 355' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(72.7 22.088 -79.254 30.768 522 134.12)'><stop stop-color='rgba(51,120,92,1)' offset='0'/><stop stop-color='rgba(77,138,112,1)' offset='0.1262'/><stop stop-color='rgba(103,155,133,1)' offset='0.2524'/><stop stop-color='rgba(154,190,173,1)' offset='0.50481'/><stop stop-color='rgba(114,164,136,1)' offset='1'/></radialGradient></defs></svg>\")"
           }} data-name="Section">
             <div className="content-stretch flex flex-col items-start relative shrink-0 w-[219px]" data-node-id="554:11436" data-name="Header">
-              <p className="[word-break:break-word] font-manrope font-medium leading-[48px] relative shrink-0 text-[32px] text-[color:var(--color-action-primary-text,#073d35)] w-[219px]" data-node-id="554:11437">
-                Top influences when patients choose a new doctor.
-              </p>
+              <RevealText as="p" once text="Top influences when patients choose a new doctor." className="[word-break:break-word] font-manrope font-medium leading-[48px] relative shrink-0 text-[32px] text-[color:var(--color-action-primary-text,#073d35)] w-[219px]" />
             </div>
             <div className="content-stretch flex flex-[946_0_0] gap-[12px] items-start min-w-px relative" data-node-id="554:11438" data-name="Container">
               <div className="bg-[var(--color-action-secondary-hover-bg,white)] border border-[#e7efe9] border-solid content-stretch drop-shadow-[0px_4px_6px_#21483412] flex flex-[209.5_0_0] flex-col h-[296.969px] items-start min-w-px p-[var(--spacing-2,8px)] relative rounded-[16px]" data-node-id="554:11439" data-name="Article">
@@ -232,9 +229,7 @@ function Homepage() {
           <p className="font-inter font-bold leading-[18px] not-italic relative shrink-0 text-[24px] text-[color:var(--sage,#c1d5cc)] tracking-[9%] w-[1248px]" data-node-id="554:11470">
             WHAT YOUR PATIENTS ARE ASKING
           </p>
-          <p className="font-manrope font-medium leading-[50px] min-w-full relative shrink-0 text-[42px] text-[color:var(--color-text-primary,white)] w-[min-content]" data-node-id="554:11471">
-            The questions are simple. Finding your practice should be just as easy.
-          </p>
+          <RevealText as="h2" text="The questions are simple. Finding your practice should be just as easy." className="font-manrope font-medium leading-[50px] min-w-full relative shrink-0 text-[42px] text-[color:var(--color-text-primary,white)] w-[min-content]" />
         </div>
         <div className="content-stretch flex gap-[var(--spacing-8,32px)] h-[538.094px] items-start p-[44px] relative shrink-0 w-[1248px]" data-node-id="554:11472" data-name="Main Content - HyClinics · Google Search and AI Assistant (HyClinics · Google Search and AI Assistant)">
           <div className="bg-[#fcfdfc] border border-[#d8e7df] border-solid content-stretch flex flex-[562_0_0] flex-col h-full items-start min-w-px overflow-clip relative rounded-[16px] shadow-[0px_9px_20px_0px_#1d41300d]" data-node-id="554:11473" data-patient-screen="google" data-name="Article - Google Search screen">
@@ -430,9 +425,7 @@ function Homepage() {
               </p>
             </div>
             <div className="content-stretch flex flex-col h-[58px] items-start pt-[7px] relative shrink-0 w-[1249px]" data-node-id="554:11555" data-name="Heading 1">
-              <p className="[word-break:break-word] font-manrope font-medium leading-[40px] relative shrink-0 text-[#15231c] text-[42px] whitespace-nowrap" data-node-id="554:11556">
-                A stronger online presence wherever patients search and scroll.
-              </p>
+              <RevealText as="h2" text="A stronger online presence wherever patients search and scroll." className="[word-break:break-word] font-manrope font-medium leading-[40px] relative shrink-0 text-[#15231c] text-[42px] whitespace-nowrap" />
             </div>
           </div>
           <div className="border border-[#d9e9df] border-solid content-stretch flex items-center pb-[30px] pl-[var(--spacing-8,32px)] pr-[30px] pt-[31px] relative rounded-[26px] shrink-0 w-[1249px]" data-node-id="554:11557" style={{
@@ -524,11 +517,7 @@ function Homepage() {
               </p>
             </div>
             <div className="content-stretch flex flex-col h-[58px] items-start pt-[7px] relative shrink-0 w-[1249px]" data-node-id="554:11593" data-name="Heading 1">
-              <p className="[word-break:break-word] font-manrope font-medium leading-[0] relative shrink-0 text-[#15231c] text-[42px] tracking-[-1.3px] whitespace-nowrap" data-node-id="554:11594">
-                <span className="leading-[50.4px]">Your f</span>
-                <span className="leading-[50.4px]">i</span>
-                <span className="leading-[50.4px]">rst three months and beyond.</span>
-              </p>
+              <RevealText as="h2" text="Your first three months and beyond." className="[word-break:break-word] font-manrope font-medium leading-[50.4px] relative shrink-0 text-[#15231c] text-[42px] tracking-[-1.3px] whitespace-nowrap" />
             </div>
             <div className="content-stretch flex flex-col h-[31px] items-start pt-[5px] relative shrink-0 w-[1249px]" data-node-id="554:11595" data-name="Paragraph">
               <p className="[word-break:break-word] font-inter font-normal leading-[25.5px] not-italic relative shrink-0 text-[#4b5b53] text-[19px] whitespace-nowrap" data-node-id="554:11596">
@@ -547,9 +536,7 @@ function Homepage() {
                   </p>
                 </div>
                 <div className="content-stretch flex flex-col items-start max-w-[510px] min-h-[66px] pt-[11px] relative shrink-0 w-[510px]" data-node-id="554:11602" data-name="Heading 2">
-                  <p className="[word-break:break-word] font-manrope font-medium leading-[40px] relative shrink-0 text-[32px] text-[color:var(--hyclinics-white,white)] w-[510px]" data-node-id="554:11603">
-                    We start by getting every detail of your online presence right.
-                  </p>
+                  <RevealText as="p" once text="We start by getting every detail of your online presence right." className="[word-break:break-word] font-manrope font-medium leading-[40px] relative shrink-0 text-[32px] text-[color:var(--hyclinics-white,white)] w-[510px]" />
                 </div>
                 <div className="content-stretch flex flex-col items-start pt-[var(--spacing-4,16px)] relative shrink-0 w-full" data-node-id="554:11604" data-name="List:margin">
                   <div className="content-stretch flex flex-col gap-[10px] items-start pt-[10px] relative shrink-0 w-full" data-node-id="554:11605" data-name="List">
@@ -689,9 +676,7 @@ function Homepage() {
                   </p>
                 </div>
                 <div className="content-stretch flex flex-col items-start max-w-[510px] min-h-[66px] pt-[11px] relative shrink-0 w-[510px]" data-node-id="554:11663" data-name="Heading 2">
-                  <p className="[word-break:break-word] font-manrope font-medium leading-[40px] relative shrink-0 text-[#15231c] text-[32px] w-[510px]" data-node-id="554:11664">
-                    Keep your practice easy to find and hard to overlook.
-                  </p>
+                  <RevealText as="p" once text="Keep your practice easy to find and hard to overlook." className="[word-break:break-word] font-manrope font-medium leading-[40px] relative shrink-0 text-[#15231c] text-[32px] w-[510px]" />
                 </div>
                 <div className="content-stretch flex flex-col items-start pt-[var(--spacing-4,16px)] relative shrink-0 w-full" data-node-id="554:11665" data-name="List:margin">
                   <div className="content-stretch flex flex-col gap-[10px] items-start pt-[10px] relative shrink-0 w-full" data-node-id="554:11666" data-name="List">
@@ -836,9 +821,7 @@ function Homepage() {
             </p>
           </div>
           <div className="content-stretch flex flex-col h-[60px] items-start pt-[7px] relative shrink-0 w-[1249px]" data-node-id="554:11725" data-name="Heading 1">
-            <p className="[word-break:break-word] font-manrope font-medium leading-[53px] relative shrink-0 text-[42px] text-[color:var(--hyclinics-forest,#0f1a16)] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap" data-node-id="554:11726">
-              How HyClinics helps dental practices.
-            </p>
+            <p className="[word-break:break-word] font-manrope font-medium leading-[53px] relative shrink-0 text-[42px] text-[color:var(--hyclinics-forest,#0f1a16)] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap">How HyClinics helps dental practices.</p>
           </div>
           <div className="content-stretch flex flex-col h-[37px] items-start pt-[9px] relative shrink-0 w-[1249px]" data-node-id="554:11727" data-name="Paragraph">
             <p className="[word-break:break-word] font-inter font-normal leading-[28px] not-italic relative shrink-0 text-[19px] text-[color:var(--slate,#455a50)] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap" data-node-id="554:11728">
@@ -858,9 +841,7 @@ function Homepage() {
               </div>
               <div className="content-stretch flex flex-[382_0_0] flex-col items-start min-w-px relative" data-node-id="554:11734" data-name="Container">
                 <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="554:11735" data-name="Heading 2">
-                  <Link href="/services/dental-seo" className="contents"><p className="[word-break:break-word] font-inter font-bold leading-[30px] not-italic relative shrink-0 text-[25px] text-[color:var(--hyclinics-forest,#0f1a16)] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap" data-node-id="554:11736">
-                    Dental SEO
-                  </p></Link>
+                  <Link href="/services/dental-seo" className="contents"><p className="[word-break:break-word] font-inter font-bold leading-[30px] not-italic relative shrink-0 text-[25px] text-[color:var(--hyclinics-forest,#0f1a16)] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap">Dental SEO</p></Link>
                 </div>
                 <div className="content-stretch flex flex-col items-start pt-[11px] relative shrink-0 w-full" data-node-id="554:11737" data-name="Paragraph">
                   <p className="[word-break:break-word] font-inter font-normal leading-[28px] not-italic relative shrink-0 text-[17px] text-[color:var(--slate,#455a50)] tracking-[var(--static\/display-medium\/tracking,0px)] w-[382px]" data-node-id="554:11738">
@@ -926,9 +907,7 @@ function Homepage() {
               </div>
               <div className="content-stretch flex flex-[382_0_0] flex-col items-start min-w-px relative" data-node-id="554:11821" data-name="Container">
                 <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="554:11822" data-name="Heading 2">
-                  <Link href="/services/google-business-profile-management" className="contents"><p className="[word-break:break-word] font-inter font-bold leading-[30px] not-italic relative shrink-0 text-[25px] text-[color:var(--hyclinics-forest,#0f1a16)] tracking-[var(--static\/display-medium\/tracking,0px)] w-[382px]" data-node-id="554:11823">
-                    Google Business Profile Management
-                  </p></Link>
+                  <Link href="/services/google-business-profile-management" className="contents"><p className="[word-break:break-word] font-inter font-bold leading-[30px] not-italic relative shrink-0 text-[25px] text-[color:var(--hyclinics-forest,#0f1a16)] tracking-[var(--static\/display-medium\/tracking,0px)] w-[382px]">Google Business Profile Management</p></Link>
                 </div>
                 <div className="content-stretch flex flex-col items-start pt-[11px] relative shrink-0 w-full" data-node-id="554:11824" data-name="Paragraph">
                   <p className="[word-break:break-word] font-inter font-normal leading-[28px] not-italic relative shrink-0 text-[17px] text-[color:var(--slate,#455a50)] tracking-[var(--static\/display-medium\/tracking,0px)] w-[382px]" data-node-id="554:11825">
@@ -994,7 +973,7 @@ function Homepage() {
               </div>
               <div className="content-stretch flex flex-[382_0_0] flex-col items-start min-w-px relative" data-node-id="554:11918" data-name="Container">
                 <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="554:11919" data-name="Heading 2">
-                  <p className="[word-break:break-word] font-inter font-bold leading-[30px] not-italic relative shrink-0 text-[25px] text-[color:var(--hyclinics-forest,#0f1a16)] tracking-[var(--static\/display-medium\/tracking,0px)] w-[382px]" data-node-id="554:11920">{`Website Design & Development`}</p>
+                  <p className="[word-break:break-word] font-inter font-bold leading-[30px] not-italic relative shrink-0 text-[25px] text-[color:var(--hyclinics-forest,#0f1a16)] tracking-[var(--static\/display-medium\/tracking,0px)] w-[382px]">Website Design &amp; Development</p>
                 </div>
                 <div className="content-stretch flex flex-col items-start pt-[11px] relative shrink-0 w-full" data-node-id="554:11921" data-name="Paragraph">
                   <p className="[word-break:break-word] font-inter font-normal leading-[28px] not-italic relative shrink-0 text-[17px] text-[color:var(--slate,#455a50)] tracking-[var(--static\/display-medium\/tracking,0px)] w-[382px]" data-node-id="554:11922">
@@ -1060,9 +1039,7 @@ function Homepage() {
               </div>
               <div className="content-stretch flex flex-[382_0_0] flex-col items-start min-w-px relative" data-node-id="554:11993" data-name="Container">
                 <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="554:11994" data-name="Heading 2">
-                  <Link href="/services/ai-search-visibility" className="contents"><p className="[word-break:break-word] font-inter font-bold leading-[30px] not-italic relative shrink-0 text-[25px] text-[color:var(--hyclinics-forest,#0f1a16)] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap" data-node-id="554:11995">
-                    AI Search Visibility
-                  </p></Link>
+                  <Link href="/services/ai-search-visibility" className="contents"><p className="[word-break:break-word] font-inter font-bold leading-[30px] not-italic relative shrink-0 text-[25px] text-[color:var(--hyclinics-forest,#0f1a16)] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap">AI Search Visibility</p></Link>
                 </div>
                 <div className="content-stretch flex flex-col items-start pt-[11px] relative shrink-0 w-full" data-node-id="554:11996" data-name="Paragraph">
                   <p className="[word-break:break-word] font-inter font-normal leading-[28px] not-italic relative shrink-0 text-[17px] text-[color:var(--slate,#455a50)] tracking-[var(--static\/display-medium\/tracking,0px)] w-[382px]" data-node-id="554:11997">
@@ -1260,7 +1237,7 @@ function Homepage() {
               </div>
               <div className="content-stretch flex flex-[382_0_0] flex-col items-start min-w-px relative" data-node-id="554:12081" data-name="Container">
                 <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="554:12082" data-name="Heading 2">
-                  <p className="[word-break:break-word] font-inter font-bold leading-[30px] not-italic relative shrink-0 text-[25px] text-[color:var(--hyclinics-forest,#0f1a16)] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap" data-node-id="554:12083">{`Local Listings & Visibility`}</p>
+                  <p className="[word-break:break-word] font-inter font-bold leading-[30px] not-italic relative shrink-0 text-[25px] text-[color:var(--hyclinics-forest,#0f1a16)] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap">Local Listings &amp; Visibility</p>
                 </div>
                 <div className="content-stretch flex flex-col items-start pt-[11px] relative shrink-0 w-full" data-node-id="554:12084" data-name="Paragraph">
                   <p className="[word-break:break-word] font-inter font-normal leading-[28px] not-italic relative shrink-0 text-[17px] text-[color:var(--slate,#455a50)] tracking-[var(--static\/display-medium\/tracking,0px)] w-[382px]" data-node-id="554:12085">
@@ -1457,9 +1434,7 @@ function Homepage() {
               </div>
               <div className="content-stretch flex flex-[382_0_0] flex-col items-start min-w-px relative" data-node-id="554:12170" data-name="Container">
                 <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="554:12171" data-name="Heading 2">
-                  <Link href="/services/social-media-management" className="contents"><p className="[word-break:break-word] font-inter font-bold leading-[30px] not-italic relative shrink-0 text-[25px] text-[color:var(--hyclinics-forest,#0f1a16)] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap" data-node-id="554:12172">
-                    Social Media Management
-                  </p></Link>
+                  <Link href="/services/social-media-management" className="contents"><p className="[word-break:break-word] font-inter font-bold leading-[30px] not-italic relative shrink-0 text-[25px] text-[color:var(--hyclinics-forest,#0f1a16)] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap">Social Media Management</p></Link>
                 </div>
                 <div className="content-stretch flex flex-col items-start pt-[11px] relative shrink-0 w-full" data-node-id="554:12173" data-name="Paragraph">
                   <p className="[word-break:break-word] font-inter font-normal leading-[28px] not-italic relative shrink-0 text-[17px] text-[color:var(--slate,#455a50)] tracking-[var(--static\/display-medium\/tracking,0px)] w-[382px]" data-node-id="554:12174">
@@ -1670,8 +1645,7 @@ function Homepage() {
               </div>
               <div className="content-stretch flex flex-[382_0_0] flex-col items-start min-w-px relative" data-node-id="554:12262" data-name="Container">
                 <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="554:12263" data-name="Heading 2">
-                  <Link href="/services/monthly-performance-reports" className="[word-break:break-word] block cursor-pointer font-inter font-bold leading-[0] not-italic relative shrink-0 text-[25px] text-[color:var(--hyclinics-forest,#0f1a16)] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap" data-node-id="554:12264">
-                    <p className="leading-[30px]">Monthly Performance Reports</p>
+                  <Link href="/services/monthly-performance-reports" className="[word-break:break-word] block cursor-pointer font-inter font-bold leading-[0] not-italic relative shrink-0 text-[25px] text-[color:var(--hyclinics-forest,#0f1a16)] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap" data-node-id="554:12264"><p className="leading-[30px]">Monthly Performance Reports</p>
                   </Link>
                 </div>
                 <div className="content-stretch flex flex-col items-start pt-[11px] relative shrink-0 w-full" data-node-id="554:12265" data-name="Paragraph">
@@ -1907,9 +1881,7 @@ function Homepage() {
               </p>
             </div>
             <div className="content-stretch flex flex-col items-start max-w-[478px] relative shrink-0 w-full" data-node-id="554:12366" data-name="Heading 1">
-              <p className="[word-break:break-word] font-manrope font-medium leading-[50px] relative shrink-0 text-[42px] text-white w-[478px]" data-node-id="554:12367">
-                Deep-tech AI. Real marketing expertise. Your approval.
-              </p>
+              <RevealText as="h2" text="Deep-tech AI. Real marketing expertise. Your approval." className="[word-break:break-word] font-manrope font-medium leading-[50px] relative shrink-0 text-[42px] text-white w-[478px]" />
             </div>
             <div className="content-stretch flex flex-col items-start max-w-[410px] relative shrink-0 w-full" data-node-id="554:12368" data-name="Paragraph">
               <p className="[word-break:break-word] font-inter font-normal leading-[26px] not-italic relative shrink-0 text-[19px] text-[color:var(--chalk,#f0f3ef)] tracking-[var(--static\/display-medium\/tracking,0px)] w-[456px]" data-node-id="554:12369">
@@ -2022,9 +1994,7 @@ function Homepage() {
               </p>
             </div>
             <div className="content-stretch flex flex-col h-[69px] items-start pt-[10px] relative shrink-0 w-[1280px]" data-node-id="554:12417" data-name="Heading 1">
-              <p className="[word-break:break-word] font-manrope font-medium leading-[50px] relative shrink-0 text-[42px] text-[color:var(--color-text-primary,white)] whitespace-nowrap" data-node-id="554:12418">
-                Why practices choose HyClinics.
-              </p>
+              <RevealText as="h2" text="Why practices choose HyClinics." className="[word-break:break-word] font-manrope font-medium leading-[50px] relative shrink-0 text-[42px] text-[color:var(--color-text-primary,white)] whitespace-nowrap" />
             </div>
             <div className="content-stretch flex flex-col items-start pt-[15px] relative shrink-0 w-full" data-node-id="554:12419" data-name="Paragraph:margin">
               <p className="[word-break:break-word] font-inter font-normal leading-[26px] not-italic relative shrink-0 text-[19px] text-[color:var(--chalk,#f0f3ef)] tracking-[var(--static\/display-medium\/tracking,0px)] w-[1220px]" data-node-id="554:12420">
@@ -2294,14 +2264,7 @@ function Homepage() {
           <p className="absolute font-inter font-bold leading-[16px] left-0 not-italic text-[24px] text-[color:var(--muted,#d1ded5)] top-0 tracking-[7.5%] w-[530px]" data-node-id="554:12586">
             PRACTICE SUPPORT
           </p>
-          <div className="absolute font-manrope font-medium leading-[0] left-0 text-[75px] text-[color:var(--white,white)] top-[41px] tracking-[-5.6%] w-[600px]" data-node-id="554:12587">
-            <p className="leading-[76.875px] mb-0">Let’s look at</p>
-            <p>
-              <span className="leading-[76.875px]">your listi</span>
-              <span className="leading-[76.875px]">n</span>
-              <span className="leading-[76.875px]">g.</span>
-            </p>
-          </div>
+          <RevealText text="Let’s look at your listing." className="absolute font-manrope font-medium leading-[76.875px] left-0 text-[75px] text-[color:var(--white,white)] top-[41px] tracking-[-5.6%] w-[600px]" />
           <p className="absolute font-inter font-normal leading-[0] left-0 not-italic text-[0px] text-[color:var(--muted,#d1ded5)] top-[221px] tracking-[-1.7%] w-[382px]" data-node-id="554:12588">
             <span className="leading-[28px] text-[19px]">Share your practice details. We’ll</span>
             <span className="leading-[28px] text-[19px]">{` `}</span>

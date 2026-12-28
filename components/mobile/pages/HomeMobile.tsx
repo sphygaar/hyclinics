@@ -1,6 +1,9 @@
 import Link from "next/link";
 import Image from "next/image";
 import MobileNav from "@/components/mobile/MobileNav";
+import FlowingHeroGradient from "@/components/motion/FlowingHeroGradient";
+import HeroHeadlineReveal from "@/components/motion/HeroHeadlineReveal";
+import RevealText from "@/components/motion/RevealText";
 import ContactForm from "@/components/ContactForm";
 import { HomeFaq } from "@/components/mobile/HomeInteractive";
 import { MBtn, MPage, MobileFooter } from "@/components/mobile/ui";
@@ -115,10 +118,10 @@ export default function HomeMobile() {
   return (
     <MPage>
       <section className="relative flex min-h-[501px] flex-col items-center overflow-hidden px-5 pb-[69px] pt-[103px] text-center text-white">
-        <Image src="/assets/7cbe2129612ea5a0.png" alt="" fill preload sizes="1152px" className="object-cover" />
+        <FlowingHeroGradient><Image src="/assets/7cbe2129612ea5a0.png" alt="" fill preload sizes="1152px" className="object-cover" /></FlowingHeroGradient>
         <MobileNav />
         <p className="relative m-0 flex h-[21px] items-center rounded-full border border-white/20 bg-[#0f1a16]/55 px-[7px] text-[10px] font-medium uppercase">Your one-stop dental marketing partner</p>
-        <h1 className="relative m-0 mt-[29px] font-manrope text-[36px] font-medium leading-[41px]">Good care deserves<br />to be known.</h1>
+        <HeroHeadlineReveal lines={["Good care deserves", "to be known."]} className="relative m-0 mt-[29px] font-manrope text-[36px] font-medium leading-[41px]" />
         <p className="relative m-0 mt-[28px] max-w-[330px] text-[15px] leading-[17px]">We help nearby patients find and choose your practice on Google Search, Maps and AI.</p>
         <Link href="/free-audit" className="relative mt-[29px] flex h-[50px] w-full max-w-[310px] items-center justify-between rounded-[25px] bg-[#0f1a16]/30 pl-[24px] pr-[7px]">
           <span className="text-[14px]">yourpractice.co.us</span>
@@ -130,13 +133,13 @@ export default function HomeMobile() {
       <section className="bg-[linear-gradient(0deg,#33785c_1.7%,#57936f_22.6%,#c4d9d4_43.3%,#fff_83.1%)] pb-[60px] pt-[31px]">
         <div className="px-5">
           <p className={`${EYEBROW} text-[#5eaf8e]`}>How patients choose</p>
-          <h2 className={`${H2} mt-[18px] text-[#0f1a16]`}>Finding a dentist close to home often starts with Google and AI.</h2>
+          <RevealText text="Finding a dentist close to home often starts with Google and AI." className={`${H2} mt-[18px] text-[#0f1a16]`} />
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src="/hyclinics/local-visibility.svg" alt="Practice at the centre of a 3 and 5 mile radius" loading="lazy" className="mx-auto mt-[44px] block h-auto w-full max-w-[400px]" />
           <p className="m-0 mt-[35px] text-center font-manrope text-[20px] font-medium capitalize leading-[24px] tracking-[0.02em] text-[#33785c] max-[439px]:text-[18px] max-[389px]:text-[16px]">We focus on the 3-5 miles around you.</p>
         </div>
         <div className="mx-[11.36%] mt-[42px] overflow-hidden rounded-[27px] border border-[#d8e7df] bg-[#90b8a4] bg-[radial-gradient(ellipse_48%_62%_at_46%_52%,#428167_0%,#6b9c88_50%,#98bdac_100%)] pb-[26px]">
-          <h3 className="m-0 px-[37px] pt-[29px] max-[399px]:px-[20px] font-manrope text-[18px] font-medium leading-[21px] text-[#063f35]">Top influences when patients choose a new doctor.</h3>
+          <RevealText as="h3" once text="Top influences when patients choose a new doctor." className="m-0 px-[37px] pt-[29px] max-[399px]:px-[20px] font-manrope text-[18px] font-medium leading-[21px] text-[#063f35]" />
           <div tabIndex={0} role="region" aria-label="Top influences, scroll sideways" className="mt-[26px] flex snap-x snap-mandatory scroll-px-[37px] gap-[13px] overflow-x-auto px-[37px] pb-[4px] max-[399px]:scroll-px-[20px] max-[399px]:px-[20px] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
             {INFLUENCES.map((c) => (
               <div key={c.title} className="w-[269px] max-w-[calc(100%+17px)] max-[399px]:max-w-[calc(100%-6px)] flex-none snap-start rounded-[17px] border border-[#e7efe9] bg-white p-[8px] pb-[14px]">
@@ -155,7 +158,7 @@ export default function HomeMobile() {
 
       <section className="-mt-px bg-[linear-gradient(180deg,#33785c_2%,#57936f_24.2%,#77b4a4_48.6%,#c4d9d4_61.2%,#fff_97.1%)] px-5 pb-[56px] pt-[22px]">
         <p className={`${EYEBROW} text-[#c1d5cc]`}>What your patients are asking</p>
-        <h2 className={`${H2} mt-[18px] text-white`}>The questions are simple. Finding your practice should be just as easy.</h2>
+        <RevealText text="The questions are simple. Finding your practice should be just as easy." className={`${H2} mt-[18px] text-white`} />
         <div className="mt-[33px] flex flex-col gap-[31px]">
           <AskWindow tab="Google Search" icon="G" sub="Search and Maps" label="Search" query="Who is the best orthodontist near me?" action={<Arrow />}
             lead={<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" className="ml-[2px]" aria-hidden="true"><circle cx="9.5" cy="7" r="4.3" /><path d="M6.3 10.200L4 12.5" /></svg>}>
@@ -177,21 +180,21 @@ export default function HomeMobile() {
         </div>
       </section>
 
-<section style={{ background: "#f3f8f5", padding: "56px 20px" }}><div style={{ fontSize: "12px", fontWeight: "700", letterSpacing: ".14em", textTransform: "uppercase", color: "#2f7a5c" }}>What we work to deliver in 3 months</div><h2 style={{ margin: "12px 0 0", fontFamily: "var(--font-manrope)", fontWeight: "600", letterSpacing: "-.03em", fontSize: "30px", lineHeight: "1.12", color: "#0f1a16" }}>A stronger online presence wherever patients search and scroll.</h2><div style={{ display: "grid", gridTemplateColumns: "repeat(2,minmax(0,1fr))", gap: "12px", marginTop: "24px" }}><div style={{ background: "#fff", border: "1px solid #d5e5db", borderRadius: "18px", padding: "16px", minHeight: "104px", display: "flex", flexDirection: "column", justifyContent: "space-between" }}><div style={{ fontFamily: "var(--font-manrope)", fontWeight: "700", fontSize: "17px", lineHeight: "1.2" }}>Top 3 on Google Maps</div><div style={{ fontSize: "12px", color: "#2f7a5c", fontWeight: "600" }}>Visibility goal</div></div><div style={{ background: "#fff", border: "1px solid #d5e5db", borderRadius: "18px", padding: "16px", minHeight: "104px", display: "flex", flexDirection: "column", justifyContent: "space-between" }}><div style={{ fontFamily: "var(--font-manrope)", fontWeight: "700", fontSize: "17px", lineHeight: "1.2" }}>Page 1 on Google Search</div><div style={{ fontSize: "12px", color: "#2f7a5c", fontWeight: "600" }}>Visibility goal</div></div><div style={{ background: "#fff", border: "1px solid #d5e5db", borderRadius: "18px", padding: "16px", minHeight: "104px", display: "flex", flexDirection: "column", justifyContent: "space-between" }}><div style={{ fontFamily: "var(--font-manrope)", fontWeight: "700", fontSize: "17px", lineHeight: "1.2" }}>Recommended by AI Platforms</div><div style={{ fontSize: "12px", color: "#2f7a5c", fontWeight: "600" }}>Visibility goal</div></div><div style={{ background: "#fff", border: "1px solid #d5e5db", borderRadius: "18px", padding: "16px", minHeight: "104px", display: "flex", flexDirection: "column", justifyContent: "space-between" }}><div style={{ fontFamily: "var(--font-manrope)", fontWeight: "700", fontSize: "17px", lineHeight: "1.2" }}>A Consistent Brand on Social</div><div style={{ fontSize: "12px", color: "#2f7a5c", fontWeight: "600" }}>Visibility goal</div></div></div></section>
+<section style={{ background: "#f3f8f5", padding: "56px 20px" }}><div style={{ fontSize: "12px", fontWeight: "700", letterSpacing: ".14em", textTransform: "uppercase", color: "#2f7a5c" }}>What we work to deliver in 3 months</div><RevealText text="A stronger online presence wherever patients search and scroll." style={{ margin: "12px 0 0", fontFamily: "var(--font-manrope)", fontWeight: "600", letterSpacing: "-.03em", fontSize: "30px", lineHeight: "1.12", color: "#0f1a16" }} /><div style={{ display: "grid", gridTemplateColumns: "repeat(2,minmax(0,1fr))", gap: "12px", marginTop: "24px" }}><div style={{ background: "#fff", border: "1px solid #d5e5db", borderRadius: "18px", padding: "16px", minHeight: "104px", display: "flex", flexDirection: "column", justifyContent: "space-between" }}><div style={{ fontFamily: "var(--font-manrope)", fontWeight: "700", fontSize: "17px", lineHeight: "1.2" }}>Top 3 on Google Maps</div><div style={{ fontSize: "12px", color: "#2f7a5c", fontWeight: "600" }}>Visibility goal</div></div><div style={{ background: "#fff", border: "1px solid #d5e5db", borderRadius: "18px", padding: "16px", minHeight: "104px", display: "flex", flexDirection: "column", justifyContent: "space-between" }}><div style={{ fontFamily: "var(--font-manrope)", fontWeight: "700", fontSize: "17px", lineHeight: "1.2" }}>Page 1 on Google Search</div><div style={{ fontSize: "12px", color: "#2f7a5c", fontWeight: "600" }}>Visibility goal</div></div><div style={{ background: "#fff", border: "1px solid #d5e5db", borderRadius: "18px", padding: "16px", minHeight: "104px", display: "flex", flexDirection: "column", justifyContent: "space-between" }}><div style={{ fontFamily: "var(--font-manrope)", fontWeight: "700", fontSize: "17px", lineHeight: "1.2" }}>Recommended by AI Platforms</div><div style={{ fontSize: "12px", color: "#2f7a5c", fontWeight: "600" }}>Visibility goal</div></div><div style={{ background: "#fff", border: "1px solid #d5e5db", borderRadius: "18px", padding: "16px", minHeight: "104px", display: "flex", flexDirection: "column", justifyContent: "space-between" }}><div style={{ fontFamily: "var(--font-manrope)", fontWeight: "700", fontSize: "17px", lineHeight: "1.2" }}>A Consistent Brand on Social</div><div style={{ fontSize: "12px", color: "#2f7a5c", fontWeight: "600" }}>Visibility goal</div></div></div></section>
 
       <section className="bg-white px-5 pb-[84px] pt-[53px]">
         <p className={`${EYEBROW} text-[#5eaf8e]`}>How we work</p>
-        <h2 className={`${H2} mt-[27px] text-[#0f1a16]`}>Your first three months and beyond.</h2>
+        <RevealText text="Your first three months and beyond." className={`${H2} mt-[27px] text-[#0f1a16]`} />
         <p className="m-0 mt-[49px] text-[15px] leading-[23px] text-[#455a50]">See what we build in month one, the visibility goals we work toward, and what we manage each month.</p>
         <div className="mt-[47px] rounded-[27px] border border-[#e4ebe5] bg-[length:100%_100%] px-[10px] pb-[13px] pt-[43px]" style={{ backgroundImage: MONTH_BG }}>
           <div className="px-[31px]">
             <p className={`${EYEBROW} text-[16px] text-[#063f35]`}>Month 1</p>
-            <h3 className="m-0 mt-[14px] max-w-[305px] font-manrope text-[18px] font-medium leading-[21px] text-white">We start by getting every detail of your online presence right.</h3>
+            <RevealText as="h3" once text="We start by getting every detail of your online presence right." className="m-0 mt-[14px] max-w-[305px] font-manrope text-[18px] font-medium leading-[21px] text-white" />
             <div className="mt-[49px]"><Checks items={MONTH_ONE} dark /></div>
           </div>
           <div className="mt-[26px] rounded-[20px] border border-[#d8e7df] bg-white px-[31px] pb-[37px] pt-[33px]">
             <p className={`${EYEBROW} text-[16px] text-[#5eaf8e]`}>Every month thereafter</p>
-            <h3 className="m-0 mt-[14px] max-w-[305px] font-manrope text-[18px] font-medium leading-[21px] text-[#0f1a16]">Keep your practice easy to find and hard to overlook.</h3>
+            <RevealText as="h3" once text="Keep your practice easy to find and hard to overlook." className="m-0 mt-[14px] max-w-[305px] font-manrope text-[18px] font-medium leading-[21px] text-[#0f1a16]" />
             <div className="mt-[49px]"><Checks items={EVERY_MONTH} /></div>
           </div>
         </div>
@@ -224,7 +227,7 @@ export default function HomeMobile() {
         <div className="mt-[32px]"><MBtn href="/services" kind="outline" full>See all 7 services</MBtn></div>
       </section>
 
-<section style={{ background: "linear-gradient(180deg,#2f6a52,#173529)", padding: "56px 20px" }}><div style={{ fontSize: "12px", fontWeight: "700", letterSpacing: ".14em", textTransform: "uppercase", color: "#cfe8da" }}>Why it works</div><h2 style={{ margin: "12px 0 0", fontFamily: "var(--font-manrope)", fontWeight: "600", letterSpacing: "-.03em", fontSize: "30px", lineHeight: "1.12", color: "#fff" }}>Deep-tech AI. Real marketing expertise. Your approval.</h2><p style={{ margin: "14px 0 0", fontSize: "16px", lineHeight: "1.55", color: "#dcebe3" }}>Our AI does the heavy lifting. Our marketing experts shape it into work that sounds like your practice. You give the final go-ahead.</p>
+<section style={{ background: "linear-gradient(180deg,#2f6a52,#173529)", padding: "56px 20px" }}><div style={{ fontSize: "12px", fontWeight: "700", letterSpacing: ".14em", textTransform: "uppercase", color: "#cfe8da" }}>Why it works</div><RevealText text="Deep-tech AI. Real marketing expertise. Your approval." style={{ margin: "12px 0 0", fontFamily: "var(--font-manrope)", fontWeight: "600", letterSpacing: "-.03em", fontSize: "30px", lineHeight: "1.12", color: "#fff" }} /><p style={{ margin: "14px 0 0", fontSize: "16px", lineHeight: "1.55", color: "#dcebe3" }}>Our AI does the heavy lifting. Our marketing experts shape it into work that sounds like your practice. You give the final go-ahead.</p>
 <div style={{ position: "relative", marginTop: "24px", aspectRatio: "320 / 163", borderRadius: "12px", overflow: "hidden", border: "1px solid #d8e7df" }}>
 <Image src="/assets/ead42df52bed6498.png" alt="A dental professional talking with a patient" fill sizes="(min-width: 680px) 640px, 100vw" style={{ objectFit: "cover", objectPosition: "50% 54%" }} />
 </div><div style={{ marginTop: "22px" }}><div style={{ display: "flex", gap: "16px", padding: "18px 0", borderTop: "1px solid rgba(255,255,255,.2)" }}><div style={{ flex: "none", width: "40px", height: "40px", borderRadius: "20px", background: "rgba(255,255,255,.14)", color: "#fff", fontWeight: "700", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "14px" }}>01</div><div><div style={{ fontFamily: "var(--font-manrope)", fontWeight: "700", fontSize: "19px", color: "#fff" }}>The brief</div><p style={{ margin: "4px 0 0", fontSize: "15px", lineHeight: "1.5", color: "#dcebe3" }}>We learn about your practice, your goals and how you show up online today.</p></div></div><div style={{ display: "flex", gap: "16px", padding: "18px 0", borderTop: "1px solid rgba(255,255,255,.2)" }}><div style={{ flex: "none", width: "40px", height: "40px", borderRadius: "20px", background: "rgba(255,255,255,.14)", color: "#fff", fontWeight: "700", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "14px" }}>02</div><div><div style={{ fontFamily: "var(--font-manrope)", fontWeight: "700", fontSize: "19px", color: "#fff" }}>The plan</div><p style={{ margin: "4px 0 0", fontSize: "15px", lineHeight: "1.5", color: "#dcebe3" }}>Our AI and marketing team build a strategy around your services, patients and growth goals.</p></div></div><div style={{ display: "flex", gap: "16px", padding: "18px 0", borderTop: "1px solid rgba(255,255,255,.2)" }}><div style={{ flex: "none", width: "40px", height: "40px", borderRadius: "20px", background: "rgba(255,255,255,.14)", color: "#fff", fontWeight: "700", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "14px" }}>03</div><div><div style={{ fontFamily: "var(--font-manrope)", fontWeight: "700", fontSize: "19px", color: "#fff" }}>The check</div><p style={{ margin: "4px 0 0", fontSize: "15px", lineHeight: "1.5", color: "#dcebe3" }}>Our experts refine every piece of content and every campaign.</p></div></div><div style={{ display: "flex", gap: "16px", padding: "18px 0", borderTop: "1px solid rgba(255,255,255,.2)" }}><div style={{ flex: "none", width: "40px", height: "40px", borderRadius: "20px", background: "rgba(255,255,255,.14)", color: "#fff", fontWeight: "700", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "14px" }}>04</div><div><div style={{ fontFamily: "var(--font-manrope)", fontWeight: "700", fontSize: "19px", color: "#fff" }}>Your call</div><p style={{ margin: "4px 0 0", fontSize: "15px", lineHeight: "1.5", color: "#dcebe3" }}>You approve, it publishes.</p></div></div></div></section>
@@ -232,7 +235,7 @@ export default function HomeMobile() {
       <section className="bg-[#c4d9d4] bg-[length:100%_100%] pb-[60px] pt-[73px] text-white" style={{ backgroundImage: DIFFERENCE_BG }}>
         <div className="px-10">
           <p className={`${EYEBROW} text-[#c1d5cc]`}>The HyClinics difference</p>
-          <h2 className={`${H2} mt-[32px]`}>Why practices choose HyClinics.</h2>
+          <RevealText text="Why practices choose HyClinics." className={`${H2} mt-[32px]`} />
           <p className="m-0 max-w-[357px] mt-[33px] text-[15px] leading-[26px] text-[#edf4ee]">From the treatments you offer to the people behind them, we make your online presence shine through and feel unmistakably yours.</p>
         </div>
         <div tabIndex={0} role="region" aria-label="Comparison table, scroll sideways" className="mx-10 mt-[42px] overflow-x-auto rounded-l-[16px] border-l border-[#d8e7df] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
@@ -263,14 +266,14 @@ export default function HomeMobile() {
 
       <section className="bg-white px-5 pb-[25px] pt-[29px]">
         <p className={`${EYEBROW} text-[#5eaf8e]`}>Help center</p>
-        <h2 className={`${H2} mt-[31px] text-[#0f1a16]`}>Frequently asked questions</h2>
+        <RevealText text="Frequently asked questions" className={`${H2} mt-[31px] text-[#0f1a16]`} />
         <p className="m-0 mt-[35px] max-w-[360px] text-[15px] leading-[23px] text-[#455a50]">Find answers about HyClinics, our work, what you get with a free audit and more.</p>
         <div className="mt-[57px]"><HomeFaq /></div>
       </section>
 
       <section className="bg-[#0f1a16] px-5 pt-[28px] text-white">
         <p className={`${EYEBROW} text-[#d1ded5]`}>Practice support</p>
-        <h2 className={`${H2} mt-[13px]`}>Let’s look at your listing.</h2>
+        <RevealText text="Let’s look at your listing." className={`${H2} mt-[13px]`} />
         <p className="m-0 mt-[12px] max-w-[340px] text-[15px] leading-[23px] text-[#d1ded5]">Share your practice details. We’ll review how your listing appears to nearby patients.</p>
         <ContactForm mobile />
       </section>

@@ -153,12 +153,12 @@ function FreeAuditDesktop() {
                 <div className="col-2 content-stretch flex flex-col items-start justify-self-stretch relative row-4 self-stretch shrink-0">
                   <div className="content-stretch flex flex-col items-start relative shrink-0 w-full">
                     <p className="[word-break:break-word] font-inter font-bold leading-[0] not-italic relative shrink-0 text-[#152b23] text-[14px] whitespace-nowrap">
-                      <span className="leading-[21px]">{`State or county `}</span>
+                      <span className="leading-[21px]">{`State `}</span>
                       <span className="leading-[21px] text-[#265c48]">*</span>
                     </p>
                   </div>
                   <div className="content-stretch flex flex-col items-start pt-[5px] relative shrink-0 w-full">
-                    <input className="bg-[#fafcfb] border border-[#cdded2] border-solid rounded-[9px] px-[12px] py-[9px] h-[43px] w-full font-inter text-[14px] leading-[21px] text-[#152b23] placeholder:text-[#61796d] outline-none focus:border-[#5eaf8e]" type="text" name="state" maxLength={AUDIT_MAX.state} placeholder="Enter state or county" value={f.state} onChange={(e) => setF({ ...f, state: e.target.value })} required />
+                    <input className="bg-[#fafcfb] border border-[#cdded2] border-solid rounded-[9px] px-[12px] py-[9px] h-[43px] w-full font-inter text-[14px] leading-[21px] text-[#152b23] placeholder:text-[#61796d] outline-none focus:border-[#5eaf8e]" type="text" name="state" maxLength={AUDIT_MAX.state} placeholder="Enter state" value={f.state} onChange={(e) => setF({ ...f, state: e.target.value })} required />
                   </div>
                 </div>
                 <div className="col-1 content-stretch flex flex-col items-start justify-self-stretch relative row-5 self-stretch shrink-0">
