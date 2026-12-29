@@ -253,7 +253,7 @@ function ServicesPage() {
             </div>
           </div>
         </div>
-        <div className="border-[#e5ece7] border-solid border-t content-stretch flex gap-[66px] items-center pt-[48px] relative shrink-0" data-node-id="468:6647" data-name="Section">
+        <div className="content-stretch flex gap-[66px] items-center pt-[48px] relative shrink-0" data-node-id="468:6647" data-name="Section">
           <div className="content-stretch flex gap-[18px] items-start relative shrink-0 w-[428px]" data-node-id="468:6648" data-name="Container">
             <div className="content-stretch flex flex-col items-start relative shrink-0 w-[28px]" data-node-id="468:6649" data-name="Text">
               <p className="[word-break:break-word] font-inter font-bold leading-[28px] not-italic relative shrink-0 text-[#24694d] text-[14px] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap" data-node-id="468:6650">
@@ -477,7 +477,7 @@ function ServicesPage() {
             </div>
           </div>
         </div>
-        <div className="border-[#e5ece7] border-solid border-t content-stretch flex gap-[66px] items-center pt-[48px] relative shrink-0" data-node-id="468:6744" data-name="Section">
+        <div className="content-stretch flex gap-[66px] items-center pt-[48px] relative shrink-0" data-node-id="468:6744" data-name="Section">
           <div className="content-stretch flex gap-[18px] items-start relative shrink-0 w-[428px]" data-node-id="468:6745" data-name="Container">
             <div className="content-stretch flex flex-col items-start relative shrink-0 w-[28px]" data-node-id="468:6746" data-name="Text">
               <p className="[word-break:break-word] font-inter font-bold leading-[28px] not-italic relative shrink-0 text-[#24694d] text-[14px] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap" data-node-id="468:6747">
@@ -650,7 +650,7 @@ function ServicesPage() {
             </div>
           </div>
         </div>
-        <div className="border-[#e5ece7] border-solid border-t content-stretch flex gap-[66px] items-center pt-[48px] relative shrink-0" data-node-id="468:6819" data-name="Section">
+        <div className="content-stretch flex gap-[66px] items-center pt-[48px] relative shrink-0" data-node-id="468:6819" data-name="Section">
           <div className="content-stretch flex gap-[18px] items-start relative shrink-0 w-[428px]" data-node-id="468:6820" data-name="Container">
             <div className="content-stretch flex flex-col items-start relative shrink-0 w-[28px]" data-node-id="468:6821" data-name="Text">
               <p className="[word-break:break-word] font-inter font-bold leading-[28px] not-italic relative shrink-0 text-[#24694d] text-[14px] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap" data-node-id="468:6822">
@@ -850,7 +850,7 @@ function ServicesPage() {
             </div>
           </div>
         </div>
-        <div className="border-[#e5ece7] border-solid border-t content-stretch flex gap-[66px] items-center pt-[48px] relative shrink-0" data-node-id="468:6907" data-name="Section">
+        <div className="content-stretch flex gap-[66px] items-center pt-[48px] relative shrink-0" data-node-id="468:6907" data-name="Section">
           <div className="content-stretch flex gap-[18px] items-start relative shrink-0 w-[428px]" data-node-id="468:6908" data-name="Container">
             <div className="content-stretch flex flex-col items-start relative shrink-0 w-[28px]" data-node-id="468:6909" data-name="Text">
               <p className="[word-break:break-word] font-inter font-bold leading-[28px] not-italic relative shrink-0 text-[#24694d] text-[14px] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap" data-node-id="468:6910">
@@ -1047,7 +1047,7 @@ function ServicesPage() {
             </div>
           </div>
         </div>
-        <div className="border-[#e5ece7] border-solid border-t content-stretch flex gap-[66px] items-center pt-[48px] relative shrink-0" data-node-id="468:6996" data-name="Section">
+        <div className="content-stretch flex gap-[66px] items-center pt-[48px] relative shrink-0" data-node-id="468:6996" data-name="Section">
           <div className="content-stretch flex gap-[18px] items-start relative shrink-0 w-[428px]" data-node-id="468:6997" data-name="Container">
             <div className="content-stretch flex flex-col items-start relative shrink-0 w-[28px]" data-node-id="468:6998" data-name="Text">
               <p className="[word-break:break-word] font-inter font-bold leading-[28px] not-italic relative shrink-0 text-[#24694d] text-[14px] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap" data-node-id="468:6999">
@@ -1260,7 +1260,7 @@ function ServicesPage() {
             </div>
           </div>
         </div>
-        <div className="border-[#e5ece7] border-solid border-t content-stretch flex gap-[66px] items-center pt-[48px] relative shrink-0" data-node-id="468:7088" data-name="Section">
+        <div className="content-stretch flex gap-[66px] items-center pt-[48px] relative shrink-0" data-node-id="468:7088" data-name="Section">
           <div className="content-stretch flex gap-[18px] items-start relative shrink-0 w-[428px]" data-node-id="468:7089" data-name="Container">
             <div className="content-stretch flex flex-col items-start relative shrink-0 w-[28px]" data-node-id="468:7090" data-name="Text">
               <p className="[word-break:break-word] font-inter font-bold leading-[28px] not-italic relative shrink-0 text-[#24694d] text-[14px] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap" data-node-id="468:7091">

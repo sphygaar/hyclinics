@@ -12,7 +12,7 @@ export default function SpecialtyMobile({ s }: { s: Specialty }) {
     <MPage>
       <section className="relative flex flex-col gap-[18px] bg-[linear-gradient(180deg,#c6dcd1_0%,#7db39b_20%,#3d7c62_62%,#4f9a7b_100%)] px-5 pb-11 pt-[104px] text-white">
         <MobileNav />
-        <div className="self-start rounded-[14px] bg-[#0f1a16]/50 px-[14px] py-2 text-[11px] font-semibold uppercase tracking-[.12em] text-white">{s.eyebrow}</div>
+        <div className="self-start rounded-full bg-[#0f1a16]/50 px-[14px] py-2 text-[11px] font-semibold uppercase tracking-[.12em] text-white">{s.eyebrow}</div>
         <h1 className={`m-0 ${HEAD} text-[38px] leading-[1.06] text-white`}>{s.title.join(" ")}</h1>
         {s.lead.map((p) => <p key={p} className="m-0 text-[17px] leading-[1.5] text-white">{p}</p>)}
         <div><MBtn href="/free-audit" kind="light">Free Audit</MBtn></div>

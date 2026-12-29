@@ -10,7 +10,7 @@ export default function FaqInteractive() {
     const root = document.querySelector('[data-name="Search and topic controls"]')?.parentElement;
     if (!root) return;
     const input = root.querySelector<HTMLInputElement>("#faq-search");
-    const select = root.querySelector<HTMLSelectElement>("#faq-topic");
+    const select = root.querySelector<HTMLInputElement>("#faq-topic");
     const sections = Array.from(root.children).filter(
       (el) => el.querySelector(':scope > [data-name="Topic heading"]')
     ) as HTMLElement[];
@@ -78,16 +78,6 @@ export default function FaqInteractive() {
       row.addEventListener("click", h);
       cleanups.push(() => row.removeEventListener("click", h));
     });
-
-    // topic dropdown options
-    if (select && select.options.length <= 1) {
-      data.forEach((d, i) => {
-        const o = document.createElement("option");
-        o.value = String(i);
-        o.textContent = d.title;
-        select.appendChild(o);
-      });
-    }
 
     // empty state
     let empty = root.querySelector<HTMLElement>("#faq-empty");

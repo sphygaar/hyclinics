@@ -1,6 +1,6 @@
 "use client";
 import { useState } from "react";
-import Link from "next/link";
+import PlusMinus from "@/components/PlusMinus";
 import faqs from "@/lib/service-faqs.json";
 import RevealText from "@/components/motion/RevealText";
 import HyClinicsButton from "@/components/hyclinics-button/HyClinicsButton";
@@ -33,11 +33,7 @@ export default function ServiceFaq({ slug, actions = false }: { slug: keyof type
                   className={`flex min-h-[30px] w-full items-center justify-between gap-[18px] text-left ${canToggle ? "cursor-pointer" : "cursor-default"}`}
                 >
                   <span className="font-manrope text-[23px] font-medium leading-[29.9px] text-[#172820]">{it.q}</span>
-                  <span className="flex size-[27px] shrink-0 items-center justify-center rounded-full border border-[#cbded1] bg-[#fcfdfc] text-[#366e55] transition-transform duration-[350ms]" style={{ transform: isOpen ? "rotate(180deg)" : "rotate(0deg)" }}>
-                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
-                      {isOpen ? <path d="M5 12h14" /> : <path d="M12 5v14M5 12h14" />}
-                    </svg>
-                  </span>
+                  <PlusMinus open={isOpen} />
                 </button>
                 <div
                   aria-hidden={!isOpen}
@@ -53,9 +49,7 @@ export default function ServiceFaq({ slug, actions = false }: { slug: keyof type
         </div>
         {actions && (
           <div className="flex flex-wrap items-center gap-[16px] pt-[16px]">
-            <Link href="/faq" className="flex h-[48px] items-center rounded-full border border-[#bed6c9] px-[24px] font-inter text-[15px] font-medium text-[#0f1a16] transition-colors hover:bg-[#edf4ee]">
-              See all FAQs <svg width="13" height="13" viewBox="0 0 13 13" fill="none" className="ml-[8px]"><path d="M2 6.5h9M7 2.5l4 4-4 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" /></svg>
-            </Link>
+            <HyClinicsButton href="/faq" variant="outline">See all FAQs <svg width="13" height="13" viewBox="0 0 13 13" fill="none" className="ml-[8px]"><path d="M2 6.5h9M7 2.5l4 4-4 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" /></svg></HyClinicsButton>
             <HyClinicsButton href="/free-audit" variant="black">Free Audit</HyClinicsButton>
           </div>
         )}

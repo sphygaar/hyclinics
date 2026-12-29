@@ -1,7 +1,9 @@
 "use client";
+import HyClinicsButton from "@/components/hyclinics-button/HyClinicsButton";
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
+import { Icon } from "@/components/Icons";
 import MobileNav from "@/components/mobile/MobileNav";
 import ConfirmSheet from "@/components/mobile/ConfirmSheet";
 import { HEAD, MPage } from "@/components/mobile/ui";
@@ -107,13 +109,13 @@ export default function BookMobile() {
     <MPage>
       <div className="relative h-[150px] bg-[linear-gradient(180deg,#c6dcd1,#4f9a7b)]">
         <MobileNav />
-        <Link href="/contact" className="absolute bottom-[18px] left-5 text-[14px] font-semibold text-white">← Get in touch</Link>
+        <Link href="/contact" className="absolute bottom-[6px] left-5 inline-flex min-h-[44px] items-center gap-[6px] text-[14px] font-semibold leading-[18px] text-white"><Icon name="arrowLeft" className="size-[18px] flex-none" />Get in touch</Link>
       </div>
       <section className="px-5 pb-10 pt-6">
         <div className="flex items-center gap-[14px] rounded-[20px] bg-[#f3f8f5] p-4">
           <div className="flex h-14 w-14 flex-none items-center justify-center rounded-[14px] bg-[linear-gradient(135deg,#5eaf8e,#255948)]">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/assets/54a05553b49a26cd.svg" alt="HyClinics" className="w-10" />
+            <span className="block w-[42px] overflow-hidden"><img src="/assets/54a05553b49a26cd.svg" alt="HyClinics" className="h-[31px] w-[135px] max-w-none" /></span>
           </div>
           <div>
             <div className="font-manrope text-[20px] font-bold tracking-[-0.02em]">Discovery call</div>
@@ -121,6 +123,7 @@ export default function BookMobile() {
           </div>
         </div>
         <p className="m-0 mt-[14px] text-[14px] leading-[1.5] text-[#4a6358]">Tell us about your dental practice, your goals, and where you’d like support.</p>
+        <p className="m-0 mt-[10px] text-[14px] leading-[1.5] text-[#4a6358]">Or call us on <a href="tel:+18132610282" className="whitespace-nowrap underline underline-offset-[3px]">+1 (813) 261-0282</a></p>
 
         {step === 1 && (
           <div className="mt-[26px]">
@@ -128,9 +131,9 @@ export default function BookMobile() {
             <h1 className={`m-0 mt-2 ${HEAD} text-[30px] leading-[1.1]`}>Select a date and time</h1>
             <p className="m-0 mt-2 text-[15px] text-[#4a6358]">{loadErr || "Pick a day and time that works for you."}</p>
             <div className="mt-[22px] flex items-center justify-between">
-              <button type="button" aria-label="Previous month" disabled={isCurrent} onClick={() => go(-1)} className="flex h-10 w-10 items-center justify-center rounded-full bg-[#eaf3ec] text-[#255948] disabled:opacity-45">‹</button>
+              <button type="button" aria-label="Previous month" disabled={isCurrent} onClick={() => go(-1)} className="flex h-10 w-10 items-center justify-center rounded-full bg-[#eaf3ec] text-[#255948] transition-colors enabled:hover:bg-[#cfe2d6] disabled:opacity-45">‹</button>
               <div className="text-[16px] font-bold">{monthLabel}</div>
-              <button type="button" aria-label="Next month" disabled={!canNext} onClick={() => go(1)} className="flex h-10 w-10 items-center justify-center rounded-full bg-[#eaf3ec] text-[#255948] disabled:opacity-45">›</button>
+              <button type="button" aria-label="Next month" disabled={!canNext} onClick={() => go(1)} className="flex h-10 w-10 items-center justify-center rounded-full bg-[#eaf3ec] text-[#255948] transition-colors enabled:hover:bg-[#cfe2d6] disabled:opacity-45">›</button>
             </div>
             <div className="mt-[14px] grid grid-cols-7 gap-[6px]">
               {WD.map((w) => <div key={w} className="pb-[6px] text-center text-[12px] font-bold text-[#4a6358]">{w}</div>)}
@@ -152,7 +155,7 @@ export default function BookMobile() {
                 <button key={iso} type="button" onClick={() => setSlot(i)} className={`flex min-h-[48px] items-center justify-center rounded-[14px] border text-[15px] font-bold ${slot === i ? "border-[#5eaf8e] bg-[#5eaf8e] text-white" : "border-[#bad2c3] bg-white text-[#255948]"}`}>{fmtTime(new Date(iso))}</button>
               ))}
             </div>
-            <button type="button" disabled={slot === null} onClick={() => setStep(2)} className="mt-5 flex min-h-[52px] w-full items-center justify-center rounded-[26px] bg-[#0f1a16] text-[16px] font-semibold text-white disabled:opacity-40">Continue →</button>
+            <HyClinicsButton type="button" disabled={slot === null} onClick={() => setStep(2)} variant="black" size="large" className="mt-5 w-full">Continue<Icon name="arrowRight" className="size-[18px] flex-none" /></HyClinicsButton>
           </div>
         )}
 
@@ -174,8 +177,8 @@ export default function BookMobile() {
             <label className="mt-4 block"><span className="text-[14px] font-semibold">Anything you’d like us to know before the call?</span><textarea className={`${inp} min-h-[100px] py-3`} name="notes" value={f.notes} onChange={(e) => setF({ ...f, notes: e.target.value })} /></label>
             {bookErr && <p role="alert" className="m-0 mt-4 text-[14px] leading-[1.45] text-[#a23b2a]">{bookErr}</p>}
             <div className="mt-6 flex flex-col gap-[10px]">
-              <button type="submit" disabled={busy} className="flex min-h-[52px] w-full items-center justify-center rounded-[26px] bg-[#0f1a16] text-[16px] font-semibold text-white disabled:opacity-60">{busy ? "Scheduling…" : "Schedule meeting"}</button>
-              <button type="button" onClick={() => setStep(1)} className="flex min-h-[52px] w-full items-center justify-center rounded-[26px] border border-[#bad2c3] bg-white text-[16px] font-semibold text-[#0f1a16]">← Change time</button>
+              <HyClinicsButton type="submit" disabled={busy} variant="black" size="large" className="w-full">{busy ? "Scheduling…" : "Schedule meeting"}</HyClinicsButton>
+              <HyClinicsButton type="button" onClick={() => setStep(1)} variant="outline" size="large" className="w-full"><Icon name="arrowLeft" className="size-[18px] flex-none" />Change time</HyClinicsButton>
             </div>
           </form>
         )}

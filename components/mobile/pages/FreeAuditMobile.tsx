@@ -1,4 +1,5 @@
 "use client";
+import HyClinicsButton from "@/components/hyclinics-button/HyClinicsButton";
 import { useRouter } from "next/navigation";
 import { AUDIT_MAX, useAuditForm } from "@/components/useAuditForm";
 import MobileNav from "@/components/mobile/MobileNav";
@@ -32,7 +33,7 @@ export default function FreeAuditMobile() {
     <MPage>
       <section className="relative flex flex-col gap-[18px] bg-[linear-gradient(180deg,#c6dcd1_0%,#7db39b_20%,#3d7c62_62%,#4f9a7b_100%)] px-5 pb-11 pt-[104px] text-white">
         <MobileNav />
-        <div className="self-start rounded-[14px] bg-[#0f1a16]/50 px-[14px] py-2 text-[11px] font-semibold uppercase tracking-[.12em]">Free visibility audit</div>
+        <div className="self-start rounded-full bg-[#0f1a16]/50 px-[14px] py-2 text-[11px] font-semibold uppercase tracking-[.12em]">Free visibility audit</div>
         <h1 className={`m-0 ${HEAD} text-[38px] leading-[1.06] text-white`}>See where your practice stands on Google and AI.</h1>
         <p className="m-0 text-[17px] leading-[1.5]">Your report in 3 working days. No obligation.</p>
         <div>
@@ -74,7 +75,7 @@ export default function FreeAuditMobile() {
           </label>
           <input type="text" name="company" value={f.company} onChange={(e) => setF({ ...f, company: e.target.value })} tabIndex={-1} autoComplete="off" aria-hidden="true" className="absolute left-[-9999px] h-0 w-0 opacity-0" />
           {error && <p role="alert" className="m-0 mt-[18px] text-[14px] leading-[20px] text-[#b3261e]">{error}</p>}
-          <button type="submit" disabled={sending} className="mt-[22px] flex min-h-[52px] w-full items-center justify-center rounded-[26px] bg-[#0f1a16] px-[26px] text-[16px] font-semibold text-white disabled:opacity-60">{sending ? "Sending…" : "Get my free visibility audit"}</button>
+          <HyClinicsButton type="submit" disabled={sending} variant="black" size="large" className="mt-[22px] w-full">{sending ? "Sending…" : "Get my free visibility audit"}</HyClinicsButton>
           <p className="m-0 mt-3 text-center text-[13px] text-[#4a6358]">* Required fields · Free, with no obligation.</p>
         </form>
       </section>

@@ -1,1397 +1,1465 @@
 {
- "terms": {
-  "title": "Terms & Conditions",
-  "intro": [
-   "Welcome to Hyclinics.",
-   "These Terms & Conditions (“Terms”) govern your access to and use of the Hyclinics website, platform, tools and related services.",
-   "Hyclinics is provided by Hygaar Tech Service Pvt. Ltd. (“Hygaar”, “we”, “us” or “our”) and made available to clinics through the Leixir Dental Laboratory Group (the “Platform Partner”).",
-   "By accessing or using Hyclinics, you agree to these Terms. If you are accessing the platform on behalf of a clinic or organisation, you confirm that you are authorised to accept these Terms on its behalf.",
-   "If you do not agree with these Terms, you must not use the platform."
-  ],
-  "secs": [
-   {
-    "title": "1. About Hyclinics",
-    "blocks": [
-     {
-      "k": "p",
-      "v": "Hyclinics provides digital tools and services designed to help clinics build, manage and improve their online presence."
-     },
-     {
-      "k": "p",
-      "v": "Depending on the clinic’s arrangement and subscription, the platform may include:"
-     },
-     {
-      "k": "ul",
-      "v": [
-       "Clinic profiles and professional information management",
-       "Website creation, hosting and website updates",
-       "Website chatbot and enquiry tools",
-       "Doctor video recording and content creation features",
-       "AI-assisted text, image, script and video generation",
-       "Social media content planning and publishing",
-       "Connected social media account management",
-       "Search and local visibility monitoring",
-       "AI search visibility reporting",
-       "Analytics and performance information",
-       "Support and platform maintenance"
+  "terms": {
+    "title": "Terms & Conditions",
+    "intro": [
+      "Welcome to Hyclinics.",
+      "These Terms & Conditions (“Terms”) govern your access to and use of the Hyclinics website, platform, tools and related services.",
+      "Hyclinics is provided by Hygaar Tech Service Pvt. Ltd. (“Hygaar”, “we”, “us” or “our”) and made available to clinics through the Leixir Dental Laboratory Group (the “Platform Partner”).",
+      "By accessing or using Hyclinics, you agree to these Terms. If you are accessing the platform on behalf of a clinic or organisation, you confirm that you are authorised to accept these Terms on its behalf.",
+      "If you do not agree with these Terms, you must not use the platform."
+    ],
+    "secs": [
+      {
+        "title": "1. About Hyclinics",
+        "blocks": [
+          {
+            "k": "p",
+            "v": "Hyclinics provides digital tools and services designed to help clinics build, manage and improve their online presence."
+          },
+          {
+            "k": "p",
+            "v": "Depending on the clinic’s arrangement and subscription, the platform may include:"
+          },
+          {
+            "k": "ul",
+            "v": [
+              "Clinic profiles and professional information management",
+              "Website creation, hosting and website updates",
+              "Website chatbot and enquiry tools",
+              "Doctor video recording and content creation features",
+              "AI-assisted text, image, script and video generation",
+              "Social media content planning and publishing",
+              "Connected social media account management",
+              "Search and local visibility monitoring",
+              "AI search visibility reporting",
+              "Analytics and performance information",
+              "Support and platform maintenance"
+            ]
+          },
+          {
+            "k": "p",
+            "v": "The features available to a particular clinic depend on its service arrangement."
+          }
+        ],
+        "sub": false
+      },
+      {
+        "title": "2. Eligibility and account registration",
+        "blocks": [
+          {
+            "k": "p",
+            "v": "To use the clinic console, you must be authorised to access the relevant clinic account."
+          },
+          {
+            "k": "p",
+            "v": "You agree to:"
+          },
+          {
+            "k": "ul",
+            "v": [
+              "Provide accurate and up-to-date registration information.",
+              "Keep your login credentials confidential.",
+              "Use your account only for authorised purposes.",
+              "Ensure that team members accessing the account have appropriate permission.",
+              "Notify us promptly if you suspect unauthorised access.",
+              "Keep account and contact information updated."
+            ]
+          },
+          {
+            "k": "p",
+            "v": "You are responsible for activities carried out through your account, except where caused by our own breach or failure."
+          },
+          {
+            "k": "p",
+            "v": "We may restrict or suspend access if we reasonably believe an account is being misused, compromised or used in violation of these Terms."
+          }
+        ],
+        "sub": false
+      },
+      {
+        "title": "3. Platform services and availability",
+        "blocks": [
+          {
+            "k": "p",
+            "v": "Hyclinics aims to provide reliable access to its platform and services. However, we do not guarantee that the platform will always be uninterrupted, error-free or available at all times."
+          },
+          {
+            "k": "p",
+            "v": "Access may occasionally be affected by:"
+          },
+          {
+            "k": "ul",
+            "v": [
+              "Scheduled maintenance",
+              "Technical issues or outages",
+              "Third-party service interruptions",
+              "Internet or hosting disruptions",
+              "Security incidents",
+              "Updates or changes to platform features"
+            ]
+          },
+          {
+            "k": "p",
+            "v": "We may update, improve, modify or discontinue features where reasonably necessary. Where a change materially affects a clinic’s contracted services, we will communicate it through appropriate channels."
+          }
+        ],
+        "sub": false
+      },
+      {
+        "title": "4. Websites and website hosting",
+        "blocks": [
+          {
+            "k": "p",
+            "v": "Where website services are included in a clinic’s arrangement, Hyclinics may create, host, maintain or update a website on the clinic’s behalf."
+          },
+          {
+            "k": "p",
+            "v": "The clinic is responsible for ensuring that the information supplied for its website is accurate, current and legally appropriate."
+          },
+          {
+            "k": "p",
+            "v": "This includes:"
+          },
+          {
+            "k": "ul",
+            "v": [
+              "Clinic contact information and opening hours",
+              "Doctor names, qualifications and professional details",
+              "Services and treatments described",
+              "Images, videos and other supplied content",
+              "Pricing or insurance information, where displayed",
+              "Legal notices, privacy information and patient-facing disclosures"
+            ]
+          },
+          {
+            "k": "p",
+            "v": "Clinics must review website content and notify us when information needs to be corrected or updated."
+          },
+          {
+            "k": "p",
+            "v": "Unless separately agreed in writing, the clinic remains responsible for the accuracy of its professional, medical and business information."
+          }
+        ],
+        "sub": false
+      },
+      {
+        "title": "5. Website chatbot and enquiries",
+        "blocks": [
+          {
+            "k": "p",
+            "v": "Hyclinics may provide automated chat assistants, enquiry forms and appointment request tools for clinic websites."
+          },
+          {
+            "k": "p",
+            "v": "These features are intended to support general enquiries and help visitors connect with clinics."
+          },
+          {
+            "k": "p",
+            "v": "They are not designed to:"
+          },
+          {
+            "k": "ul",
+            "v": [
+              "Diagnose medical conditions",
+              "Provide medical treatment recommendations",
+              "Replace consultation with a qualified healthcare professional",
+              "Provide emergency assistance",
+              "Guarantee or confirm an appointment unless the clinic’s own process confirms it"
+            ]
+          },
+          {
+            "k": "p",
+            "v": "Clinics are responsible for reviewing and responding to enquiries received through these tools."
+          },
+          {
+            "k": "p",
+            "v": "Clinics must ensure that appropriate privacy notices and permissions are in place before collecting personal or health-related information through their websites or chatbots."
+          },
+          {
+            "k": "p",
+            "v": "Visitors should not be encouraged to submit unnecessary sensitive medical information through these tools."
+          }
+        ],
+        "sub": false
+      },
+      {
+        "title": "6. AI-generated content and tools",
+        "blocks": [
+          {
+            "k": "p",
+            "v": "Hyclinics may offer AI-assisted features for creating or editing text, scripts, images, videos and other content."
+          },
+          {
+            "k": "p",
+            "v": "You acknowledge that:"
+          },
+          {
+            "k": "ul",
+            "v": [
+              "AI-generated content may contain errors, omissions or inaccurate information.",
+              "Generated content may require editing, verification and approval before use.",
+              "AI outputs are not a substitute for professional, clinical or legal judgement.",
+              "You are responsible for reviewing content before publishing or distributing it.",
+              "AI-generated material should not be presented as a real patient testimonial, doctor statement or clinical result unless it is genuine and appropriately authorised."
+            ]
+          },
+          {
+            "k": "p",
+            "v": "You must not use AI tools to create misleading medical claims, fabricated testimonials, deceptive endorsements or content that violates applicable professional or advertising standards."
+          },
+          {
+            "k": "p",
+            "v": "Hyclinics does not guarantee that AI-generated content will be unique, error-free or suitable for every intended use."
+          }
+        ],
+        "sub": false
+      },
+      {
+        "title": "7. Clinic responsibilities and content permissions",
+        "blocks": [
+          {
+            "k": "p",
+            "v": "Clinics are responsible for all information, materials and content they upload, provide, approve or publish through Hyclinics."
+          },
+          {
+            "k": "p",
+            "v": "You confirm that you have the necessary rights, permissions and authorisations to use all material submitted to the platform."
+          },
+          {
+            "k": "p",
+            "v": "This includes:"
+          },
+          {
+            "k": "ul",
+            "v": [
+              "Photographs, logos and brand assets",
+              "Doctor and staff images or recordings",
+              "Patient images, stories or testimonials",
+              "Written material and scripts",
+              "Videos, audio and other media",
+              "Content supplied by third parties"
+            ]
+          },
+          {
+            "k": "p",
+            "v": "You must obtain appropriate consent or authorisation before using identifiable patient information, images, recordings or testimonials."
+          },
+          {
+            "k": "p",
+            "v": "You must not upload or publish material that:"
+          },
+          {
+            "k": "ul",
+            "v": [
+              "Violates another person’s privacy or intellectual property rights",
+              "Is misleading, defamatory or unlawful",
+              "Contains unauthorised patient information",
+              "Makes unsupported medical or treatment claims",
+              "Violates applicable healthcare advertising or professional standards",
+              "Contains malicious code or harmful material"
+            ]
+          },
+          {
+            "k": "p",
+            "v": "Hyclinics may decline, remove or request changes to content that appears to violate these Terms or applicable law."
+          }
+        ],
+        "sub": false
+      },
+      {
+        "title": "8. Privacy and data protection",
+        "blocks": [
+          {
+            "k": "p",
+            "v": "Your use of Hyclinics is also governed by the Hyclinics Privacy Policy."
+          },
+          {
+            "k": "p",
+            "v": "Clinics are responsible for ensuring that their collection and use of patient, visitor and staff information complies with applicable privacy laws."
+          },
+          {
+            "k": "p",
+            "v": "Where Hygaar processes personal information on behalf of a clinic, the clinic and Hygaar will follow the relevant contractual data- processing arrangements."
+          },
+          {
+            "k": "p",
+            "v": "Clinics must not submit protected health information through features that may receive such information unless the necessary legal and contractual safeguards, including a Business Associate Agreement where HIPAA applies, are in place."
+          },
+          {
+            "k": "p",
+            "v": "You must notify us promptly if you become aware of unauthorised access, disclosure or misuse of personal information connected to your account."
+          }
+        ],
+        "sub": false
+      },
+      {
+        "title": "9. Social media integrations",
+        "blocks": [
+          {
+            "k": "p",
+            "v": "Hyclinics may allow clinics to connect social media accounts, plan content and publish posts through supported platforms."
+          },
+          {
+            "k": "p",
+            "v": "By connecting an account, you confirm that:"
+          },
+          {
+            "k": "ul",
+            "v": [
+              "You are authorised to connect and manage the account.",
+              "You have permission to publish the submitted content.",
+              "You will comply with the relevant social platform’s terms and policies.",
+              "You understand that publishing and account functionality may depend on third-party platform permissions and availability."
+            ]
+          },
+          {
+            "k": "p",
+            "v": "Hyclinics is not responsible for changes to third-party platform rules, API access, account restrictions, outages or decisions made by those platforms."
+          },
+          {
+            "k": "p",
+            "v": "Clinics remain responsible for the content published through their connected accounts."
+          }
+        ],
+        "sub": false
+      },
+      {
+        "title": "10. Search visibility and performance information",
+        "blocks": [
+          {
+            "k": "p",
+            "v": "Hyclinics may provide information about a clinic’s search visibility, local presence, public reviews, rankings and appearance in AI- generated answers."
+          },
+          {
+            "k": "p",
+            "v": "These tools are intended to help clinics understand their online presence."
+          },
+          {
+            "k": "p",
+            "v": "Search rankings, AI-generated answers, map visibility and public review information may change over time and are influenced by third-party platforms and factors outside our control."
+          },
+          {
+            "k": "p",
+            "v": "We do not guarantee:"
+          },
+          {
+            "k": "ul",
+            "v": [
+              "A particular search ranking",
+              "A specific position on Google Search or Maps",
+              "Inclusion in AI-generated answers",
+              "A particular number of website visitors or enquiries",
+              "A specific increase in patient bookings or revenue"
+            ]
+          },
+          {
+            "k": "p",
+            "v": "Visibility reports are informational and should not be treated as guarantees of business outcomes."
+          }
+        ],
+        "sub": false
+      },
+      {
+        "title": "11. Fees, payments and service arrangements",
+        "blocks": [
+          {
+            "k": "p",
+            "v": "The services available to a clinic, applicable fees, payment schedule and billing terms are determined by the relevant commercial arrangement, order form or separate service agreement."
+          },
+          {
+            "k": "p",
+            "v": "Where fees apply, the clinic agrees to pay them according to the agreed schedule."
+          },
+          {
+            "k": "p",
+            "v": "Any applicable taxes, additional charges, payment deadlines and late-payment consequences will be set out in the relevant commercial documents."
+          },
+          {
+            "k": "p",
+            "v": "Hyclinics does not represent that all services are free of charge. Any complimentary programme or promotional arrangement applies only where expressly confirmed in writing."
+          },
+          {
+            "k": "p",
+            "v": "[To be confirmed: payment methods, billing cycle, taxes, late-payment provisions and any applicable refund terms.]"
+          }
+        ],
+        "sub": false
+      },
+      {
+        "title": "12. Changes, cancellations and termination",
+        "blocks": [
+          {
+            "k": "p",
+            "v": "The duration, cancellation process and termination rights for a clinic’s services will be governed by its applicable commercial agreement."
+          },
+          {
+            "k": "p",
+            "v": "We may suspend or terminate access where:"
+          },
+          {
+            "k": "ul",
+            "v": [
+              "These Terms are materially breached.",
+              "An account is used for unlawful or harmful activity.",
+              "Required payments remain outstanding after applicable notice.",
+              "There is a security risk or suspected unauthorised access.",
+              "We are required to do so by law or a competent authority."
+            ]
+          },
+          {
+            "k": "p",
+            "v": "Where reasonably possible, we will provide notice and an opportunity to address the issue before taking action."
+          },
+          {
+            "k": "p",
+            "v": "Following termination, access to platform features may be disabled. The handling, export, retention and deletion of clinic data will be governed by the applicable agreement and Privacy Policy."
+          }
+        ],
+        "sub": false
+      },
+      {
+        "title": "13. Intellectual property",
+        "blocks": [
+          {
+            "k": "p",
+            "v": "Hyclinics, including its platform, software, interface, design, branding, features, documentation and underlying technology, is owned by or licensed to Hygaar and is protected by applicable intellectual property laws."
+          },
+          {
+            "k": "p",
+            "v": "Except for the limited right to use the platform under these Terms, no ownership rights are transferred to you."
+          },
+          {
+            "k": "p",
+            "v": "Clinics retain ownership of the materials they provide, subject to any third-party rights and applicable agreements."
+          },
+          {
+            "k": "p",
+            "v": "By submitting content to Hyclinics, you grant Hygaar the limited permission necessary to host, process, reproduce, display, modify or transmit that content solely to provide the contracted services and operate the platform."
+          },
+          {
+            "k": "p",
+            "v": "This permission ends when the relevant processing is no longer required, subject to applicable retention obligations."
+          },
+          {
+            "k": "p",
+            "v": "Any ownership or licensing terms for custom-created deliverables should be specified in the relevant service agreement."
+          }
+        ],
+        "sub": false
+      },
+      {
+        "title": "14. Third-party services",
+        "blocks": [
+          {
+            "k": "p",
+            "v": "Hyclinics may rely on or integrate with third-party services, including hosting providers, AI tools, search platforms, social media networks, analytics providers and payment services."
+          },
+          {
+            "k": "p",
+            "v": "These services may be governed by separate terms and privacy policies."
+          },
+          {
+            "k": "p",
+            "v": "Hygaar does not control third-party services and is not responsible for their independent decisions, availability, policies, content or actions."
+          },
+          {
+            "k": "p",
+            "v": "Your use of a third-party service may require you to accept its terms separately."
+          }
+        ],
+        "sub": false
+      },
+      {
+        "title": "15. Prohibited use",
+        "blocks": [
+          {
+            "k": "p",
+            "v": "You must not use Hyclinics to:"
+          },
+          {
+            "k": "ul",
+            "v": [
+              "Violate any applicable law or regulation.",
+              "Access another clinic’s account without authorisation.",
+              "Interfere with platform security or functionality.",
+              "Upload malicious software or harmful code.",
+              "Misrepresent professional qualifications or clinic services.",
+              "Publish false or fabricated patient testimonials.",
+              "Use patient information without appropriate authority.",
+              "Create misleading or unsupported healthcare claims.",
+              "Reverse engineer, copy or exploit the platform except where permitted by law.",
+              "Resell, sublicense or commercially exploit platform access without written permission.",
+              "Use the platform to infringe intellectual property or privacy rights."
+            ]
+          },
+          {
+            "k": "p",
+            "v": "We may investigate suspected violations and take appropriate action, including restricting access or terminating an account."
+          }
+        ],
+        "sub": false
+      },
+      {
+        "title": "16. Disclaimers",
+        "blocks": [
+          {
+            "k": "p",
+            "v": "Hyclinics provides digital marketing, content, website and visibility tools. It does not provide medical, clinical, legal or regulatory advice."
+          },
+          {
+            "k": "p",
+            "v": "Clinics remain responsible for their professional decisions, patient care, advertising claims and compliance with the rules applicable to their practice."
+          },
+          {
+            "k": "p",
+            "v": "We do not guarantee specific marketing results, search rankings, AI visibility, patient enquiries, appointments or revenue."
+          },
+          {
+            "k": "p",
+            "v": "Although we work to maintain the accuracy and reliability of our services, information from third-party platforms and AI tools may be incomplete, inaccurate or subject to change."
+          },
+          {
+            "k": "p",
+            "v": "To the extent permitted by applicable law, the platform and its features are provided without warranties beyond those expressly set out in the applicable written agreement."
+          }
+        ],
+        "sub": false
+      },
+      {
+        "title": "17. Limitation of liability",
+        "blocks": [
+          {
+            "k": "p",
+            "v": "To the extent permitted by applicable law, Hygaar will not be liable for indirect, incidental, special or consequential losses, including loss of profits, business opportunities, goodwill or anticipated savings."
+          },
+          {
+            "k": "p",
+            "v": "Hygaar will not be responsible for losses arising from:"
+          },
+          {
+            "k": "ul",
+            "v": [
+              "Incorrect or incomplete information supplied by a clinic.",
+              "Content published or approved by a clinic.",
+              "Decisions made based on AI-generated content or visibility reports.",
+              "Third-party platform changes, outages or restrictions.",
+              "Unauthorised account use caused by the clinic’s failure to protect its credentials.",
+              "A clinic’s failure to obtain required permissions or comply with applicable laws."
+            ]
+          },
+          {
+            "k": "p",
+            "v": "Any further limitation or cap on liability will be set out in the applicable commercial agreement and must comply with mandatory law."
+          },
+          {
+            "k": "p",
+            "v": "Nothing in these Terms excludes liability that cannot legally be excluded."
+          },
+          {
+            "k": "p",
+            "v": "[To be confirmed: agreed liability cap, exclusions and any specific indemnity provisions.]"
+          }
+        ],
+        "sub": false
+      },
+      {
+        "title": "18. Indemnification",
+        "blocks": [
+          {
+            "k": "p",
+            "v": "To the extent permitted by applicable law, a clinic may be responsible for claims, losses or expenses arising from its unlawful use of Hyclinics, its breach of these Terms, or content it provides or publishes without the necessary rights or permissions."
+          },
+          {
+            "k": "p",
+            "v": "The scope, procedure and limits of any indemnity obligations should be set out in the relevant commercial agreement."
+          }
+        ],
+        "sub": false
+      },
+      {
+        "title": "19. Changes to these Terms",
+        "blocks": [
+          {
+            "k": "p",
+            "v": "We may update these Terms to reflect changes in our services, platform features, business operations or legal requirements."
+          },
+          {
+            "k": "p",
+            "v": "Where a change materially affects your rights or obligations, we will provide notice through appropriate channels, such as email or the platform, where required."
+          },
+          {
+            "k": "p",
+            "v": "The updated version will be published on this page with a revised effective date."
+          },
+          {
+            "k": "p",
+            "v": "Continued use of the platform after the updated Terms take effect constitutes acceptance where such acceptance is legally valid."
+          }
+        ],
+        "sub": false
+      },
+      {
+        "title": "20. Governing law and disputes",
+        "blocks": [
+          {
+            "k": "p",
+            "v": "These Terms are governed by the laws of [To be confirmed: governing jurisdiction] ."
+          },
+          {
+            "k": "p",
+            "v": "Any disputes arising from these Terms will be subject to the courts or dispute-resolution process specified in the applicable commercial agreement."
+          },
+          {
+            "k": "p",
+            "v": "Nothing in this section limits any mandatory consumer or data protection rights that may apply."
+          }
+        ],
+        "sub": false
+      },
+      {
+        "title": "21. Contact information",
+        "blocks": [
+          {
+            "k": "p",
+            "v": "For questions about these Terms or the Hyclinics platform, contact:"
+          },
+          {
+            "k": "p",
+            "v": "Hygaar Tech Service Pvt. Ltd. 20th Floor, Oberoi Commerz II, Oberoi Garden City, Mohan Gokhale Road, Goregaon (East), Mumbai 400063, India"
+          },
+          {
+            "k": "p",
+            "v": "Email: [To be confirmed] Website: https://www.hyclinics.com"
+          },
+          {
+            "k": "p",
+            "v": "These Terms should be read together with the Hyclinics Privacy Policy and any separate service agreement, order form or data- processing agreement applicable to your clinic."
+          },
+          {
+            "k": "p",
+            "v": "HyClinics"
+          }
+        ],
+        "sub": false
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "meta": [
+      [
+        "Effective date",
+        "24th December 2026"
+      ],
+      [
+        "Version",
+        "1.1 (24 December 2026)"
+      ],
+      [
+        "Platform",
+        "HyClinics: the clinic dashboard at https://www.console.hyclinics.com, search visibility (SEO) work, social post creation and publishing, reports, and optional website hosting"
+      ],
+      [
+        "Provided by",
+        "Hygaar Tech Service Private Limited, CIN U39000MH2024PTC427488 (\"Hygaar\", \"we\", \"us\"). Registered office: 20 flr. COMMERZ II,CTS NO95, 4B3&4 590 OBEROI GARDEN, Goregaon East, Goregaon East, Mumbai- 400063, Maharashtra. Business address shown on hygaar.com: 1st Floor, Oberoi Commerz II, Oberoi Garden City, Mohan Gokhale Road, Goregaon (E), Mumbai 400063"
+      ],
+      [
+        "Territory",
+        "United States. HyClinics is not offered in India."
+      ],
+      [
+        "Privacy contact",
+        "amy@hygaar.com"
       ]
-     },
-     {
-      "k": "p",
-      "v": "The features available to a particular clinic depend on its service arrangement."
-     }
     ],
-    "sub": false
-   },
-   {
-    "title": "2. Eligibility and account registration",
-    "blocks": [
-     {
-      "k": "p",
-      "v": "To use the clinic console, you must be authorised to access the relevant clinic account."
-     },
-     {
-      "k": "p",
-      "v": "You agree to:"
-     },
-     {
-      "k": "ul",
-      "v": [
-       "Provide accurate and up-to-date registration information.",
-       "Keep your login credentials confidential.",
-       "Use your account only for authorised purposes.",
-       "Ensure that team members accessing the account have appropriate permission.",
-       "Notify us promptly if you suspect unauthorised access.",
-       "Keep account and contact information updated."
-      ]
-     },
-     {
-      "k": "p",
-      "v": "You are responsible for activities carried out through your account, except where caused by our own breach or failure."
-     },
-     {
-      "k": "p",
-      "v": "We may restrict or suspend access if we reasonably believe an account is being misused, compromised or used in violation of these Terms."
-     }
+    "intro": [
+      "How HyClinics handles personal data for clinics in the United States, their teams, and the people who appear in clinic content or visit a clinic website that we host."
     ],
-    "sub": false
-   },
-   {
-    "title": "3. Platform services and availability",
-    "blocks": [
-     {
-      "k": "p",
-      "v": "Hyclinics aims to provide reliable access to its platform and services. However, we do not guarantee that the platform will always be uninterrupted, error-free or available at all times."
-     },
-     {
-      "k": "p",
-      "v": "Access may occasionally be affected by:"
-     },
-     {
-      "k": "ul",
-      "v": [
-       "Scheduled maintenance",
-       "Technical issues or outages",
-       "Third-party service interruptions",
-       "Internet or hosting disruptions",
-       "Security incidents",
-       "Updates or changes to platform features"
-      ]
-     },
-     {
-      "k": "p",
-      "v": "We may update, improve, modify or discontinue features where reasonably necessary. Where a change materially affects a clinic’s contracted services, we will communicate it through appropriate channels."
-     }
-    ],
-    "sub": false
-   },
-   {
-    "title": "4. Websites and website hosting",
-    "blocks": [
-     {
-      "k": "p",
-      "v": "Where website services are included in a clinic’s arrangement, Hyclinics may create, host, maintain or update a website on the clinic’s behalf."
-     },
-     {
-      "k": "p",
-      "v": "The clinic is responsible for ensuring that the information supplied for its website is accurate, current and legally appropriate."
-     },
-     {
-      "k": "p",
-      "v": "This includes:"
-     },
-     {
-      "k": "ul",
-      "v": [
-       "Clinic contact information and opening hours",
-       "Doctor names, qualifications and professional details",
-       "Services and treatments described",
-       "Images, videos and other supplied content",
-       "Pricing or insurance information, where displayed",
-       "Legal notices, privacy information and patient-facing disclosures"
-      ]
-     },
-     {
-      "k": "p",
-      "v": "Clinics must review website content and notify us when information needs to be corrected or updated."
-     },
-     {
-      "k": "p",
-      "v": "Unless separately agreed in writing, the clinic remains responsible for the accuracy of its professional, medical and business information."
-     }
-    ],
-    "sub": false
-   },
-   {
-    "title": "5. Website chatbot and enquiries",
-    "blocks": [
-     {
-      "k": "p",
-      "v": "Hyclinics may provide automated chat assistants, enquiry forms and appointment request tools for clinic websites."
-     },
-     {
-      "k": "p",
-      "v": "These features are intended to support general enquiries and help visitors connect with clinics."
-     },
-     {
-      "k": "p",
-      "v": "They are not designed to:"
-     },
-     {
-      "k": "ul",
-      "v": [
-       "Diagnose medical conditions",
-       "Provide medical treatment recommendations",
-       "Replace consultation with a qualified healthcare professional",
-       "Provide emergency assistance",
-       "Guarantee or confirm an appointment unless the clinic’s own process confirms it"
-      ]
-     },
-     {
-      "k": "p",
-      "v": "Clinics are responsible for reviewing and responding to enquiries received through these tools."
-     },
-     {
-      "k": "p",
-      "v": "Clinics must ensure that appropriate privacy notices and permissions are in place before collecting personal or health-related information through their websites or chatbots."
-     },
-     {
-      "k": "p",
-      "v": "Visitors should not be encouraged to submit unnecessary sensitive medical information through these tools."
-     }
-    ],
-    "sub": false
-   },
-   {
-    "title": "6. AI-generated content and tools",
-    "blocks": [
-     {
-      "k": "p",
-      "v": "Hyclinics may offer AI-assisted features for creating or editing text, scripts, images, videos and other content."
-     },
-     {
-      "k": "p",
-      "v": "You acknowledge that:"
-     },
-     {
-      "k": "ul",
-      "v": [
-       "AI-generated content may contain errors, omissions or inaccurate information.",
-       "Generated content may require editing, verification and approval before use.",
-       "AI outputs are not a substitute for professional, clinical or legal judgement.",
-       "You are responsible for reviewing content before publishing or distributing it.",
-       "AI-generated material should not be presented as a real patient testimonial, doctor statement or clinical result unless it is genuine and appropriately authorised."
-      ]
-     },
-     {
-      "k": "p",
-      "v": "You must not use AI tools to create misleading medical claims, fabricated testimonials, deceptive endorsements or content that violates applicable professional or advertising standards."
-     },
-     {
-      "k": "p",
-      "v": "Hyclinics does not guarantee that AI-generated content will be unique, error-free or suitable for every intended use."
-     }
-    ],
-    "sub": false
-   },
-   {
-    "title": "7. Clinic responsibilities and content permissions",
-    "blocks": [
-     {
-      "k": "p",
-      "v": "Clinics are responsible for all information, materials and content they upload, provide, approve or publish through Hyclinics."
-     },
-     {
-      "k": "p",
-      "v": "You confirm that you have the necessary rights, permissions and authorisations to use all material submitted to the platform."
-     },
-     {
-      "k": "p",
-      "v": "This includes:"
-     },
-     {
-      "k": "ul",
-      "v": [
-       "Photographs, logos and brand assets",
-       "Doctor and staff images or recordings",
-       "Patient images, stories or testimonials",
-       "Written material and scripts",
-       "Videos, audio and other media",
-       "Content supplied by third parties"
-      ]
-     },
-     {
-      "k": "p",
-      "v": "You must obtain appropriate consent or authorisation before using identifiable patient information, images, recordings or testimonials."
-     },
-     {
-      "k": "p",
-      "v": "You must not upload or publish material that:"
-     },
-     {
-      "k": "ul",
-      "v": [
-       "Violates another person’s privacy or intellectual property rights",
-       "Is misleading, defamatory or unlawful",
-       "Contains unauthorised patient information",
-       "Makes unsupported medical or treatment claims",
-       "Violates applicable healthcare advertising or professional standards",
-       "Contains malicious code or harmful material"
-      ]
-     },
-     {
-      "k": "p",
-      "v": "Hyclinics may decline, remove or request changes to content that appears to violate these Terms or applicable law."
-     }
-    ],
-    "sub": false
-   },
-   {
-    "title": "8. Privacy and data protection",
-    "blocks": [
-     {
-      "k": "p",
-      "v": "Your use of Hyclinics is also governed by the Hyclinics Privacy Policy."
-     },
-     {
-      "k": "p",
-      "v": "Clinics are responsible for ensuring that their collection and use of patient, visitor and staff information complies with applicable privacy laws."
-     },
-     {
-      "k": "p",
-      "v": "Where Hygaar processes personal information on behalf of a clinic, the clinic and Hygaar will follow the relevant contractual data- processing arrangements."
-     },
-     {
-      "k": "p",
-      "v": "Clinics must not submit protected health information through features that may receive such information unless the necessary legal and contractual safeguards, including a Business Associate Agreement where HIPAA applies, are in place."
-     },
-     {
-      "k": "p",
-      "v": "You must notify us promptly if you become aware of unauthorised access, disclosure or misuse of personal information connected to your account."
-     }
-    ],
-    "sub": false
-   },
-   {
-    "title": "9. Social media integrations",
-    "blocks": [
-     {
-      "k": "p",
-      "v": "Hyclinics may allow clinics to connect social media accounts, plan content and publish posts through supported platforms."
-     },
-     {
-      "k": "p",
-      "v": "By connecting an account, you confirm that:"
-     },
-     {
-      "k": "ul",
-      "v": [
-       "You are authorised to connect and manage the account.",
-       "You have permission to publish the submitted content.",
-       "You will comply with the relevant social platform’s terms and policies.",
-       "You understand that publishing and account functionality may depend on third-party platform permissions and availability."
-      ]
-     },
-     {
-      "k": "p",
-      "v": "Hyclinics is not responsible for changes to third-party platform rules, API access, account restrictions, outages or decisions made by those platforms."
-     },
-     {
-      "k": "p",
-      "v": "Clinics remain responsible for the content published through their connected accounts."
-     }
-    ],
-    "sub": false
-   },
-   {
-    "title": "10. Search visibility and performance information",
-    "blocks": [
-     {
-      "k": "p",
-      "v": "Hyclinics may provide information about a clinic’s search visibility, local presence, public reviews, rankings and appearance in AI- generated answers."
-     },
-     {
-      "k": "p",
-      "v": "These tools are intended to help clinics understand their online presence."
-     },
-     {
-      "k": "p",
-      "v": "Search rankings, AI-generated answers, map visibility and public review information may change over time and are influenced by third-party platforms and factors outside our control."
-     },
-     {
-      "k": "p",
-      "v": "We do not guarantee:"
-     },
-     {
-      "k": "ul",
-      "v": [
-       "A particular search ranking",
-       "A specific position on Google Search or Maps",
-       "Inclusion in AI-generated answers",
-       "A particular number of website visitors or enquiries",
-       "A specific increase in patient bookings or revenue"
-      ]
-     },
-     {
-      "k": "p",
-      "v": "Visibility reports are informational and should not be treated as guarantees of business outcomes."
-     }
-    ],
-    "sub": false
-   },
-   {
-    "title": "11. Fees, payments and service arrangements",
-    "blocks": [
-     {
-      "k": "p",
-      "v": "The services available to a clinic, applicable fees, payment schedule and billing terms are determined by the relevant commercial arrangement, order form or separate service agreement."
-     },
-     {
-      "k": "p",
-      "v": "Where fees apply, the clinic agrees to pay them according to the agreed schedule."
-     },
-     {
-      "k": "p",
-      "v": "Any applicable taxes, additional charges, payment deadlines and late-payment consequences will be set out in the relevant commercial documents."
-     },
-     {
-      "k": "p",
-      "v": "Hyclinics does not represent that all services are free of charge. Any complimentary programme or promotional arrangement applies only where expressly confirmed in writing."
-     },
-     {
-      "k": "p",
-      "v": "[To be confirmed: payment methods, billing cycle, taxes, late-payment provisions and any applicable refund terms.]"
-     }
-    ],
-    "sub": false
-   },
-   {
-    "title": "12. Changes, cancellations and termination",
-    "blocks": [
-     {
-      "k": "p",
-      "v": "The duration, cancellation process and termination rights for a clinic’s services will be governed by its applicable commercial agreement."
-     },
-     {
-      "k": "p",
-      "v": "We may suspend or terminate access where:"
-     },
-     {
-      "k": "ul",
-      "v": [
-       "These Terms are materially breached.",
-       "An account is used for unlawful or harmful activity.",
-       "Required payments remain outstanding after applicable notice.",
-       "There is a security risk or suspected unauthorised access.",
-       "We are required to do so by law or a competent authority."
-      ]
-     },
-     {
-      "k": "p",
-      "v": "Where reasonably possible, we will provide notice and an opportunity to address the issue before taking action."
-     },
-     {
-      "k": "p",
-      "v": "Following termination, access to platform features may be disabled. The handling, export, retention and deletion of clinic data will be governed by the applicable agreement and Privacy Policy."
-     }
-    ],
-    "sub": false
-   },
-   {
-    "title": "13. Intellectual property",
-    "blocks": [
-     {
-      "k": "p",
-      "v": "Hyclinics, including its platform, software, interface, design, branding, features, documentation and underlying technology, is owned by or licensed to Hygaar and is protected by applicable intellectual property laws."
-     },
-     {
-      "k": "p",
-      "v": "Except for the limited right to use the platform under these Terms, no ownership rights are transferred to you."
-     },
-     {
-      "k": "p",
-      "v": "Clinics retain ownership of the materials they provide, subject to any third-party rights and applicable agreements."
-     },
-     {
-      "k": "p",
-      "v": "By submitting content to Hyclinics, you grant Hygaar the limited permission necessary to host, process, reproduce, display, modify or transmit that content solely to provide the contracted services and operate the platform."
-     },
-     {
-      "k": "p",
-      "v": "This permission ends when the relevant processing is no longer required, subject to applicable retention obligations."
-     },
-     {
-      "k": "p",
-      "v": "Any ownership or licensing terms for custom-created deliverables should be specified in the relevant service agreement."
-     }
-    ],
-    "sub": false
-   },
-   {
-    "title": "14. Third-party services",
-    "blocks": [
-     {
-      "k": "p",
-      "v": "Hyclinics may rely on or integrate with third-party services, including hosting providers, AI tools, search platforms, social media networks, analytics providers and payment services."
-     },
-     {
-      "k": "p",
-      "v": "These services may be governed by separate terms and privacy policies."
-     },
-     {
-      "k": "p",
-      "v": "Hygaar does not control third-party services and is not responsible for their independent decisions, availability, policies, content or actions."
-     },
-     {
-      "k": "p",
-      "v": "Your use of a third-party service may require you to accept its terms separately."
-     }
-    ],
-    "sub": false
-   },
-   {
-    "title": "15. Prohibited use",
-    "blocks": [
-     {
-      "k": "p",
-      "v": "You must not use Hyclinics to:"
-     },
-     {
-      "k": "ul",
-      "v": [
-       "Violate any applicable law or regulation.",
-       "Access another clinic’s account without authorisation.",
-       "Interfere with platform security or functionality.",
-       "Upload malicious software or harmful code.",
-       "Misrepresent professional qualifications or clinic services.",
-       "Publish false or fabricated patient testimonials.",
-       "Use patient information without appropriate authority.",
-       "Create misleading or unsupported healthcare claims.",
-       "Reverse engineer, copy or exploit the platform except where permitted by law.",
-       "Resell, sublicense or commercially exploit platform access without written permission.",
-       "Use the platform to infringe intellectual property or privacy rights."
-      ]
-     },
-     {
-      "k": "p",
-      "v": "We may investigate suspected violations and take appropriate action, including restricting access or terminating an account."
-     }
-    ],
-    "sub": false
-   },
-   {
-    "title": "16. Disclaimers",
-    "blocks": [
-     {
-      "k": "p",
-      "v": "Hyclinics provides digital marketing, content, website and visibility tools. It does not provide medical, clinical, legal or regulatory advice."
-     },
-     {
-      "k": "p",
-      "v": "Clinics remain responsible for their professional decisions, patient care, advertising claims and compliance with the rules applicable to their practice."
-     },
-     {
-      "k": "p",
-      "v": "We do not guarantee specific marketing results, search rankings, AI visibility, patient enquiries, appointments or revenue."
-     },
-     {
-      "k": "p",
-      "v": "Although we work to maintain the accuracy and reliability of our services, information from third-party platforms and AI tools may be incomplete, inaccurate or subject to change."
-     },
-     {
-      "k": "p",
-      "v": "To the extent permitted by applicable law, the platform and its features are provided without warranties beyond those expressly set out in the applicable written agreement."
-     }
-    ],
-    "sub": false
-   },
-   {
-    "title": "17. Limitation of liability",
-    "blocks": [
-     {
-      "k": "p",
-      "v": "To the extent permitted by applicable law, Hygaar will not be liable for indirect, incidental, special or consequential losses, including loss of profits, business opportunities, goodwill or anticipated savings."
-     },
-     {
-      "k": "p",
-      "v": "Hygaar will not be responsible for losses arising from:"
-     },
-     {
-      "k": "ul",
-      "v": [
-       "Incorrect or incomplete information supplied by a clinic.",
-       "Content published or approved by a clinic.",
-       "Decisions made based on AI-generated content or visibility reports.",
-       "Third-party platform changes, outages or restrictions.",
-       "Unauthorised account use caused by the clinic’s failure to protect its credentials.",
-       "A clinic’s failure to obtain required permissions or comply with applicable laws."
-      ]
-     },
-     {
-      "k": "p",
-      "v": "Any further limitation or cap on liability will be set out in the applicable commercial agreement and must comply with mandatory law."
-     },
-     {
-      "k": "p",
-      "v": "Nothing in these Terms excludes liability that cannot legally be excluded."
-     },
-     {
-      "k": "p",
-      "v": "[To be confirmed: agreed liability cap, exclusions and any specific indemnity provisions.]"
-     }
-    ],
-    "sub": false
-   },
-   {
-    "title": "18. Indemnification",
-    "blocks": [
-     {
-      "k": "p",
-      "v": "To the extent permitted by applicable law, a clinic may be responsible for claims, losses or expenses arising from its unlawful use of Hyclinics, its breach of these Terms, or content it provides or publishes without the necessary rights or permissions."
-     },
-     {
-      "k": "p",
-      "v": "The scope, procedure and limits of any indemnity obligations should be set out in the relevant commercial agreement."
-     }
-    ],
-    "sub": false
-   },
-   {
-    "title": "19. Changes to these Terms",
-    "blocks": [
-     {
-      "k": "p",
-      "v": "We may update these Terms to reflect changes in our services, platform features, business operations or legal requirements."
-     },
-     {
-      "k": "p",
-      "v": "Where a change materially affects your rights or obligations, we will provide notice through appropriate channels, such as email or the platform, where required."
-     },
-     {
-      "k": "p",
-      "v": "The updated version will be published on this page with a revised effective date."
-     },
-     {
-      "k": "p",
-      "v": "Continued use of the platform after the updated Terms take effect constitutes acceptance where such acceptance is legally valid."
-     }
-    ],
-    "sub": false
-   },
-   {
-    "title": "20. Governing law and disputes",
-    "blocks": [
-     {
-      "k": "p",
-      "v": "These Terms are governed by the laws of [To be confirmed: governing jurisdiction] ."
-     },
-     {
-      "k": "p",
-      "v": "Any disputes arising from these Terms will be subject to the courts or dispute-resolution process specified in the applicable commercial agreement."
-     },
-     {
-      "k": "p",
-      "v": "Nothing in this section limits any mandatory consumer or data protection rights that may apply."
-     }
-    ],
-    "sub": false
-   },
-   {
-    "title": "21. Contact information",
-    "blocks": [
-     {
-      "k": "p",
-      "v": "For questions about these Terms or the Hyclinics platform, contact:"
-     },
-     {
-      "k": "p",
-      "v": "Hygaar Tech Service Pvt. Ltd. 20th Floor, Oberoi Commerz II, Oberoi Garden City, Mohan Gokhale Road, Goregaon (East), Mumbai 400063, India"
-     },
-     {
-      "k": "p",
-      "v": "Email: [To be confirmed] Website: https://www.hyclinics.com"
-     },
-     {
-      "k": "p",
-      "v": "These Terms should be read together with the Hyclinics Privacy Policy and any separate service agreement, order form or data- processing agreement applicable to your clinic."
-     },
-     {
-      "k": "p",
-      "v": "HyClinics"
-     }
-    ],
-    "sub": false
-   }
-  ]
- },
- "privacy": {
-  "title": "Privacy Policy",
-  "intro": [
-   "Hyclinics respects your privacy. This Privacy Policy explains how we collect, use, store and share personal information when you use the Hyclinics platform, visit our website, interact with a clinic website or chatbot powered by Hyclinics, or communicate with us.",
-   "Hyclinics is provided by Hygaar Tech Service Pvt. Ltd. (“Hygaar”, “we”, “us” or “our”) and made available to clinics through the Leixir Dental Laboratory Group (the “Platform Partner”).",
-   "This policy applies to the Hyclinics platform and its related services. It does not cover the separate Hygaar corporate website, which may have its own privacy policy."
-  ],
-  "secs": [
-   {
-    "title": "1. Who this policy applies to",
-    "blocks": [
-     {
-      "k": "p",
-      "v": "This policy applies to:"
-     },
-     {
-      "k": "ul",
-      "v": [
-       "Clinic users: Clinic owners, dentists, administrators and staff who access the Hyclinics platform.",
-       "Website visitors: People who visit the Hyclinics website or a clinic website hosted or supported by Hyclinics.",
-       "Bot users: People who interact with automated chat assistants on clinic websites.",
-       "Patients and prospective patients: People who submit enquiries or appointment requests through a clinic website or its associated tools.",
-       "People featured in content: Doctors, clinic staff, patients or other individuals whose images, videos, voices or information are provided for content creation.",
-       "People contacting us: Individuals who submit support requests, website update requests or privacy enquiries."
-      ]
-     }
-    ],
-    "sub": false
-   },
-   {
-    "title": "2. Information we collect",
-    "blocks": [
-     {
-      "k": "p",
-      "v": "The information we handle depends on how you interact with Hyclinics."
-     }
-    ],
-    "sub": false
-   },
-   {
-    "title": "2.1 Account and contact information",
-    "blocks": [
-     {
-      "k": "p",
-      "v": "When a clinic or its team accesses the platform, we may collect:"
-     },
-     {
-      "k": "ul",
-      "v": [
-       "Name and contact details",
-       "Work email address and phone number",
-       "Job title and clinic affiliation",
-       "Login credentials and account access information",
-       "User roles, permissions and access history"
-      ]
-     }
-    ],
-    "sub": true
-   },
-   {
-    "title": "2.2 Clinic and professional information",
-    "blocks": [
-     {
-      "k": "p",
-      "v": "Clinics may provide information such as:"
-     },
-     {
-      "k": "ul",
-      "v": [
-       "Clinic name, location and contact details",
-       "Doctor names, qualifications and specialisations",
-       "Opening hours and services offered",
-       "Insurance information, where applicable",
-       "Clinic branding, logos and brand colours",
-       "Frequently asked questions and other clinic information"
-      ]
-     }
-    ],
-    "sub": true
-   },
-   {
-    "title": "2.3 Content, recordings and media",
-    "blocks": [
-     {
-      "k": "p",
-      "v": "When clinics use our content and media tools, we may process:"
-     },
-     {
-      "k": "ul",
-      "v": [
-       "Doctor video and audio recordings",
-       "Scripts and content briefs",
-       "Photographs, logos and other uploaded images",
-       "Generated text, images and video",
-       "Social media drafts, posts and content calendars"
-      ]
-     },
-     {
-      "k": "p",
-      "v": "Clinics are responsible for ensuring that they have the necessary permissions to provide and use this material."
-     }
-    ],
-    "sub": true
-   },
-   {
-    "title": "2.4 Website, enquiry and chatbot information",
-    "blocks": [
-     {
-      "k": "p",
-      "v": "When someone visits or interacts with a clinic website or chatbot powered by Hyclinics, information may include:"
-     },
-     {
-      "k": "ul",
-      "v": [
-       "Website visits and page interactions",
-       "Form submissions",
-       "Chat messages and questions",
-       "Appointment requests",
-       "Contact details voluntarily submitted by visitors",
-       "Other information a visitor chooses to provide"
-      ]
-     },
-     {
-      "k": "p",
-      "v": "Please avoid sharing unnecessary medical or sensitive personal information through a website form or chatbot. These tools are not intended for medical emergencies or diagnosis."
-     }
-    ],
-    "sub": true
-   },
-   {
-    "title": "2.5 Connected social media information",
-    "blocks": [
-     {
-      "k": "p",
-      "v": "If a clinic connects its social media accounts to Hyclinics, we may process:"
-     },
-     {
-      "k": "ul",
-      "v": [
-       "Social account and page identifiers",
-       "Access tokens and connection permissions",
-       "Content scheduled or published through the platform",
-       "Post and engagement information made available by the social platform"
-      ]
-     },
-     {
-      "k": "p",
-      "v": "Connected social media platforms also process information under their own privacy policies."
-     }
-    ],
-    "sub": true
-   },
-   {
-    "title": "2.6 Visibility and performance information",
-    "blocks": [
-     {
-      "k": "p",
-      "v": "Our visibility tools may process publicly available business information, including:"
-     },
-     {
-      "k": "ul",
-      "v": [
-       "Search engine and map visibility",
-       "Search rankings and positions",
-       "Public clinic ratings and reviews",
-       "How a clinic appears in AI-generated search answers",
-       "Public information about competing clinics"
-      ]
-     }
-    ],
-    "sub": true
-   },
-   {
-    "title": "2.7 Technical and usage information",
-    "blocks": [
-     {
-      "k": "p",
-      "v": "We may collect technical information needed to operate and secure the platform, such as:"
-     },
-     {
-      "k": "ul",
-      "v": [
-       "IP address",
-       "Browser and device information",
-       "Login timestamps and activity logs",
-       "Error reports and diagnostic information",
-       "Security and audit logs"
-      ]
-     }
-    ],
-    "sub": true
-   },
-   {
-    "title": "2.8 Billing and support information",
-    "blocks": [
-     {
-      "k": "p",
-      "v": "We may process billing contact details, invoices, payment status, support tickets, website change requests and attachments shared with our support team."
-     }
-    ],
-    "sub": true
-   },
-   {
-    "title": "3. How we use information",
-    "blocks": [
-     {
-      "k": "p",
-      "v": "We use information for purposes including:"
-     },
-     {
-      "k": "ul",
-      "v": [
-       "Creating and managing clinic accounts",
-       "Providing access to the Hyclinics platform",
-       "Hosting and maintaining clinic websites",
-       "Operating website chatbots and enquiry tools",
-       "Supporting content creation and publishing workflows",
-       "Connecting and managing authorised social media accounts",
-       "Generating clinic visibility and performance reports",
-       "Responding to support requests",
-       "Processing payments and maintaining business records",
-       "Maintaining platform security and preventing misuse",
-       "Diagnosing technical issues and improving platform performance",
-       "Meeting applicable legal and regulatory obligations"
-      ]
-     },
-     {
-      "k": "p",
-      "v": "Where we process information on behalf of a clinic, we do so according to the clinic’s documented instructions and applicable contractual terms."
-     }
-    ],
-    "sub": false
-   },
-   {
-    "title": "4. Our role and the clinic’s role",
-    "blocks": [
-     {
-      "k": "p",
-      "v": "Depending on the information and activity involved, Hygaar may act as a data controller or processor."
-     },
-     {
-      "k": "p",
-      "v": "For account administration, billing, support and platform security information, Hygaar may determine how and why information is processed."
-     },
-     {
-      "k": "p",
-      "v": "For clinic content, website visitor information, chatbot conversations, enquiries and appointment requests, the clinic generally determines the purpose of processing. Hygaar processes that information to provide the relevant platform services."
-     },
-     {
-      "k": "p",
-      "v": "Clinics are responsible for providing appropriate privacy notices to their patients and website visitors, obtaining any required permissions and ensuring that their use of Hyclinics complies with applicable laws."
-     },
-     {
-      "k": "p",
-      "v": "If you have a question about information submitted directly to a particular clinic, you may need to contact that clinic."
-     }
-    ],
-    "sub": false
-   },
-   {
-    "title": "5. AI-powered features",
-    "blocks": [
-     {
-      "k": "p",
-      "v": "Hyclinics includes AI-supported tools that help clinics create content, manage website interactions and understand their online visibility."
-     }
-    ],
-    "sub": false
-   },
-   {
-    "title": "5.1 Website chatbot",
-    "blocks": [
-     {
-      "k": "p",
-      "v": "The chatbot may answer practical questions about clinic services, opening hours and appointment requests."
-     },
-     {
-      "k": "ul",
-      "v": [
-       "Users are informed when they are interacting with an automated assistant.",
-       "Conversations and submitted enquiries may be stored and made available to the relevant clinic.",
-       "The chatbot is not designed to provide medical advice, diagnoses or emergency assistance.",
-       "Do not rely on chatbot responses for medical decisions."
-      ]
-     }
-    ],
-    "sub": true
-   },
-   {
-    "title": "5.2 AI-assisted content creation",
-    "blocks": [
-     {
-      "k": "p",
-      "v": "Clinics may use AI-supported features to generate or assist with scripts, text, images, videos and other marketing content."
-     },
-     {
-      "k": "p",
-      "v": "Information submitted to these features may be processed by third-party AI service providers to deliver the requested functionality. The providers and relevant processing details should be listed in the sub-processor information accompanying this policy."
-     },
-     {
-      "k": "p",
-      "v": "Clinics must review AI-generated content before publishing it and ensure that it is accurate, appropriate and compliant with professional advertising requirements."
-     }
-    ],
-    "sub": true
-   },
-   {
-    "title": "5.3 Recordings and generated media",
-    "blocks": [
-     {
-      "k": "p",
-      "v": "Doctor recordings and other uploaded media may be processed by tools used to create or edit content. As described in the existing platform documentation, Hyclinics does not itself conduct face recognition, face-geometry analysis or voiceprint analysis as of the date of that documentation."
-     },
-     {
-      "k": "p",
-      "v": "Any change to these capabilities or the providers used for them should be reflected in an updated policy before the feature is introduced."
-     }
-    ],
-    "sub": true
-   },
-   {
-    "title": "6. When we share information",
-    "blocks": [
-     {
-      "k": "p",
-      "v": "We may share information with the following categories of recipients when necessary to provide or support Hyclinics:"
-     },
-     {
-      "k": "ul",
-      "v": [
-       "Platform Partner: The Leixir Dental Laboratory Group, through which the platform is made available to clinics.",
-       "Technology and hosting providers: Providers supporting cloud infrastructure, storage and platform operations.",
-       "AI service providers: Providers supporting AI-generated text, scripts, images, video and chatbot responses.",
-       "Social media platforms: Platforms such as Instagram, Facebook and X when a clinic connects its accounts.",
-       "Search and visibility sources: Services such as Google Search and Maps and AI answer platforms used to assess public clinic visibility.",
-       "Email and support providers: Providers supporting communications and customer support.",
-       "Payment providers: Providers involved in processing payments, where applicable.",
-       "Professional advisers and authorities: Where disclosure is necessary to meet legal obligations or protect rights and safety."
-      ]
-     },
-     {
-      "k": "p",
-      "v": "We do not sell personal information. We do not share clinic or patient information for unrelated third-party marketing purposes."
-     },
-     {
-      "k": "p",
-      "v": "The actual providers, processing locations and relevant contractual safeguards should be listed in our sub-processor information."
-     }
-    ],
-    "sub": false
-   },
-   {
-    "title": "7. International data transfers",
-    "blocks": [
-     {
-      "k": "p",
-      "v": "Hyclinics is provided by an India-based company and is made available to clinics in other regions, including Europe and the United States."
-     },
-     {
-      "k": "p",
-      "v": "Information may therefore be processed or stored in countries other than the country where it was collected, depending on the platform infrastructure and service providers used."
-     },
-     {
-      "k": "p",
-      "v": "Where required by applicable law, we use appropriate safeguards for international transfers, such as contractual protections or other legally recognised transfer mechanisms."
-     },
-     {
-      "k": "p",
-      "v": "[To be confirmed: hosting locations, provider locations and the specific transfer safeguards used.]"
-     }
-    ],
-    "sub": false
-   },
-   {
-    "title": "8. How long we retain information",
-    "blocks": [
-     {
-      "k": "p",
-      "v": "We retain information for as long as it is reasonably necessary to provide the services, meet contractual obligations, maintain security, resolve disputes and comply with legal requirements."
-     },
-     {
-      "k": "p",
-      "v": "Retention periods may differ by category. The existing platform policy specifies the following periods, which should be operationally verified before publication:"
-     },
-     {
-      "k": "ul",
-      "v": [
-       "Account and clinic data: retained while the account is active and for the applicable period after closure.",
-       "Security and audit logs: retained according to the platform’s operational retention schedule.",
-       "Support and billing records: retained for applicable business and legal requirements.",
-       "Recordings and content: retained according to the clinic’s service arrangements and account requirements.",
-       "Backups: overwritten within the stated backup retention period of 60 days."
-      ]
-     },
-     {
-      "k": "p",
-      "v": "When information is no longer required, we delete it or anonymise it, subject to applicable legal and contractual requirements."
-     },
-     {
-      "k": "p",
-      "v": "[To be confirmed: final retention schedule for each information category.]"
-     }
-    ],
-    "sub": false
-   },
-   {
-    "title": "9. How we protect information",
-    "blocks": [
-     {
-      "k": "p",
-      "v": "We use technical and organisational safeguards intended to protect information from unauthorised access, loss, misuse or disclosure."
-     },
-     {
-      "k": "p",
-      "v": "The platform’s documented safeguards include:"
-     },
-     {
-      "k": "ul",
-      "v": [
-       "Role-based access controls",
-       "Pre-authorised team email access",
-       "Encryption in transit and at rest",
-       "Access logging and monitoring",
-       "Backups and recovery processes",
-       "Written agreements and security checks for service providers",
-       "Staff confidentiality obligations and privacy training",
-       "Regular testing of security controls"
-      ]
-     },
-     {
-      "k": "p",
-      "v": "No method of transmission or storage can be guaranteed to be completely secure. We work to maintain safeguards appropriate to the information and risks involved."
-     }
-    ],
-    "sub": false
-   },
-   {
-    "title": "10. Data breaches",
-    "blocks": [
-     {
-      "k": "p",
-      "v": "If a personal data breach occurs, we will investigate and take appropriate steps to contain and address it."
-     },
-     {
-      "k": "p",
-      "v": "Where we process information on behalf of a clinic, we will notify the affected clinic and the Platform Partner in accordance with applicable law and our contractual commitments. We will provide relevant information to support the clinic’s assessment and any required notifications."
-     },
-     {
-      "k": "p",
-      "v": "Where Hygaar is responsible for notifying an authority or affected individuals, we will do so within the timeframes required by applicable law."
-     }
-    ],
-    "sub": false
-   },
-   {
-    "title": "11. Your privacy rights",
-    "blocks": [
-     {
-      "k": "p",
-      "v": "Depending on where you live and the laws that apply, you may have rights to:"
-     },
-     {
-      "k": "ul",
-      "v": [
-       "Request access to personal information we hold about you",
-       "Request correction of inaccurate information",
-       "Request deletion of information",
-       "Request restriction of certain processing",
-       "Request a portable copy of information",
-       "Object to certain types of processing",
-       "Withdraw consent where processing is based on consent",
-       "Opt out of certain processing activities where applicable"
-      ]
-     },
-     {
-      "k": "p",
-      "v": "To submit a privacy request, contact us using the details in the Contact section below."
-     },
-     {
-      "k": "p",
-      "v": "If your request relates to information controlled by a clinic, we may forward it to the relevant clinic and assist it in responding. We may need to verify your identity before processing a request."
-     }
-    ],
-    "sub": false
-   },
-   {
-    "title": "12. Cookies and similar technologies",
-    "blocks": [
-     {
-      "k": "p",
-      "v": "Cookies and similar technologies may be used to support platform functionality, security and website analytics."
-     }
-    ],
-    "sub": false
-   },
-   {
-    "title": "12.1 Hyclinics platform",
-    "blocks": [
-     {
-      "k": "p",
-      "v": "The clinic console uses cookies necessary to maintain login sessions and support secure access."
-     }
-    ],
-    "sub": true
-   },
-   {
-    "title": "12.2 Hosted clinic websites",
-    "blocks": [
-     {
-      "k": "p",
-      "v": "Hosted clinic websites may use basic first-party analytics by default. Advertising pixels and session-replay tools are not enabled by default under the documented platform configuration."
-     },
-     {
-      "k": "p",
-      "v": "Individual clinics may have their own website tools and tracking technologies. Clinics are responsible for providing the notices and obtaining consent required for tools they choose to add."
-     },
-     {
-      "k": "p",
-      "v": "Where applicable, we seek consent before using non-essential cookies or similar technologies."
-     }
-    ],
-    "sub": true
-   },
-   {
-    "title": "13. Children’s information",
-    "blocks": [
-     {
-      "k": "p",
-      "v": "Hyclinics is designed for clinic professionals and is not directed at children."
-     },
-     {
-      "k": "p",
-      "v": "However, clinic websites and chatbots may be used by patients or prospective patients who are minors. The relevant clinic is responsible for ensuring that appropriate notices, permissions and safeguards are in place before collecting children’s information."
-     },
-     {
-      "k": "p",
-      "v": "Hyclinics does not knowingly collect children’s personal information for its own independent purposes."
-     },
-     {
-      "k": "p",
-      "v": "If you believe that a child has provided information without the required authorisation, please contact us."
-     }
-    ],
-    "sub": false
-   },
-   {
-    "title": "14. Additional information for United States users",
-    "blocks": [],
-    "sub": false
-   },
-   {
-    "title": "14.1 HIPAA and protected health information",
-    "blocks": [
-     {
-      "k": "p",
-      "v": "Some clinics using Hyclinics may be subject to the Health Insurance Portability and Accountability Act (HIPAA)."
-     },
-     {
-      "k": "p",
-      "v": "Where Hygaar acts as a business associate of a HIPAA-covered clinic, the parties must have an appropriate Business Associate Agreement (BAA) in place before protected health information is processed."
-     },
-     {
-      "k": "p",
-      "v": "We will handle protected health information only as permitted by the applicable agreement and law. We will not use such information for our own marketing."
-     },
-     {
-      "k": "p",
-      "v": "Clinics must not activate features capable of receiving protected health information without the required BAA being in place."
-     }
-    ],
-    "sub": true
-   },
-   {
-    "title": "14.2 State privacy laws",
-    "blocks": [
-     {
-      "k": "p",
-      "v": "Depending on the state in which you reside, you may have additional rights concerning access, correction, deletion, portability and certain uses or disclosures of personal information."
-     },
-     {
-      "k": "p",
-      "v": "Some states also provide additional protections for consumer health information. Clinics remain responsible for meeting the requirements that apply to their own patient-facing services."
-     }
-    ],
-    "sub": true
-   },
-   {
-    "title": "15. Additional information for India users",
-    "blocks": [
-     {
-      "k": "p",
-      "v": "Hygaar is incorporated in India. We handle personal information in accordance with applicable Indian data protection and information technology laws."
-     },
-     {
-      "k": "p",
-      "v": "Where applicable, individuals may request access to information, correction, updating or erasure, withdraw consent, and raise grievances through the contact details provided below."
-     },
-     {
-      "k": "p",
-      "v": "Where sensitive personal information is collected, we will apply the notices, consent requirements and safeguards required by applicable law."
-     },
-     {
-      "k": "p",
-      "v": "Grievance Officer"
-     },
-     {
-      "k": "p",
-      "v": "Name: Gurmeet Bindra Designation: CEO Email: Gurmeet.bindra@hygaar.com Address: 1st Floor, Commerz II, Mohan Gokhale Road, Goregaon (East), Mumbai 400063, India Working hours: Monday to Friday, 11 AM to 7 PM"
-     },
-     {
-      "k": "p",
-      "v": "[To be confirmed: verify the current officer, contact details and applicable statutory timelines before publication.]"
-     }
-    ],
-    "sub": false
-   },
-   {
-    "title": "16. Additional information for EEA, UK and Switzerland users",
-    "blocks": [
-     {
-      "k": "p",
-      "v": "Where applicable, individuals in the European Economic Area, the United Kingdom and Switzerland may exercise the rights available under relevant data protection laws."
-     },
-     {
-      "k": "p",
-      "v": "These may include rights of access, rectification, erasure, restriction, portability and objection, as well as the right to withdraw consent."
-     },
-     {
-      "k": "p",
-      "v": "Where Hygaar acts as a processor, the relevant clinic generally acts as the controller and is responsible for responding to requests concerning clinic-controlled information. Hygaar will provide assistance as required by applicable law and contract."
-     },
-     {
-      "k": "p",
-      "v": "[To be confirmed: Data Protection Officer and EU, UK or Swiss representative details, where legally required.]"
-     }
-    ],
-    "sub": false
-   },
-   {
-    "title": "17. Changes to this Privacy Policy",
-    "blocks": [
-     {
-      "k": "p",
-      "v": "We may update this Privacy Policy when our services, technology, service providers or legal requirements change."
-     },
-     {
-      "k": "p",
-      "v": "When a material change is made, we will provide notice through appropriate channels, such as email or the Hyclinics platform, where required."
-     },
-     {
-      "k": "p",
-      "v": "The latest version and its effective date will be displayed on this page."
-     }
-    ],
-    "sub": false
-   },
-   {
-    "title": "18. Contact us",
-    "blocks": [
-     {
-      "k": "p",
-      "v": "If you have questions about this Privacy Policy or wish to make a privacy request, contact:"
-     },
-     {
-      "k": "p",
-      "v": "Hygaar Tech Service Pvt. Ltd. 20th Floor, Oberoi Commerz II, Oberoi Garden City, Mohan Gokhale Road, Goregaon (East), Mumbai 400063, India"
-     },
-     {
-      "k": "p",
-      "v": "Privacy contact: amy@hygaar.com Website: https://www.hyclinics.com"
-     },
-     {
-      "k": "p",
-      "v": "For information controlled by a particular clinic, you may also need to contact that clinic directly."
-     }
-    ],
-    "sub": false
-   },
-   {
-    "title": "Appendix A: Service providers and sub-processors",
-    "blocks": [
-     {
-      "k": "p",
-      "v": "The following table identifies the categories of providers that may process information to support Hyclinics. The actual provider names and processing locations must be completed before publication."
-     },
-     {
-      "k": "p",
-      "v": "Provider category Purpose Provider"
-     },
-     {
-      "k": "p",
-      "v": "Cloud hosting and storage Platform, websites and recordings [To be confirmed]"
-     },
-     {
-      "k": "p",
-      "v": "AI text and script models Content generation and chatbot [To be confirmed]"
-     },
-     {
-      "k": "p",
-      "v": "AI image and video tools Generated or edited media [To be confirmed]"
-     },
-     {
-      "k": "p",
-      "v": "Email delivery System and support communications [To be confirmed]"
-     },
-     {
-      "k": "p",
-      "v": "Payments Billing and payment processing [To be confirmed]"
-     },
-     {
-      "k": "p",
-      "v": "Analytics Platform and website analytics [To be confirmed]"
-     },
-     {
-      "k": "p",
-      "v": "Support tooling Customer support and tickets [To be confirmed]"
-     },
-     {
-      "k": "p",
-      "v": "Social platforms Publishing and engagement information Instagram, Facebook and X"
-     },
-     {
-      "k": "p",
-      "v": "Search and AI answer sources Public visibility information Google Search and Maps, ChatGPT,"
-     }
-    ],
-    "sub": false
-   },
-   {
-    "title": "Appendix B: Important privacy notes",
-    "blocks": [
-     {
-      "k": "ul",
-      "v": [
-       "Clinics are responsible for the personal information they choose to collect through their websites, forms and chatbots.",
-       "Clinics must obtain appropriate permissions before uploading or publishing identifiable images, videos, recordings or patient stories.",
-       "Patient-identifying information should not be included in marketing scripts, recordings or content uploads.",
-       "A clinic subject to HIPAA must have the required BAA in place before using features that may receive protected health information.",
-       "The platform is not intended to provide emergency or medical advice."
-      ]
-     },
-     {
-      "k": "p",
-      "v": "HyClinics"
-     }
-    ],
-    "sub": false
-   }
-  ]
- }
+    "secs": [
+      {
+        "title": "1. About this policy and who it covers",
+        "blocks": [],
+        "sub": false
+      },
+      {
+        "title": "1.1 What HyClinics does",
+        "blocks": [
+          {
+            "k": "p",
+            "v": "HyClinics is a marketing service. It helps clinics become more visible in Google Search, Google Maps and AI recommendations when people search locally for the treatments and services the clinic offers. It also creates social media posts that help clinics reach people in their area and build trust. Hygaar deals only with clinics. It never deals with patients."
+          },
+          {
+            "k": "p",
+            "v": "Hygaar works from information that is already public, such as the clinic's website, listings, public reviews, and search and map results. It also uses what the clinic adds in the dashboard. We take no patient data. A clinic logs in to the dashboard to set up its profile (doctors, hours, FAQs and brand), record doctor videos, review posts, approve or reject each one, publish approved posts to its connected social accounts, see its visibility report and analytics, and raise support tickets. If a clinic asks, Hygaar also hosts the clinic's website on Amazon Web Services (AWS) for a fee."
+          }
+        ],
+        "sub": true
+      },
+      {
+        "title": "1.2 Who this policy covers",
+        "blocks": [
+          {
+            "k": "ul",
+            "v": [
+              "**Clinic users.** Owners, doctors, administrators and staff who log in to the dashboard.",
+              "**Website visitors.** People who visit a clinic website that Hygaar hosts at the clinic's request.",
+              "**People in content.** Doctors, staff or others who appear in, or are named in, videos, images, scripts or posts made with HyClinics.",
+              "**People who write to us.** Anyone who raises a support ticket or a privacy request."
+            ]
+          },
+          {
+            "k": "p",
+            "v": "This policy covers HyClinics only. hygaar.com has its own, separate policy."
+          }
+        ],
+        "sub": true
+      },
+      {
+        "title": "1.3 What HyClinics does not do",
+        "blocks": [
+          {
+            "k": "p",
+            "v": "HyClinics has no chatbot. It does not keep patient records, take patient messages, book appointments, or run any tool built to hold patient health information. If Hygaar hosts a clinic's website, the clinic decides what is on it. Hygaar does not add booking or health-intake forms."
+          }
+        ],
+        "sub": true
+      },
+      {
+        "title": "1.4 No patient health information",
+        "blocks": [
+          {
+            "k": "p",
+            "v": "Hygaar deals only with clinics, never with patients. We take no patient data of any kind. Clinics must not put any patient information into HyClinics. That means anything that identifies a patient, and anything that relates to a patient's health, care or payment for care. Examples are a patient's name, photo or video, a testimonial, a before-and-after image, a condition, treatment notes, test results, photos of records, appointment details and insurance claims. This applies to the dashboard, scripts, recordings, uploads, support tickets and any request to us."
+          },
+          {
+            "k": "p",
+            "v": "We ask for this because the law looks at what a vendor does with health information, not at what the vendor calls itself. (45 CFR § 160.103 (definitions, as published by the U.S. Government Publishing Office), definition of 'business associate', including para. (3)(iii) on subcontractors; U.S. Department of Health and Human Services, Office for Civil Rights, 'Guidance on HIPAA & Cloud Computing' and related FAQs (a cloud service provider that creates, receives, maintains or transmits electronic protected health information for a covered entity is a business associate, even if the data is encrypted and the provider holds no key)) Because we take no patient data, we do not sign a business associate agreement. If any patient information reaches us anyway, we may ask the clinic to remove it, delete it, or suspend the feature or account until the clinic fixes the problem. We do not use it for our own purposes."
+          }
+        ],
+        "sub": true
+      },
+      {
+        "title": "1.5 How HyClinics reaches clinics",
+        "blocks": [
+          {
+            "k": "p",
+            "v": "Hygaar provides HyClinics directly to clinics in the United States under the HyClinics Terms of Use of Service. A clinic accepts the Terms the first time it logs in. If a partner introduces or resells the program, the Terms still apply between Hygaar and the clinic. We may then share account and billing details with that partner. For clinic content, we act for the clinic and handle it only on its documented instructions."
+          }
+        ],
+        "sub": true
+      },
+      {
+        "title": "1.6 What we ask of clinics",
+        "blocks": [
+          {
+            "k": "p",
+            "v": "Clinics decide what goes into HyClinics. Each clinic is responsible for the following."
+          },
+          {
+            "k": "ul",
+            "v": [
+              "Giving website visitors the notices the law requires, on its own website, social pages and listings. Hygaar does not provide or maintain privacy notices for clinics.",
+              "Having the permissions the law requires for the data it puts into or collects through HyClinics.",
+              "Getting permission from every person who appears in a video, image or post. Patients must not appear in anything the clinic gives us.",
+              "Getting written permission from the doctors and staff whose image, voice or name is used.",
+              "Keeping patient-identifying information out of scripts and content. The recorder asks the doctor to confirm that the script contains none.",
+              "Following the advertising and conduct rules of its own profession and country. We do not give advice on those rules."
+            ]
+          }
+        ],
+        "sub": true
+      },
+      {
+        "title": "1.7 How to read this policy",
+        "blocks": [
+          {
+            "k": "p",
+            "v": "Sections 1 to 13 apply to everyone. Section 14 adds terms for the United States. Section 15 explains how Indian law applies to Hygaar. The law that applies to you governs. Nothing in this policy reduces a right you hold under it."
+          }
+        ],
+        "sub": true
+      },
+      {
+        "title": "2. Our role for each type of data",
+        "blocks": [
+          {
+            "k": "p",
+            "v": "Privacy laws use different words for the same two roles. The decision-maker is the \"business\" (California) or the \"Data Fiduciary\" (India). The party that acts on that decision-maker's instructions is the \"service provider\" (California) or the \"Data Processor\" (India). (California Consumer Privacy Act of 2018, California Civil Code § 1798.100 et seq., § 1798.140 (definitions of 'business' and 'service provider'); The Digital Personal Data Protection Act, 2023 (Act 22 of 2023), s. 2 (definitions of 'Data Fiduciary' and 'Data Processor'))"
+          },
+          {
+            "k": "table",
+            "head": [
+              "Data",
+              "Examples",
+              "Our role and who answers requests"
+            ],
+            "rows": [
+              [
+                "Account and team data",
+                "Name, work email, role, login details, pre-authorised team emails, access approvals, activity logs",
+                "Business / Data Fiduciary. Hygaar decides how this data is used. Contact us."
+              ],
+              [
+                "Billing and support data",
+                "Invoices, payment status, support tickets, requests",
+                "Business / Data Fiduciary. Contact us."
+              ],
+              [
+                "Clinic content",
+                "Clinic profile, doctor names and qualifications, FAQs, logos and colours, scripts, recordings, generated text, images and video, content calendar and posts, analytics",
+                "Service provider / Data Processor. The clinic is the business."
+              ],
+              [
+                "Website visitor data (only where we host the website)",
+                "Page visits and basic analytics on hosted clinic websites; any details a visitor types into a contact form, if the site has one",
+                "Service provider / Data Processor. The clinic is the business."
+              ],
+              [
+                "Connected social account data",
+                "Access tokens, page or profile identifiers, posts and engagement figures from the social accounts the clinic connects, such as Instagram and Facebook",
+                "Service provider / Data Processor. The clinic is the business."
+              ],
+              [
+                "Visibility report data",
+                "Search and map rankings, how the clinic appears in AI answers, public ratings and reviews of the clinic and competitors",
+                "Service provider / Data Processor for the clinic. The data is mostly public business information."
+              ],
+              [
+                "Security and service telemetry",
+                "IP address, device and browser data, error and security logs",
+                "Business / Data Fiduciary for security, abuse prevention and service operation."
+              ]
+            ]
+          },
+          {
+            "k": "p",
+            "v": "Where we are service provider, we use clinic data only for the clinic. We do not use it for our own purposes beyond what the law and our contract allow. We pass privacy requests about that data to the clinic and help it respond."
+          }
+        ],
+        "sub": false
+      },
+      {
+        "title": "3. Data we handle",
+        "blocks": [],
+        "sub": false
+      },
+      {
+        "title": "3.1 What we collect",
+        "blocks": [
+          {
+            "k": "p",
+            "v": "Most of what HyClinics works with is public: the clinic's website, listings, public reviews, and search and map results. The table lists what else we handle."
+          },
+          {
+            "k": "table",
+            "head": [
+              "Category",
+              "What it includes",
+              "Where it comes from"
+            ],
+            "rows": [
+              [
+                "Identity and contact",
+                "Name, email, phone, job title, clinic name and location",
+                "Clinic users; clinic profile"
+              ],
+              [
+                "Credentials and access",
+                "Password or sign-in token, role, access approvals, login history",
+                "Clinic users; our systems"
+              ],
+              [
+                "Professional profile",
+                "Doctor names, qualifications, specialties, hours, insurance accepted, FAQs",
+                "Clinic; public sources"
+              ],
+              [
+                "Recordings and media",
+                "Doctor video (.webm), audio, scripts, images, logos, brand colours",
+                "Clinic users; AI features"
+              ],
+              [
+                "Content and social data",
+                "Content ideas, calendar, drafts, posts, engagement results, connected-account tokens",
+                "Clinic; social platforms the clinic connects"
+              ],
+              [
+                "Website data",
+                "Page visits, basic analytics, and any details a visitor chooses to type into a contact form (only where we host the site)",
+                "Website visitors"
+              ],
+              [
+                "Visibility data",
+                "Search and map positions, AI-answer appearances, public ratings and reviews",
+                "Google Search and Maps and AI answer tools, as reported to the clinic"
+              ],
+              [
+                "Billing and support",
+                "Billing contact, invoice records, ticket text and attachments",
+                "Clinic"
+              ],
+              [
+                "Technical",
+                "IP address, device, browser, timestamps, error and audit logs",
+                "Our systems"
+              ]
+            ]
+          }
+        ],
+        "sub": true
+      },
+      {
+        "title": "3.2 Health and other sensitive data",
+        "blocks": [
+          {
+            "k": "p",
+            "v": "We do not ask for health data. Section 1.4 tells clinics to keep it out. Some information on a clinic website can point to a person's health. A visit to a page about a named treatment is an example. Laws on consumer health data in some states can reach that kind of information. (Revised Code of Washington, ch. 19.373 (My Health My Data Act), RCW 19.373.020, .030, .060 and .100) We treat website visit data with care and collect only what we need."
+          },
+          {
+            "k": "p",
+            "v": "Visitors should not type health details into any contact form on a clinic site. Clinics should add this notice to each contact form."
+          }
+        ],
+        "sub": true
+      },
+      {
+        "title": "3.3 Faces and voices",
+        "blocks": [
+          {
+            "k": "p",
+            "v": "Doctors appear and speak in recorded videos. As of the effective date, HyClinics does not use any face-recognition, face-geometry or voiceprint tool, and does not run voice cloning, avatar or lip-sync features. Recordings are stored and used as video content for the clinic."
+          },
+          {
+            "k": "p",
+            "v": "The clinic accepts or rejects each video, image and post we create, or sends feedback. The dashboard has no image and video editing tool. The clinic may edit the text caption on their own through the dashboard. HyClinics publish only what the clinic accepted, exactly as accepted. If it accepts, it can publish the item to its connected social accounts from the dashboard. We do not control what a clinic does with a file after it downloads it, including editing it or posting it elsewhere. That is the clinic's own act. We are not responsible for a changed file or for where it is posted. If any feature or provider does process face or voice templates, we will tell clinics and update this policy first, and meet any consent or biometric-law requirement before launch. (Biometric Information Privacy Act, 740 ILCS 14/10 (definition of biometric identifier); P.A. 103-0769 (effective 2 August 2024))"
+          }
+        ],
+        "sub": true
+      },
+      {
+        "title": "4. Why we use data",
+        "blocks": [
+          {
+            "k": "p",
+            "v": "Where we are the business, we use data for the purposes below and no others. For clinic content, the clinic sets the purpose."
+          },
+          {
+            "k": "ul",
+            "v": [
+              "To create accounts, log users in and run the dashboard.",
+              "To bill, collect payment, and keep tax and company records.",
+              "For security, fraud and abuse prevention, and audit logs.",
+              "To give support.",
+              "To improve and fix the service, using aggregated or de-identified usage data and never clinic content."
+            ]
+          },
+          {
+            "k": "p",
+            "v": "**Required or voluntary.** Account and billing details are needed under our contract. Without them we cannot give you access to the dashboard. Details typed into a support ticket or contact form are voluntary. Without them we or the clinic may not be able to answer you."
+          }
+        ],
+        "sub": false
+      },
+      {
+        "title": "5. AI features and transparency",
+        "blocks": [],
+        "sub": false
+      },
+      {
+        "title": "5.1 AI scripts, ideas, text, images and video",
+        "blocks": [
+          {
+            "k": "p",
+            "v": "HyClinics can suggest content ideas and write scripts and posts from the clinic profile and public information. The clinic reviews each one and approves it, rejects it or sends feedback. A doctor must confirm before recording that the script has no patient-identifying information. Nothing is posted until the clinic approves that post and publishes it."
+          },
+          {
+            "k": "p",
+            "v": "HyClinics shows how posts perform. New content suggestions for a clinic are learned from that clinic's own results. The learning uses only that clinic's data and does not decide anything about an individual. We do not use these results to make decisions that have legal or similarly significant effects on a person."
+          },
+          {
+            "k": "p",
+            "v": "We use standard third-party AI models, such as ChatGPT and Gemini. What a model provider does with the inputs it receives is set by that provider's own terms, and we do not control it. Clinics should not enter anything they would not want a model provider to receive."
+          }
+        ],
+        "sub": true
+      },
+      {
+        "title": "5.2 AI-generated images or video of real people",
+        "blocks": [
+          {
+            "k": "p",
+            "v": "Clinics may use features that create or change images or video showing real people. The clinic must have the person's permission before it does so. **AI label.** We put a visible label on any image or video in which generative AI creates or materially changes a person's face, body or voice, or creates a human-like figure. The label reads \"AI generated\" or \"Generated with AI assistance\" and sits inside the image or video frame. The same label applies to AI-generated video. We add it automatically. A tag in the file metadata alone does not meet this rule, because viewers cannot see it. We may add metadata as well. Captions, text, logos, colours, cropping, filters and similar overlays on real footage need no label. The clinic must not remove a label. New York requires a conspicuous disclosure in an advertisement that contains a digitally created, human-like performer who is not recognisable as a real person. (New York General Business Law § 396-b(1)(c) and (3)) Patients must not appear in any content (section 1.4)."
+          }
+        ],
+        "sub": true
+      },
+      {
+        "title": "5.3 Visibility report",
+        "blocks": [
+          {
+            "k": "p",
+            "v": "The report checks how the clinic appears on Google Search and Maps and in answers from AI tools such as ChatGPT, Gemini, Perplexity and Google AI Overviews. It also shows public ratings and reviews of the clinic and of competitors. We collect only what is publicly shown. Reviewer names are taken only as they appear on the public review, and we do not use them to profile the reviewer."
+          }
+        ],
+        "sub": true
+      },
+      {
+        "title": "5.4 Training and model improvement",
+        "blocks": [
+          {
+            "k": "p",
+            "v": "We do not use clinic content, recordings or website data to train or improve any model that serves other customers or other Hygaar products. That may change in future. If it does, we will first update this policy, tell clinics at least 30 days ahead, and obtain consent where the law requires it. We cannot make the same promise for third-party AI model providers. Their own terms decide what they do with the inputs they receive."
+          }
+        ],
+        "sub": true
+      },
+      {
+        "title": "6. Who receives data",
+        "blocks": [
+          {
+            "k": "p",
+            "v": "We share data only with the groups below, and only as needed."
+          },
+          {
+            "k": "ul",
+            "v": [
+              "The clinic, which sees everything about its own account, content and website.",
+              "A partner that introduced or resells the program to the clinic, if any, for contract, billing, support and service delivery.",
+              "Sub-processors. Hosting, AI model, email, payment, analytics, support and social-platform providers listed in Appendix A.",
+              "Social platforms (such as Instagram and Facebook) when a clinic connects an account and publishes through it.",
+              "Professional advisers, auditors and insurers under confidentiality.",
+              "Authorities and courts when the law requires, after we check the request is valid.",
+              "A buyer or successor in a merger or sale, subject to the protections the law requires."
+            ]
+          },
+          {
+            "k": "p",
+            "v": "We do not sell personal data. We do not share it for cross-context behavioural advertising."
+          },
+          {
+            "k": "p",
+            "v": "Each sub-processor is bound by a written contract with duties no lighter than ours to the clinic. We stay responsible for them. The categories are in Appendix A, and we give names on request. We give at least 30 days' notice before adding or replacing one. A clinic can object during that time."
+          }
+        ],
+        "sub": false
+      },
+      {
+        "title": "7. Where data is stored and processed",
+        "blocks": [
+          {
+            "k": "p",
+            "v": "Hygaar is based in India. Data from clinics in the United States is stored on Amazon Web Services (AWS), in its India region. Our staff in India can reach it, and so can our sub-processors in the places where they operate. Appendix A lists the categories of sub-processors. Annex 1 of the Terms covers these transfers in our contract with each clinic."
+          }
+        ],
+        "sub": false
+      },
+      {
+        "title": "8. How long we keep data",
+        "blocks": [
+          {
+            "k": "table",
+            "head": [
+              "Data",
+              "How long",
+              "Why"
+            ],
+            "rows": [
+              [
+                "Clinic content and website data",
+                "While the contract runs, then 30 days after it ends, then deleted or returned as the clinic chooses",
+                "Contract"
+              ],
+              [
+                "Social account tokens",
+                "Until the clinic disconnects the account or the contract ends",
+                "Service delivery"
+              ],
+              [
+                "Support tickets and requests",
+                "3 years after closure",
+                "Service history and disputes"
+              ],
+              [
+                "Account data",
+                "Life of the account plus 30 days",
+                "Service delivery"
+              ],
+              [
+                "Security and access logs",
+                "At least one year; ICT logs 180 days in India where CERT-In applies",
+                "Security and legal duty (Digital Personal Data Protection Rules, 2025, G.S.R. 846(E) (13 November 2025), r. 6(1)(a) to (g); Indian Computer Emergency Response Team, Directions under s. 70B(6) of the Information Technology Act, 2000, No. 20(3)/2022-CERT-In (28 April 2022), directions (ii), (iv) and (v) and Annexure I)"
+              ],
+              [
+                "Accounting and tax records",
+                "Books of account for eight financial years.",
+                "Legal duty (The Companies Act, 2013 (Act 18 of 2013), s. 128(5))"
+              ],
+              [
+                "Backups",
+                "Overwritten within 35 days",
+                "Recovery"
+              ]
+            ]
+          },
+          {
+            "k": "p",
+            "v": "When we no longer need data, we delete it or make it anonymous, unless the law requires us to keep it."
+          }
+        ],
+        "sub": false
+      },
+      {
+        "title": "9. Security",
+        "blocks": [
+          {
+            "k": "p",
+            "v": "We apply reasonable security practices that fit the data we hold. Indian law sets this duty for Hygaar as an Indian company. (The Information Technology Act, 2000 (Act 21 of 2000), s. 43A; Information Technology (Reasonable Security Practices and Procedures and Sensitive Personal Data or Information) Rules, 2011 (SPDI Rules), r. 8; DPDP Act 2023, s. 8(5); DPDP Rules 2025, r. 6(1)(a) to (g))"
+          },
+          {
+            "k": "ul",
+            "v": [
+              "Role-based access. Staff and clinic users see only what they need. Operations accounts need admin approval.",
+              "Pre-authorised team emails, so only invited people join a clinic account.",
+              "Logging and monitoring of access, with logs kept as in section 8.",
+              "Written contracts and security checks for processors and sub-processors."
+            ]
+          },
+          {
+            "k": "p",
+            "v": "If something goes wrong, section 10 applies."
+          }
+        ],
+        "sub": false
+      },
+      {
+        "title": "10. Breach response",
+        "blocks": [
+          {
+            "k": "p",
+            "v": "A personal data breach is a security failure that destroys, loses, changes, discloses or gives access to personal data without authority. If one happens:"
+          },
+          {
+            "k": "ul",
+            "v": [
+              "We tell the affected clinic without undue delay, and in any event within 48 hours of confirming it.",
+              "Our notice says what happened, what data and people are involved, what we have done, and who to contact.",
+              "Clinics decide whether to notify authorities and individuals, and we give them the facts they need.",
+              "Where we are the business, we notify authorities and individuals as the law requires.",
+              "In the US, clinics send breach notices to individuals and state authorities. California requires a business that holds personal information it does not own to notify the owner immediately after discovery. We follow that standard for all US clinics. (California Civil Code § 1798.82(b))",
+              "We report cyber incidents to CERT-In within six hours of noticing them. (CERT-In Directions of 28 April 2022)"
+            ]
+          },
+          {
+            "k": "p",
+            "v": "Appendix B sets out the clocks that apply."
+          }
+        ],
+        "sub": false
+      },
+      {
+        "title": "11. Your rights and how to use them",
+        "blocks": [],
+        "sub": false
+      },
+      {
+        "title": "11.1 How to ask",
+        "blocks": [
+          {
+            "k": "p",
+            "v": "Write to amy@hygaar.com. Tell us which clinic or website the request is about. If the clinic is the business, we send your request to the clinic and tell you we have done so. We may need to confirm who you are before we act."
+          },
+          {
+            "k": "p",
+            "v": "For data we control, we aim to answer within one month. That is within the one-month limit in the SPDI Rules. (SPDI Rules, r. 5(9)) For data a clinic controls, we forward your request to the clinic within 5 business days. The clinic then answers under its own deadline."
+          }
+        ],
+        "sub": true
+      },
+      {
+        "title": "11.2 India",
+        "blocks": [
+          {
+            "k": "p",
+            "v": "Hygaar is an Indian company, so the SPDI Rules apply to us. They give you the right to withdraw consent in writing and to a response to a grievance within one month. (SPDI Rules, r. 5(1), 5(7) and 5(9))"
+          }
+        ],
+        "sub": true
+      },
+      {
+        "title": "11.3 United States",
+        "blocks": [
+          {
+            "k": "p",
+            "v": "Depending on your state, you may have the right to know, access, correct, delete and port your data, and to opt out of sale, sharing and targeted advertising. Washington and Nevada give added rights over consumer health data. (Washington My Health My Data Act, RCW ch. 19.373; Nevada Revised Statutes, NRS 603A.400 to 603A.550 (added by Senate Bill 370 (2023), Stats. 2023, p. 3452), especially NRS 603A.495, 603A.530 and 603A.550) We do not discriminate against anyone who uses these rights."
+          }
+        ],
+        "sub": true
+      },
+      {
+        "title": "11.4 If we say no",
+        "blocks": [
+          {
+            "k": "p",
+            "v": "We will say why. You can then complain to the authority named in section 17."
+          }
+        ],
+        "sub": true
+      },
+      {
+        "title": "12. Cookies and similar technologies",
+        "blocks": [
+          {
+            "k": "ul",
+            "v": [
+              "**Dashboard.** We use only the cookies needed to log you in and keep the session secure.",
+              "**Hosted clinic websites.** If we host a clinic's website, the clinic chooses what runs on it. By default we run basic first-party analytics only. We do not run advertising pixels or session-replay tools on hosted clinic sites by default. The clinic is responsible for the cookie notice on its own site.",
+              "**Health sites.** Clinics should not add advertising or tracking tools to pages that can reveal a person's health matters without legal advice.",
+              "**Do Not Track.** California requires an operator that collects data about users' online activities across other websites over time to say how it responds to \"Do Not Track\" signals. (California Business and Professions Code § 22575(b)(5)) We do not track users across other websites. So there is no response to describe.",
+              "**Opt-out signals.** We do not sell or share personal information, so there is nothing for an opt-out signal to switch off."
+            ]
+          }
+        ],
+        "sub": false
+      },
+      {
+        "title": "13. Children",
+        "blocks": [
+          {
+            "k": "p",
+            "v": "HyClinics is for clinic professionals. It is not directed to children, and we do not knowingly collect children's data for our own purposes."
+          },
+          {
+            "k": "p",
+            "v": "Clinic websites may be visited by or for children, for example in paediatric or family practice. The clinic controls that. For the United States, federal law sets the age:"
+          },
+          {
+            "k": "ul",
+            "v": [
+              "US: federal law protects children under 13 on services directed to them or where the operator knows the user is under 13. (Children's Online Privacy Protection Rule, 16 CFR Part 312, § 312.2 (a 'child' is an individual under 13))"
+            ]
+          },
+          {
+            "k": "p",
+            "v": "HyClinics does not track or monitor children's behaviour or aim advertising at them. If you think a child has given us data without proper authority, write to amy@hygaar.com."
+          }
+        ],
+        "sub": false
+      },
+      {
+        "title": "14. United States notice",
+        "blocks": [],
+        "sub": false
+      },
+      {
+        "title": "14.1 Health information and HIPAA",
+        "blocks": [
+          {
+            "k": "p",
+            "v": "HIPAA applies to covered entities and their business associates. (45 CFR § 160.103, definition of 'business associate', including para. (3)(iii) on subcontractors) HyClinics is not built to receive protected health information. Hygaar deals only with clinics and takes no patient data, and clinics must not send any (section 1.4). We do not offer HyClinics as a HIPAA-regulated service, and we do not sign business associate agreements. Whether HIPAA applies to the clinic itself is for the clinic to decide. If any patient information reaches us, we handle it as section 1.4 describes. We do not use it for our own marketing and we do not sell it."
+          }
+        ],
+        "sub": true
+      },
+      {
+        "title": "14.2 Consumer health data laws",
+        "blocks": [
+          {
+            "k": "p",
+            "v": "Washington, Nevada and Connecticut have laws on consumer health data. These laws can reach data that points to a person's health, such as website visits to pages about a treatment. (Washington My Health My Data Act, RCW ch. 19.373; Nevada Revised Statutes, NRS 603A.400 to 603A.550 (added by Senate Bill 370 (2023), Stats. 2023, p. 3452); Connecticut Senate Bill 3 (2023) (consumer health data provisions of the Connecticut Data Privacy Act)) HyClinics does not collect consumer health data for its own purposes. If we host a clinic's website, we act as service provider under our contract with the clinic. The clinic runs consent and any homepage link. Clinics that serve residents of these states should post their own consumer health data policy."
+          }
+        ],
+        "sub": true
+      },
+      {
+        "title": "14.3 State privacy laws",
+        "blocks": [
+          {
+            "k": "p",
+            "v": "Many US states have comprehensive privacy laws, and the law of your state applies to you. Some of these laws require a processor contract. Where we are a service provider, the contract limits how we use personal information, and we help the clinic answer requests. (CCPA, § 1798.100(d) (agreement required where personal information is disclosed to a service provider) and § 1798.140(ag)(1) (service provider contract terms))"
+          }
+        ],
+        "sub": true
+      },
+      {
+        "title": "14.4 Other federal and state rules",
+        "blocks": [
+          {
+            "k": "ul",
+            "v": [
+              "The FTC Act bars unfair or deceptive practices. (Federal Trade Commission Act, 15 U.S.C. § 45(a)(1) (unfair or deceptive acts or practices)) We say in this policy what we do, and we do what we say.",
+              "The FTC Health Breach Notification Rule applies to certain health apps and vendors outside HIPAA. If it applies to any HyClinics data, we follow it. (Health Breach Notification Rule, 16 CFR Part 318)",
+              "Illinois restricts collecting biometric identifiers, such as a face-geometry scan or voiceprint. We do not use any tool that reads face geometry or voiceprints. (Illinois BIPA, 740 ILCS 14/10)"
+            ]
+          }
+        ],
+        "sub": true
+      },
+      {
+        "title": "15. India notice",
+        "blocks": [],
+        "sub": false
+      },
+      {
+        "title": "15.1 Which law applies and when",
+        "blocks": [
+          {
+            "k": "p",
+            "v": "Hygaar is incorporated in India. The Digital Personal Data Protection Act, 2023 became law and was brought into force in stages from 13 November 2025. The main duties on notice, consent, legitimate uses, Data Fiduciary duties, rights, children and penalties start on 13 May 2027. The provisions on consent managers, including their registration under Rule 4, start on 13 November 2026. (Ministry of Electronics and Information Technology, G.S.R. 843(E) (13 November 2025) (appointing 13 November 2025, 13 November 2026 and 13 May 2027 for different provisions of the DPDP Act); DPDP Rules 2025, r. 1(2) (Rules 1, 2 and 17 to 21 immediately; Rule 4 after one year; Rules 3, 5 to 16, 22 and 23 after eighteen months))"
+          },
+          {
+            "k": "p",
+            "v": "Until 13 May 2027, section 43A of the Information Technology Act, 2000 and the SPDI Rules continue to govern sensitive personal data. They require a published privacy policy, written consent for sensitive data, a grievance officer, and reasonable security. (The Information Technology Act, 2000 (Act 21 of 2000), ss. 43A and 72A; SPDI Rules, rr. 3, 4, 5, 7 and 8) Section 44(2)(a) of the DPDP Act then removes section 43A. (DPDP Act 2023, s. 44(2)(a) (omission of s. 43A of the Information Technology Act, 2000))"
+          },
+          {
+            "k": "p",
+            "v": "A password counts as sensitive personal data under the SPDI Rules. (SPDI Rules, r. 3) We collect passwords only so that users can log in. We do not ask for any other sensitive personal data. Payment details go to our payment provider (Appendix A). If anyone gives us other sensitive personal data, the SPDI Rules need written consent before we collect it. (SPDI Rules, r. 5(1)) You can withdraw consent in writing at amy@hygaar.com."
+          }
+        ],
+        "sub": true
+      },
+      {
+        "title": "15.2 Foreign data processed in India",
+        "blocks": [
+          {
+            "k": "p",
+            "v": "Section 17(1)(d) of the DPDP Act exempts certain processing of the data of people outside India where an India-based person processes it under a contract with a person outside India. (DPDP Act 2023, s. 17(1)(d)) The exemption lifts most of Chapter II (including the notice and consent duties) and Chapter III (the rights of Data Principals). It leaves sections 8(1) and 8(5) in force. (DPDP Act 2023, s. 17(1)) We keep reasonable security safeguards and stay responsible for our processors. (DPDP Act 2023, s. 8(1) and 8(5)) The exemption fits the data of US clinics, and their staff that we process under our contract with each clinic. HyClinics is not offered in India."
+          }
+        ],
+        "sub": true
+      },
+      {
+        "title": "15.3 Security duty",
+        "blocks": [
+          {
+            "k": "p",
+            "v": "Where DPDP applies, a Data Fiduciary must keep reasonable security safeguards. (DPDP Act 2023, s. 8(5); DPDP Rules 2025, r. 6(1)(a) to (g))"
+          }
+        ],
+        "sub": true
+      },
+      {
+        "title": "15.4 Grievance Officer",
+        "blocks": [
+          {
+            "k": "p",
+            "v": "Name: Gurmeet Bindra. Designation: Founder & CEO. Email: Gurmeet.bindra@hygaar.com. Address: 1st Floor, Oberoi Commerz II, Oberoi Garden City, Mohan Gokhale Road, Goregaon (E), Mumbai 400063. Hours: 10 AM to 6 PM IST Mon-Friday. Except on Public Holidays. (SPDI Rules, r. 5(9)) We acknowledge grievances within 7 days and resolve them within one month."
+          }
+        ],
+        "sub": true
+      },
+      {
+        "title": "15.5 Cyber incidents and logs",
+        "blocks": [
+          {
+            "k": "p",
+            "v": "We follow the CERT-In Directions on incident reporting and log keeping. (CERT-In Directions of 28 April 2022)"
+          }
+        ],
+        "sub": true
+      },
+      {
+        "title": "16. Changes to this policy",
+        "blocks": [
+          {
+            "k": "p",
+            "v": "We update this policy when our services, sub-processors or the law change. We tell clinics by email or in the dashboard at least 30 days before a material change. The date and version at the top show the current text."
+          },
+          {
+            "k": "table",
+            "head": [
+              "Version",
+              "Date",
+              "Summary"
+            ],
+            "rows": [
+              [
+                "1.1",
+                "24th December 2026",
+                "First published version, for clinics in the United States. Includes a rule that clinics must not send any patient information."
+              ]
+            ]
+          }
+        ],
+        "sub": false
+      },
+      {
+        "title": "17. Contact, grievances and complaints",
+        "blocks": [
+          {
+            "k": "table",
+            "head": [
+              "Role",
+              "Contact"
+            ],
+            "rows": [
+              [
+                "Privacy team and US privacy contact",
+                "amy@hygaar.com, 1st Floor, Oberoi Commerz II, Oberoi Garden City, Mohan Gokhale Road, Goregaon (E), Mumbai 400063"
+              ],
+              [
+                "Grievance Officer (India)",
+                "Name: Gurmeet Bindra. Designation: Founder & CEO. Email: Gurmeet.bindra@hygaar.com. Address: 1st Floor, Oberoi Commerz II, Oberoi Garden City, Mohan Gokhale Road, Goregaon (E), Mumbai 400063."
+              ]
+            ]
+          },
+          {
+            "k": "p",
+            "v": "**Authorities you may contact.** In the United States, your state Attorney General and the Federal Trade Commission."
+          }
+        ],
+        "sub": false
+      },
+      {
+        "title": "Appendix A. Sub-processors",
+        "blocks": [
+          {
+            "k": "p",
+            "v": "This appendix lists the categories of sub-processors we use. We give the names to a clinic on request. We give 30 days' notice of a change, as section 6 says."
+          },
+          {
+            "k": "ul",
+            "v": [
+              "**Cloud hosting and storage.** Amazon Web Services (AWS), India region. Used for the dashboard, hosted websites and recordings.",
+              "**AI models.** Standard third-party models, such as ChatGPT (OpenAI) and Gemini (Google). Used for scripts, ideas, images and video.",
+              "**Business services.** Email delivery, payments, analytics and support tools. Used for system and support email, billing, usage figures and tickets.",
+              "**Social platforms the clinic connects.** Instagram, Facebook (Meta) and any other platform the clinic links. Used to publish approved posts and read results.",
+              "**Public sources for visibility reports.** Google Search and Maps, and AI answer tools. Used only to read public results for the clinic."
+            ]
+          }
+        ],
+        "sub": false
+      },
+      {
+        "title": "Appendix B. Breach notification clocks",
+        "blocks": [
+          {
+            "k": "table",
+            "head": [
+              "Law",
+              "Who notifies whom",
+              "Time limit"
+            ],
+            "rows": [
+              [
+                "California Civil Code 1798.82(b)",
+                "Business holding data it does not own to the data owner",
+                "Immediately following discovery. (Cal. Civ. Code § 1798.82(b))"
+              ],
+              [
+                "CERT-In Directions 2022",
+                "Service provider or body corporate to CERT-In",
+                "Six hours of noticing. (CERT-In Directions of 28 April 2022)"
+              ],
+              [
+                "Our contract with clinics",
+                "Hygaar to clinic",
+                "48 hours from confirmation."
+              ]
+            ]
+          }
+        ],
+        "sub": false
+      }
+    ]
+  }
 }

@@ -300,9 +300,9 @@ function AboutUs() {
               </div>
               <div className="content-stretch flex flex-col items-start relative shrink-0 w-[761px]" data-node-id="471:173" data-name="Container">
                 <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="471:174" data-name="Heading 4">
-                  <li className="ms-[calc(var(--list-marker-font-size,0)*1.5*0)]">
+                  <p>
                     <span className="leading-[31px] text-[25px]">Gurmeet Bindra</span>
-                  </li>
+                  </p>
                 </div>
                 <div className="content-stretch flex flex-col h-[32px] items-start pt-[4px] relative shrink-0 w-[761px]" data-node-id="471:176" data-name="Paragraph">
                   <p className="[word-break:break-word] font-inter font-normal leading-[28px] not-italic relative shrink-0 text-[18px] text-[color:var(--slate,#455a50)] whitespace-nowrap" data-node-id="471:177">
@@ -330,9 +330,9 @@ function AboutUs() {
                 <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[30px] size-full" src={imgText1} />
               </div>
               <div className="content-stretch flex flex-col h-[36px] items-start pt-[10px] relative shrink-0 w-[362.328px]" data-node-id="471:188" data-name="Heading 4">
-                <li className="ms-[calc(var(--list-marker-font-size,0)*1.5*0)]">
+                <p>
                   <span className="leading-[26px] text-[20px]">Rohit Sharma</span>
-                </li>
+                </p>
               </div>
               <div className="content-stretch flex flex-col h-[26px] items-start pt-[4px] relative shrink-0 w-[362.328px]" data-node-id="471:191" data-name="Paragraph">
                 <p className="[word-break:break-word] font-inter font-normal leading-[22px] not-italic relative shrink-0 text-[15px] text-[color:var(--slate,#455a50)] whitespace-nowrap" data-node-id="471:192">
@@ -350,9 +350,9 @@ function AboutUs() {
                 <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[30px] size-full" src={imgText2} />
               </div>
               <div className="content-stretch flex flex-col h-[36px] items-start pt-[10px] relative shrink-0 w-[362.344px]" data-node-id="471:201" data-name="Heading 4">
-                <li className="ms-[calc(var(--list-marker-font-size,0)*1.5*0)]">
+                <p>
                   <span className="leading-[26px] text-[20px]">Pooja Sahgal</span>
-                </li>
+                </p>
               </div>
               <div className="content-stretch flex flex-col h-[26px] items-start pt-[4px] relative shrink-0 w-[362.344px]" data-node-id="471:203" data-name="Paragraph">
                 <p className="[word-break:break-word] font-inter font-normal leading-[22px] not-italic relative shrink-0 text-[15px] text-[color:var(--slate,#455a50)] whitespace-nowrap" data-node-id="471:204">
@@ -370,9 +370,9 @@ function AboutUs() {
                 <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[30px] size-full" src={imgText3} />
               </div>
               <div className="content-stretch flex flex-col h-[36px] items-start pt-[10px] relative shrink-0 w-[362.328px]" data-node-id="471:224" data-name="Heading 4">
-                <li className="ms-[calc(var(--list-marker-font-size,0)*1.5*0)]">
+                <p>
                   <span className="leading-[26px] text-[20px]">Balu Mahendra</span>
-                </li>
+                </p>
               </div>
               <div className="content-stretch flex flex-col h-[26px] items-start pt-[4px] relative shrink-0 w-[362.328px]" data-node-id="471:226" data-name="Paragraph">
                 <p className="[word-break:break-word] font-inter font-normal leading-[22px] not-italic relative shrink-0 text-[15px] text-[color:var(--slate,#455a50)] whitespace-nowrap" data-node-id="471:227">{`SEO & AI Search Expert`}</p>
@@ -388,9 +388,9 @@ function AboutUs() {
                 <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[30px] size-full" src={imgText4} />
               </div>
               <div className="content-stretch flex flex-col h-[36px] items-start pt-[10px] relative shrink-0 w-[362.344px]" data-node-id="471:235" data-name="Heading 4">
-                <li className="ms-[calc(var(--list-marker-font-size,0)*1.5*0)]">
+                <p>
                   <span className="leading-[26px] text-[20px]">Harsh Tiwari</span>
-                </li>
+                </p>
               </div>
               <div className="content-stretch flex flex-col h-[26px] items-start pt-[4px] relative shrink-0 w-[362.344px]" data-node-id="471:237" data-name="Paragraph">
                 <p className="[word-break:break-word] font-inter font-normal leading-[22px] not-italic relative shrink-0 text-[15px] text-[color:var(--slate,#455a50)] whitespace-nowrap" data-node-id="471:238">{`Sr. Engineer & AI Enthusiast`}</p>

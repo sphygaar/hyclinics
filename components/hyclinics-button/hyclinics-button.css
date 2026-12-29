@@ -34,7 +34,6 @@
   font: 500 15px/18px var(--font-inter, "HyClinics Inter"), system-ui, sans-serif;
   isolation: isolate;
   letter-spacing: 0;
-  margin: 0;
   min-block-size: 48px;
   min-inline-size: 48px;
   overflow: hidden;
@@ -72,6 +71,42 @@
   --hc-pressed-stroke: #acdac9;
 }
 
+/* Over the green mobile gradients */
+.hc-button[data-variant="ghost"] {
+  --hc-rest-fill: rgb(255 255 255 / .14);
+  --hc-rest-ink: var(--hc-white);
+  --hc-rest-stroke: rgb(255 255 255 / .55);
+  --hc-hover-stroke: #a6e7c8;
+}
+
+/* On white pages */
+.hc-button[data-variant="outline"] {
+  --hc-rest-stroke: #bad2c3;
+}
+
+/* Leixir page */
+.hc-button[data-variant="lilac"] { --hc-rest-ink: #3c2666; }
+
+.hc-button[data-variant="purple"],
+.hc-button[data-variant="lilac"] {
+  --hc-hover-fill: linear-gradient(100deg, #70469b 0%, #4a8fc0 58%, #5eaf8e 100%);
+  --hc-hover-start-fill: #70469b;
+  --hc-pressed-fill: #70469b;
+}
+
+.hc-button[data-variant="purple"] {
+  --hc-rest-fill: #3c2666;
+  --hc-rest-ink: var(--hc-white);
+}
+
+/* Full-width buttons with the arrow at the far end */
+.hc-button.leixir-wide .hc-button__label { inline-size: 100%; justify-content: space-between; }
+
+.hc-button[data-size="small"] { font-size: 13px; min-block-size: 40px; padding: 8px 17px; }
+.hc-button[data-size="large"] { font-size: 16px; font-weight: 600; min-block-size: 52px; padding: 10px 25px; }
+
+.hc-button:disabled { cursor: default; opacity: .6; }
+
 .hc-button__label {
   align-items: center;
   display: inline-flex;
@@ -79,7 +114,8 @@
   justify-content: center;
 }
 
-@media (hover: hover) and (pointer: fine) {
+/* Everywhere except touch-only screens. Some laptops do not report their mouse as the main pointer. */
+@media (any-hover: hover), not all and (pointer: coarse) {
   .hc-button:hover:not(:active, :disabled, [aria-disabled="true"]) {
     background: var(--hc-hover-fill);
     border-color: var(--hc-hover-stroke);
@@ -87,29 +123,31 @@
   }
 }
 
-@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
-  .hc-button:hover:not(:active, :disabled, [aria-disabled="true"]) {
-    background: var(--hc-hover-start-fill);
-  }
+@media (prefers-reduced-motion: no-preference) {
+  @media (any-hover: hover), not all and (pointer: coarse) {
+    .hc-button:hover:not(:active, :disabled, [aria-disabled="true"]) {
+      background: var(--hc-hover-start-fill);
+    }
 
-  .hc-button:hover:not(:active, :disabled, [aria-disabled="true"])::before,
-  .hc-button:hover:not(:active, :disabled, [aria-disabled="true"])::after {
-    animation: hc-button-sweep 410ms cubic-bezier(.24,.74,.3,1) both;
-    content: "";
-    inset: 0;
-    pointer-events: none;
-    position: absolute;
-    z-index: -1;
-  }
+    .hc-button:hover:not(:active, :disabled, [aria-disabled="true"])::before,
+    .hc-button:hover:not(:active, :disabled, [aria-disabled="true"])::after {
+      animation: hc-button-sweep 410ms cubic-bezier(.24,.74,.3,1) both;
+      content: "";
+      inset: 0;
+      pointer-events: none;
+      position: absolute;
+      z-index: -1;
+    }
 
-  .hc-button:hover:not(:active, :disabled, [aria-disabled="true"])::before {
-    background: #b9d8cc;
-    opacity: .48;
-  }
+    .hc-button:hover:not(:active, :disabled, [aria-disabled="true"])::before {
+      background: #b9d8cc;
+      opacity: .48;
+    }
 
-  .hc-button:hover:not(:active, :disabled, [aria-disabled="true"])::after {
-    animation-delay: 38ms;
-    background: var(--hc-hover-fill);
+    .hc-button:hover:not(:active, :disabled, [aria-disabled="true"])::after {
+      animation-delay: 38ms;
+      background: var(--hc-hover-fill);
+    }
   }
 }
 

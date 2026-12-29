@@ -1,4 +1,5 @@
 "use client";
+import HyClinicsButton from "@/components/hyclinics-button/HyClinicsButton";
 import { HEAD } from "@/components/mobile/ui";
 
 /** Mobile confirmation card shown after a booking or audit request. */
@@ -23,7 +24,7 @@ export default function ConfirmSheet({ title, subtitle, detailTitle, detailSub, 
           </div>
         </div>
         <p className="m-0 mt-4 text-[15px] leading-[1.45] text-[#425e50]">{note}</p>
-        <button type="button" onClick={onClose} className="mt-6 flex min-h-[52px] w-full items-center justify-center rounded-[26px] bg-[#0f1a16] text-[16px] font-semibold text-white">Done</button>
+        <HyClinicsButton type="button" onClick={onClose} variant="black" size="large" className="mt-6 w-full">Done</HyClinicsButton>
       </div>
     </div>
   );

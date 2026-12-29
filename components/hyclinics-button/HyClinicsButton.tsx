@@ -5,7 +5,8 @@ import './hyclinics-button.css';
 type Appearance = {
   children: ReactNode;
   className?: string;
-  variant?: 'primary' | 'secondary' | 'black';
+  variant?: 'primary' | 'secondary' | 'black' | 'ghost' | 'outline' | 'purple' | 'lilac';
+  size?: 'small' | 'default' | 'large';
   surface?: 'gradient' | 'dark';
 };
 
@@ -27,15 +28,16 @@ export default function HyClinicsButton(props: HyClinicsButtonProps) {
     className: ['hc-button', props.className].filter(Boolean).join(' '),
     'data-variant': props.variant ?? 'primary',
     'data-surface': props.surface ?? 'gradient',
+    'data-size': props.size ?? 'default',
   };
   const label = <span className="hc-button__label">{props.children}</span>;
 
   if (isNavigation(props)) {
-    const { children, className, variant, surface, ...linkProps } = props;
+    const { children, className, variant, surface, size, ...linkProps } = props;
 
     return <Link {...linkProps} {...appearance}>{label}</Link>;
   }
 
-  const { children, className, variant, surface, href, type = 'button', ...buttonProps } = props;
+  const { children, className, variant, surface, size, href, type = 'button', ...buttonProps } = props;
   return <button {...buttonProps} {...appearance} type={type}>{label}</button>;
 }

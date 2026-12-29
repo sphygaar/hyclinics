@@ -140,7 +140,7 @@ function Homepage() {
             backgroundImage: "url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 1249 355' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(72.7 22.088 -79.254 30.768 522 134.12)'><stop stop-color='rgba(51,120,92,1)' offset='0'/><stop stop-color='rgba(77,138,112,1)' offset='0.1262'/><stop stop-color='rgba(103,155,133,1)' offset='0.2524'/><stop stop-color='rgba(154,190,173,1)' offset='0.50481'/><stop stop-color='rgba(114,164,136,1)' offset='1'/></radialGradient></defs></svg>\")"
           }} data-name="Section">
             <div className="content-stretch flex flex-col items-start relative shrink-0 w-[219px]" data-node-id="554:11436" data-name="Header">
-              <RevealText as="p" once text="Top influences when patients choose a new doctor." className="[word-break:break-word] font-manrope font-medium leading-[48px] relative shrink-0 text-[32px] text-[color:var(--color-action-primary-text,#073d35)] w-[219px]" />
+              <RevealText as="p" once text="Top influences when patients choose a new doctor." className="[word-break:break-word] font-manrope font-medium leading-[1.15] relative shrink-0 text-[32px] text-[color:var(--color-action-primary-text,#073d35)] w-[219px]" />
             </div>
             <div className="content-stretch flex flex-[946_0_0] gap-[12px] items-start min-w-px relative" data-node-id="554:11438" data-name="Container">
               <div className="bg-[var(--color-action-secondary-hover-bg,white)] border border-[#e7efe9] border-solid content-stretch drop-shadow-[0px_4px_6px_#21483412] flex flex-[209.5_0_0] flex-col h-[296.969px] items-start min-w-px p-[var(--spacing-2,8px)] relative rounded-[16px]" data-node-id="554:11439" data-name="Article">
@@ -152,12 +152,12 @@ function Homepage() {
                 </div>
                 <div className="content-stretch flex flex-col items-start pb-[9px] pt-[12px] px-[6px] relative shrink-0 w-full" data-node-id="554:11442" data-name="Container">
                   <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="554:11443" data-name="Heading 2">
-                    <p className="[word-break:break-word] font-manrope font-bold leading-[21.6px] relative shrink-0 text-[#172820] text-[20px] tracking-[-0.24px] whitespace-nowrap" data-node-id="554:11444">
+                    <p className="[word-break:break-word] font-manrope font-bold leading-[1.5] relative shrink-0 text-[#172820] text-[20px] whitespace-nowrap" data-node-id="554:11444">
                       Google Search
                     </p>
                   </div>
                   <div className="content-stretch flex flex-col items-start pt-[6px] relative shrink-0 w-full" data-node-id="554:11445" data-name="Paragraph">
-                    <p className="[word-break:break-word] font-inter font-normal leading-[18.85px] not-italic relative shrink-0 text-[#465b50] text-[13px] w-[197.5px]" data-node-id="554:11446">
+                    <p className="[word-break:break-word] font-inter font-normal leading-[1.5] not-italic relative shrink-0 text-[#465b50] text-[13px] w-[197.5px]" data-node-id="554:11446">
                       Patients may compare nearby clinics and read reviews before choosing a dentist.
                     </p>
                   </div>
@@ -165,16 +165,18 @@ function Homepage() {
               </div>
               <div className="bg-[var(--color-action-secondary-hover-bg,white)] border border-[#e7efe9] border-solid content-stretch drop-shadow-[0px_4px_6px_#21483412] flex flex-[209.5_0_0] flex-col h-[296.969px] items-start min-w-px p-[var(--spacing-2,8px)] relative rounded-[16px]" data-node-id="554:11447" data-name="Article">
                 <div className="h-[167px] relative rounded-[10px] shrink-0 w-full" data-node-id="554:11448" data-name="Image (A man asks ChatGPT to recommend a nearby dental clinic.)">
-                  <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[10px] size-full" src={imgImageAManAsksChatGptToRecommendANearbyDentalClinic} />
+                  <div className="absolute inset-0 overflow-hidden pointer-events-none rounded-[10px]">
+                    <img alt="" className="absolute h-[154.85%] left-[-13.29%] max-w-none top-[-31.01%] w-[128.56%]" src={imgImageAManAsksChatGptToRecommendANearbyDentalClinic} />
+                  </div>
                 </div>
                 <div className="content-stretch flex flex-col items-start pb-[9px] pt-[12px] px-[6px] relative shrink-0 w-full" data-node-id="554:11449" data-name="Container">
                   <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="554:11450" data-name="Heading 2">
-                    <p className="[word-break:break-word] font-manrope font-bold leading-[21.6px] relative shrink-0 text-[#172820] text-[20px] tracking-[-0.24px] whitespace-nowrap" data-node-id="554:11451">
+                    <p className="[word-break:break-word] font-manrope font-bold leading-[1.5] relative shrink-0 text-[#172820] text-[20px] whitespace-nowrap" data-node-id="554:11451">
                       AI Tools
                     </p>
                   </div>
                   <div className="content-stretch flex flex-col items-start pt-[6px] relative shrink-0 w-full" data-node-id="554:11452" data-name="Paragraph">
-                    <p className="[word-break:break-word] font-inter font-normal leading-[18.85px] not-italic relative shrink-0 text-[#465b50] text-[13px] w-[197.5px]" data-node-id="554:11453">
+                    <p className="[word-break:break-word] font-inter font-normal leading-[1.5] not-italic relative shrink-0 text-[#465b50] text-[13px] w-[197.5px]" data-node-id="554:11453">
                       Patients may ask tools like ChatGPT to recommend a dental clinic nearby.
                     </p>
                   </div>
@@ -188,12 +190,12 @@ function Homepage() {
                 </div>
                 <div className="content-stretch flex flex-col items-start pb-[9px] pt-[12px] px-[6px] relative shrink-0 w-full" data-node-id="554:11456" data-name="Container">
                   <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="554:11457" data-name="Heading 2">
-                    <p className="[word-break:break-word] font-manrope font-bold leading-[21.6px] relative shrink-0 text-[#172820] text-[18px] tracking-[-0.24px] whitespace-nowrap" data-node-id="554:11458">
+                    <p className="[word-break:break-word] font-manrope font-bold leading-[1.5] relative shrink-0 text-[#172820] text-[18px] whitespace-nowrap" data-node-id="554:11458">
                       Google Maps
                     </p>
                   </div>
                   <div className="content-stretch flex flex-col items-start pt-[6px] relative shrink-0 w-full" data-node-id="554:11459" data-name="Paragraph">
-                    <p className="[word-break:break-word] font-inter font-normal leading-[18.85px] not-italic relative shrink-0 text-[#465b50] text-[13px] w-[197.5px]" data-node-id="554:11460">
+                    <p className="[word-break:break-word] font-inter font-normal leading-[1.5] not-italic relative shrink-0 text-[#465b50] text-[13px] w-[197.5px]" data-node-id="554:11460">
                       Families may look for a nearby pediatric dentist and check how to get there.
                     </p>
                   </div>
@@ -202,17 +204,17 @@ function Homepage() {
               <div className="bg-[var(--color-action-secondary-hover-bg,white)] border border-[#e7efe9] border-solid content-stretch drop-shadow-[0px_4px_6px_#21483412] flex flex-[209.5_0_0] flex-col h-[297px] items-start min-w-px p-[var(--spacing-2,8px)] relative rounded-[16px]" data-node-id="554:11461" data-name="Article">
                 <div className="h-[167px] relative rounded-[10px] shrink-0 w-full" data-node-id="554:11462" data-name="Image (A woman browses a cosmetic dentistry clinic’s social media profile.)">
                   <div className="absolute inset-0 overflow-hidden pointer-events-none rounded-[10px]">
-                    <img alt="" className="absolute h-[125.45%] left-0 max-w-none top-[-22.22%] w-full" src={imgImageAWomanBrowsesACosmeticDentistryClinicsSocialMediaProfile} />
+                    <img alt="" className="absolute h-[138.5%] left-[-5.48%] max-w-none top-[-27.98%] w-[110.4%]" src={imgImageAWomanBrowsesACosmeticDentistryClinicsSocialMediaProfile} />
                   </div>
                 </div>
                 <div className="content-stretch flex flex-col items-start pb-[9px] pt-[12px] px-[6px] relative shrink-0 w-full" data-node-id="554:11463" data-name="Container">
                   <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="554:11464" data-name="Heading 2">
-                    <p className="[word-break:break-word] font-manrope font-bold leading-[21.6px] relative shrink-0 text-[#172820] text-[20px] tracking-[-0.24px] whitespace-nowrap" data-node-id="554:11465">
+                    <p className="[word-break:break-word] font-manrope font-bold leading-[1.5] relative shrink-0 text-[#172820] text-[20px] whitespace-nowrap" data-node-id="554:11465">
                       Social Media
                     </p>
                   </div>
                   <div className="content-stretch flex flex-col items-start pt-[6px] relative shrink-0 w-full" data-node-id="554:11466" data-name="Paragraph">
-                    <p className="[word-break:break-word] font-inter font-normal leading-[18.85px] not-italic relative shrink-0 text-[#465b50] text-[13px] w-[197.5px]" data-node-id="554:11467">
+                    <p className="[word-break:break-word] font-inter font-normal leading-[1.5] not-italic relative shrink-0 text-[#465b50] text-[13px] w-[197.5px]" data-node-id="554:11467">
                       Patients may browse cosmetic dentistry posts to see treatment results.
                     </p>
                   </div>
@@ -821,7 +823,7 @@ function Homepage() {
             </p>
           </div>
           <div className="content-stretch flex flex-col h-[60px] items-start pt-[7px] relative shrink-0 w-[1249px]" data-node-id="554:11725" data-name="Heading 1">
-            <p className="[word-break:break-word] font-manrope font-medium leading-[53px] relative shrink-0 text-[42px] text-[color:var(--hyclinics-forest,#0f1a16)] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap">How HyClinics helps dental practices.</p>
+            <RevealText as="h2" text="How HyClinics helps dental practices." className="[word-break:break-word] font-manrope font-medium leading-[53px] relative shrink-0 text-[42px] text-[color:var(--hyclinics-forest,#0f1a16)] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap" />
           </div>
           <div className="content-stretch flex flex-col h-[37px] items-start pt-[9px] relative shrink-0 w-[1249px]" data-node-id="554:11727" data-name="Paragraph">
             <p className="[word-break:break-word] font-inter font-normal leading-[28px] not-italic relative shrink-0 text-[19px] text-[color:var(--slate,#455a50)] tracking-[var(--static\/display-medium\/tracking,0px)] whitespace-nowrap" data-node-id="554:11728">

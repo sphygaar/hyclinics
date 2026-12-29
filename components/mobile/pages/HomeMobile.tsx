@@ -126,7 +126,7 @@ export default function HomeMobile() {
         <p className="relative m-0 mt-[28px] max-w-[330px] text-[15px] leading-[17px]">We help nearby patients find and choose your practice on Google Search, Maps and AI.</p>
         <Link href="/free-audit" className="relative mt-[29px] flex h-[50px] w-full max-w-[310px] items-center justify-between rounded-[25px] bg-[#0f1a16]/30 pl-[24px] pr-[7px]">
           <span className="text-[14px]">yourpractice.co.us</span>
-          <span className="flex h-[40px] w-[94px] items-center justify-center rounded-[20px] bg-white text-[12px] font-medium text-[#0f1a16]">Free Audit</span>
+          <span className="hc-button" data-variant="primary" data-size="small" style={{ fontSize: 12, width: 94, padding: 0 }}><span className="hc-button__label">Free Audit</span></span>
         </Link>
         <p className="relative m-0 mt-[27px] max-w-[300px] text-[13px] leading-[15px]">Get your free online visibility report within three business days. No obligation.</p>
       </section>
@@ -202,7 +202,7 @@ export default function HomeMobile() {
 
       <section className="bg-white px-5 pb-[56px]">
         <p className={`${EYEBROW} text-[#5eaf8e]`}>Services</p>
-        <h2 className={`${H2} mt-[41px] text-[#0f1a16]`}>How HyClinics helps dental practices.</h2>
+        <RevealText text="How HyClinics helps dental practices." className={`${H2} mt-[41px] text-[#0f1a16]`} />
         <p className="m-0 mt-[35px] max-w-[345px] text-[15px] leading-[28px] text-[#455a50]">We help dental practices improve their online visibility, attract more patients, and grow their business.</p>
         {SERVICES.map(({ title, href, text, items, Screen }, i) => (
           <article key={href} className={i ? "mt-[57px]" : "mt-[25px]"}>

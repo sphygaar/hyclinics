@@ -1,5 +1,6 @@
 "use client";
 import { useState } from "react";
+import PlusMinus from "@/components/PlusMinus";
 
 export type FaqItem = { q: string; a: string | null };
 
@@ -19,9 +20,7 @@ export default function MFaq({ items, open = 0 }: { items: FaqItem[]; open?: num
               className="flex min-h-[44px] w-full items-start justify-between gap-3 p-[18px] text-left"
             >
               <span className="font-manrope text-[17px] font-bold leading-[1.3] text-[#0f1a16]">{it.q}</span>
-              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#255948" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="mt-[1px] flex-none">
-                {isOpen ? <path d="M5 12l5-5 5 5" /> : <path d="M5 8l5 5 5-5" />}
-              </svg>
+              <PlusMinus open={isOpen} />
             </button>
             {isOpen && <p className="m-0 px-[18px] pb-5 text-[15px] leading-[1.55] text-[#4a6358]">{it.a}</p>}
           </div>

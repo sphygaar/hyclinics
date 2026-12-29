@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { NavPill } from "@/components/SiteNav";
 import Modal from "@/components/Modal";
+import { Icon } from "@/components/Icons";
 import HyClinicsButton from "@/components/hyclinics-button/HyClinicsButton";
 
 const imgHyClinicsHome = "/assets/54a05553b49a26cd.svg";
@@ -70,9 +71,7 @@ function Slots({ label, times, loading, slot, onPick, onContinue }: { label: str
         </button>
       ))}
       {onContinue && slot !== null && (
-        <button type="button" onClick={onContinue} className="flex min-h-[42px] w-[223px] cursor-pointer items-center justify-center rounded-[9px] border border-solid border-[#23342c] bg-[#0f1a16] px-[16px] py-[9px]">
-          <span className="whitespace-nowrap font-inter text-[14px] font-medium leading-[16.8px] text-white">Continue<svg width="13" height="13" viewBox="0 0 13 13" fill="none" className="ml-[6px] inline-block align-[-2px]"><path d="M2 6.5h9M7 2.5l4 4-4 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/></svg></span>
-        </button>
+        <HyClinicsButton variant="black" onClick={onContinue} className="w-[223px]">Continue<svg width="13" height="13" viewBox="0 0 13 13" fill="none" className="ml-[6px] inline-block align-[-2px]"><path d="M2 6.5h9M7 2.5l4 4-4 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/></svg></HyClinicsButton>
       )}
     </div>
   );
@@ -177,7 +176,7 @@ function BookACallDesktop() {
           <div className="border-[#dce8df] border-r border-solid content-stretch flex flex-col h-full items-start p-[26px] relative shrink-0 w-[310px]" style={{
         backgroundImage: "linear-gradient(159.11001455668213deg, rgb(248, 251, 248) 6.1733%, rgb(225, 238, 229) 93.827%)"
       }}>
-            <div className="content-stretch flex h-[94px] items-center px-[20px] py-[15px] relative rounded-[12px] shrink-0 w-full" style={{
+            <div className="content-stretch flex h-[94px] items-center justify-center px-[20px] py-[15px] relative rounded-[12px] shrink-0 w-full" style={{
           backgroundImage: "url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 257 94' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(19.046 6.0855 -19.251 11.265 66.544 33.145)'><stop stop-color='rgba(51,120,92,1)' offset='0'/><stop stop-color='rgba(77,138,112,1)' offset='0.18468'/><stop stop-color='rgba(103,155,133,1)' offset='0.36936'/><stop stop-color='rgba(154,190,173,1)' offset='0.73872'/><stop stop-color='rgba(114,164,136,1)' offset='1'/></radialGradient></defs></svg>\")"
         }}>
               <div className="content-stretch flex items-start py-[8px] relative shrink-0 w-[160px]">
@@ -201,7 +200,7 @@ function BookACallDesktop() {
             </div>
             <div className="content-stretch flex flex-col items-start pt-[13px] relative shrink-0 w-full">
               <p className="[word-break:break-word] font-inter font-normal leading-[22.5px] not-italic relative shrink-0 text-[#4a6358] text-[15px] w-[257px]">
-                Tell us about your dental practice, your goals, and where you’d like support.
+                Tell us about your dental practice, your goals, and where you’d like support.<br /><br />Or call us on <a href="tel:+18132610282" className="whitespace-nowrap underline underline-offset-[3px]">+1 (813) 261-0282</a>
               </p>
             </div>
           </div>
@@ -274,7 +273,7 @@ function BookACallDesktop() {
           <div className="border-[#dce8df] border-r border-solid content-stretch flex flex-col h-full items-start p-[26px] relative shrink-0 w-[310px]" style={{
         backgroundImage: "linear-gradient(159.11001455668213deg, rgb(248, 251, 248) 6.1733%, rgb(225, 238, 229) 93.827%)"
       }}>
-            <div className="content-stretch flex h-[94px] items-center px-[20px] py-[15px] relative rounded-[12px] shrink-0 w-full" style={{
+            <div className="content-stretch flex h-[94px] items-center justify-center px-[20px] py-[15px] relative rounded-[12px] shrink-0 w-full" style={{
           backgroundImage: "url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 257 94' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(19.046 6.0855 -19.251 11.265 66.544 33.145)'><stop stop-color='rgba(51,120,92,1)' offset='0'/><stop stop-color='rgba(77,138,112,1)' offset='0.18468'/><stop stop-color='rgba(103,155,133,1)' offset='0.36936'/><stop stop-color='rgba(154,190,173,1)' offset='0.73872'/><stop stop-color='rgba(114,164,136,1)' offset='1'/></radialGradient></defs></svg>\")"
         }}>
               <div className="content-stretch flex items-start py-[8px] relative shrink-0 w-[160px]">
@@ -298,7 +297,7 @@ function BookACallDesktop() {
             </div>
             <div className="content-stretch flex flex-col items-start pt-[13px] relative shrink-0 w-full">
               <p className="[word-break:break-word] font-inter font-normal leading-[22.5px] not-italic relative shrink-0 text-[#4a6358] text-[15px] w-[257px]">
-                Tell us about your dental practice, your goals, and where you’d like support.
+                Tell us about your dental practice, your goals, and where you’d like support.<br /><br />Or call us on <a href="tel:+18132610282" className="whitespace-nowrap underline underline-offset-[3px]">+1 (813) 261-0282</a>
               </p>
             </div>
             <div className="content-stretch flex flex-col items-start pt-[18px] relative shrink-0 w-full">
@@ -379,7 +378,7 @@ function BookACallDesktop() {
           <div className="border-[#dce8df] border-r border-solid content-stretch flex flex-col h-full items-start p-[26px] relative shrink-0 w-[310px]" style={{
         backgroundImage: "linear-gradient(159.11001455668213deg, rgb(248, 251, 248) 6.1733%, rgb(225, 238, 229) 93.827%)"
       }}>
-            <div className="content-stretch flex h-[94px] items-center px-[20px] py-[15px] relative rounded-[12px] shrink-0 w-full" style={{
+            <div className="content-stretch flex h-[94px] items-center justify-center px-[20px] py-[15px] relative rounded-[12px] shrink-0 w-full" style={{
           backgroundImage: "url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 257 94' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(19.046 6.0855 -19.251 11.265 66.544 33.145)'><stop stop-color='rgba(51,120,92,1)' offset='0'/><stop stop-color='rgba(77,138,112,1)' offset='0.18468'/><stop stop-color='rgba(103,155,133,1)' offset='0.36936'/><stop stop-color='rgba(154,190,173,1)' offset='0.73872'/><stop stop-color='rgba(114,164,136,1)' offset='1'/></radialGradient></defs></svg>\")"
         }}>
               <div className="content-stretch flex items-start py-[8px] relative shrink-0 w-[160px]">
@@ -403,7 +402,7 @@ function BookACallDesktop() {
             </div>
             <div className="content-stretch flex flex-col items-start pt-[13px] relative shrink-0 w-full">
               <p className="[word-break:break-word] font-inter font-normal leading-[22.5px] not-italic relative shrink-0 text-[#4a6358] text-[15px] w-[257px]">
-                Tell us about your dental practice, your goals, and where you’d like support.
+                Tell us about your dental practice, your goals, and where you’d like support.<br /><br />Or call us on <a href="tel:+18132610282" className="whitespace-nowrap underline underline-offset-[3px]">+1 (813) 261-0282</a>
               </p>
             </div>
             <div className="content-stretch flex flex-col items-start pt-[18px] relative shrink-0 w-full">
@@ -486,11 +485,7 @@ function BookACallDesktop() {
               </div>
             </div>
             <div className="content-stretch cursor-pointer flex h-[74px] items-start justify-between pt-[21px] relative shrink-0 w-[871px]">
-              <button type="button" onClick={() => setStep(2)} className="bg-[var(--color-action-secondary-hover-bg,white)] border border-[#bad2c3] border-solid content-stretch flex h-full items-center justify-center min-h-[40px] px-[var(--spacing-4,16px)] py-[9px] relative rounded-[999px] shrink-0 w-[137.141px] transition-colors hover:bg-[#edf4ee] active:bg-[#dcebe1]">
-                <p className="[word-break:break-word] font-inter font-medium leading-[16.8px] not-italic relative shrink-0 text-[14px] text-[color:var(--hyclinics-forest,#0f1a16)] text-left whitespace-nowrap">
-                  ← Change time
-                </p>
-              </button>
+              <HyClinicsButton variant="outline" onClick={() => setStep(2)}><Icon name="arrowLeft" className="size-[18px] flex-none" />Change time</HyClinicsButton>
               <HyClinicsButton variant="black" onClick={submit} disabled={busy}>{busy ? "Scheduling…" : "Schedule meeting"}</HyClinicsButton>
             </div>
             <div className="content-stretch flex flex-col h-[33px] items-start pt-[13px] relative shrink-0 w-[871px]">

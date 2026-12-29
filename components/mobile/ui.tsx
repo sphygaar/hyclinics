@@ -1,24 +1,17 @@
 import Link from "next/link";
+import HyClinicsButton from "@/components/hyclinics-button/HyClinicsButton";
 import type { ReactNode } from "react";
 import { footerCols } from "@/components/SiteFooter";
 
 export const HEAD = "font-manrope font-semibold tracking-[-0.03em]";
 
-type Kind = "light" | "dark" | "green" | "ghost" | "outline";
-const KINDS: Record<Kind, string> = {
-  light: "bg-white text-[#0f1a16]",
-  dark: "bg-[#0f1a16] text-white",
-  green: "bg-[linear-gradient(135deg,#5eaf8e,#255948)] text-white",
-  ghost: "bg-white/[.14] text-white border border-white/55",
-  outline: "bg-white text-[#0f1a16] border border-[#bad2c3]",
-};
+type Kind = "light" | "dark" | "ghost" | "outline";
+const VARIANT = { light: "primary", dark: "black", ghost: "ghost", outline: "outline" } as const;
 
 /** Pill button used across the mobile layouts. */
 export function MBtn({ href, kind = "light", full = false, children }: { href: string; kind?: Kind; full?: boolean; children: ReactNode }) {
   return (
-    <Link href={href} className={`${full ? "w-full" : ""} inline-flex min-h-[52px] items-center justify-center rounded-[26px] px-[26px] text-[16px] font-semibold ${KINDS[kind]}`}>
-      {children}
-    </Link>
+    <HyClinicsButton href={href} variant={VARIANT[kind]} size="large" className={full ? "w-full" : ""}>{children}</HyClinicsButton>
   );
 }
 
@@ -61,7 +54,6 @@ function FooterLinks({ title }: { title: string }) {
 }
 
 export function MobileFooter() {
-  const btn = "flex h-10 items-center justify-center rounded-full text-[13px]";
   return (
     <footer className="bg-[#0f1a16] px-5 pb-[29px] pt-[56px] text-white">
       <div className="mx-auto w-full max-w-[640px]">
@@ -72,8 +64,8 @@ export function MobileFooter() {
         </Link>
         <p className="m-0 mt-[22px] text-[17px] leading-[24px] text-[#d4e8e4]">Good care deserves to be found.</p>
         <div className="mt-[43px] flex justify-center gap-[9px]">
-          <Link href="/free-audit" className={`${btn} w-[98px] bg-white font-semibold text-[#0f1a16]`}>Free Audit</Link>
-          <Link href="/contact" className={`${btn} w-[107px] border border-[#668478] text-white`}>Get in touch</Link>
+          <HyClinicsButton href="/free-audit" surface="dark" size="small">Free Audit</HyClinicsButton>
+          <HyClinicsButton href="/contact" variant="secondary" surface="dark" size="small">Get in touch</HyClinicsButton>
         </div>
         <div className="mt-[38px] grid grid-cols-[minmax(0,196fr)_minmax(0,204fr)]">
           <FooterLinks title="Explore" />

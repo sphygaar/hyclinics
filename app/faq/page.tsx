@@ -1,5 +1,6 @@
 import FaqMobile from "@/components/mobile/pages/FaqMobile";
 import Link from "next/link";
+import DesktopTopicFilter from "@/components/DesktopTopicFilter";
 import { Icon } from "@/components/Icons";
 import FaqInteractive from "@/components/FaqInteractive";
 import { NavPill } from "@/components/SiteNav";
@@ -54,30 +55,23 @@ function FaqPage() {
           </div>
         </div>
       </div></div>
-      <div className="relative w-full shrink-0 overflow-clip shrink-0"><div className="relative mx-auto w-full max-w-[1441px] content-stretch flex flex-col items-center" data-node-id="512:16858" data-name="FAQ content · 1249 px">
-        <div className="content-stretch flex flex-col gap-[48px] items-start overflow-clip pb-[64px] pt-[56px] relative shrink-0 w-[1249px]" data-node-id="512:16603" data-name="FAQ content · 1249 px">
-          <div className="[word-break:break-word] content-stretch flex gap-[20px] items-start not-italic overflow-clip relative shrink-0 w-full whitespace-nowrap" data-node-id="512:16604" data-name="Search and topic controls">
+      <div className="relative w-full shrink-0"><div className="relative mx-auto w-full max-w-[1441px] content-stretch flex flex-col items-center" data-node-id="512:16858" data-name="FAQ content · 1249 px">
+        <div className="content-stretch flex flex-col gap-[48px] items-start pb-[64px] pt-[56px] relative shrink-0 w-[1249px]" data-node-id="512:16603" data-name="FAQ content · 1249 px">
+          <div className="[word-break:break-word] content-stretch flex gap-[20px] items-start not-italic relative shrink-0 w-full whitespace-nowrap" data-node-id="512:16604" data-name="Search and topic controls">
             <div className="content-stretch flex flex-[1_0_0] flex-col gap-[8px] items-start min-w-px overflow-clip relative" data-node-id="512:16605" data-name="Search questions">
               <p className="font-inter font-bold leading-[20px] relative shrink-0 text-[#245842] text-[14px]" data-node-id="512:16606">
                 Search questions
               </p>
-              <div className="bg-[#f4f8f5] border border-[#dde8e0] border-solid content-stretch flex font-inter font-normal gap-[11px] items-center leading-[24px] overflow-clip p-[14px] relative rounded-[12px] shrink-0 w-full" data-node-id="512:16607" data-name="Search questions…">
-                <p className="relative shrink-0 text-[#245842] text-[19px]" data-node-id="512:16608">
-                  <Icon name="seo" className="inline-block h-[1em] w-[1em] align-[-0.14em]" />
-                </p>
+              <label className="flex w-full cursor-text items-center gap-[12px] rounded-[12px] border border-[#dde8e0] bg-[#f4f8f5] px-[20px] py-[16px] leading-[24px] transition-colors hover:border-[#bed6c9] focus-within:border-[#5eaf8e]" data-node-id="512:16607">
                 <input id="faq-search" type="text" autoComplete="off" aria-label="Search questions" placeholder="Search questions…" className="min-w-0 flex-1 bg-transparent font-inter text-[16px] text-[#42594e] outline-none placeholder:text-[#42594e]" />
-              </div>
+                <Icon name="seo" className="size-[19px] flex-none text-[#245842]" />
+              </label>
             </div>
-            <div className="content-stretch flex flex-col gap-[8px] items-start overflow-clip relative shrink-0 w-[320px]" data-node-id="512:16610" data-name="Browse by topic">
+            <div className="content-stretch flex flex-col gap-[8px] items-start relative shrink-0 w-[320px]" data-node-id="512:16610" data-name="Browse by topic">
               <p className="font-inter font-bold leading-[20px] relative shrink-0 text-[#245842] text-[14px]" data-node-id="512:16611">
                 Browse by topic
               </p>
-              <div className="bg-[#f4f8f5] border border-[#dde8e0] border-solid content-stretch flex font-inter font-normal items-center justify-between leading-[24px] overflow-clip p-[14px] relative rounded-[12px] shrink-0 w-full" data-node-id="512:16612" data-name="All topics">
-                <select id="faq-topic" aria-label="Browse by topic" defaultValue="all" className="min-w-0 flex-1 cursor-pointer appearance-none bg-transparent font-inter text-[16px] text-[#42594e] outline-none"><option value="all">All topics</option></select>
-                <p className="pointer-events-none relative shrink-0 text-[#245842] text-[19px]" data-node-id="512:16613">
-                  <Icon name="chevR" className="inline-block h-[1em] w-[1em] rotate-90 align-[-0.14em]" />
-                </p>
-              </div>
+              <DesktopTopicFilter />
             </div>
           </div>
           <div className="content-stretch flex flex-col gap-[16px] items-start overflow-clip relative shrink-0 w-full" data-node-id="512:16615" data-name="Why it matters: how patients find a dentist today">

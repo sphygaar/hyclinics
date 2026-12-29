@@ -57,7 +57,7 @@ export default function ContactForm({ mobile = false }: { mobile?: boolean }) {
       <input name="company" type="text" tabIndex={-1} autoComplete="off" aria-hidden="true" className="absolute left-[-9999px] h-0 w-0 opacity-0" />
       {error && <p role="alert" className="m-0 mt-[14px] text-[14px] leading-[20px] text-[#ffb4a8]">{error}</p>}
       {mobile ? (
-        <button type="submit" disabled={state === "sending"} className="mt-[15px] flex h-[48px] w-full items-center justify-center rounded-full border border-[#c1d5cc] text-[15px] font-medium text-white disabled:opacity-60">{state === "sending" ? "Sending…" : "Get in touch"}</button>
+        <HyClinicsButton type="submit" disabled={state === "sending"} variant="secondary" surface="dark" size="large" className="mt-[15px] w-full">{state === "sending" ? "Sending…" : "Get in touch"}</HyClinicsButton>
       ) : (
         <div className="mt-[24px]"><HyClinicsButton type="submit" disabled={state === "sending"} variant="secondary" surface="dark">{state === "sending" ? "Sending…" : "Get in touch"}</HyClinicsButton></div>
       )}

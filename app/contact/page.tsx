@@ -42,30 +42,24 @@ function PageDesktop() {
               Ways to reach us
             </p>
           </div>
-          <div className="content-stretch flex gap-[var(--spacing-4,16px)] h-[293px] items-start pt-[23px] relative shrink-0 w-full">
+          <div className="content-stretch flex gap-[var(--spacing-4,16px)] h-[311px] items-start pt-[23px] relative shrink-0 w-full">
             <div className="bg-[#edf4ee] border border-[#bed6c9] border-solid content-stretch drop-shadow-[0px_5px_8px_#1c47330a] flex flex-[252.25_0_0] flex-col h-full items-start min-h-[229px] min-w-px px-[23px] py-[21px] relative rounded-[19px]">
               <div className="bg-[#fcfdfc] border border-[#cbded1] border-solid relative rounded-[10px] shrink-0 size-[38px]">
-                <div className="absolute left-[6px] overflow-clip size-[24px] top-[6px]">
-                  <div className="absolute inset-[10.42%_8.33%_9.38%_12.5%]">
-                    <div className="absolute inset-[-3.9%_-3.95%]">
-                      <Icon name="clock" className="absolute inset-0 block size-full text-[#2f6e59]" />
-                    </div>
-                  </div>
-                </div>
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img alt="" src="/assets/call-schedule.svg" className="absolute left-[calc(50%+0.5px)] top-1/2 -translate-x-1/2 -translate-y-1/2" />
               </div>
               <div className="content-stretch flex flex-col h-[47px] items-start pb-[7px] pt-[14px] relative shrink-0 w-[202px]">
                 <Link href="/book-a-call" className="[word-break:break-word] block cursor-pointer font-manrope font-bold leading-[0] relative shrink-0 text-[#142b22] text-[22px] tracking-[-0.88px] whitespace-nowrap"><p className="leading-[25.3px]">Book a discovery call</p></Link>
               </div>
               <p className="[word-break:break-word] font-inter font-normal leading-[22.05px] not-italic relative shrink-0 text-[#4a6358] text-[15px] w-[252.25px]">
-                A 30-minute conversation about your practice and where HyClinics can help.
+                A 30-minute conversation about your practice and where HyClinics can help.<br />Or call on <a href="tel:+18132610282" className="whitespace-nowrap underline underline-offset-[3px]">+1 (813) 261-0282</a>
               </p>
               <div className="flex min-h-px flex-[1_0_0] flex-col items-start justify-end pt-[16px]"><HyClinicsButton href="/book-a-call">Book my call<svg width="11" height="11" viewBox="0 0 11 11" fill="none" className="ml-[4px] inline-block"><path d="M2 9l7-7M3.5 2H9v5.5" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round"/></svg></HyClinicsButton></div>
             </div>
             <div className="bg-[#f7f9f7] border border-[#dee7e0] border-solid content-stretch drop-shadow-[0px_5px_8px_#1c47330a] flex flex-col h-full items-start min-h-[229px] px-[23px] py-[21px] relative rounded-[19px] shrink-0 max-lg:w-full">
               <div className="bg-[#fcfdfc] border border-[#d4e1d8] border-solid relative rounded-[10px] shrink-0 size-[38px]">
-                <div className="absolute left-[5.75px] size-[24px] top-[6px]">
-                  <Icon name="mail" className="absolute inset-0 block size-full text-[#2f6e59]" />
-                </div>
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img alt="" src="/assets/email.svg" className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2" />
               </div>
               <div className="content-stretch flex flex-col h-[47px] items-start pb-[7px] pt-[14px] relative shrink-0 w-[82px]">
                 <p className="[word-break:break-word] font-manrope font-bold leading-[25.3px] relative shrink-0 text-[#142b22] text-[22px] tracking-[-0.88px] whitespace-nowrap">
@@ -80,15 +74,12 @@ function PageDesktop() {
                   <a href="mailto:amy@hygaar.com" className="[word-break:break-word] font-inter font-bold leading-[22.05px] not-italic relative shrink-0 text-[15px] text-[color:var(--seafoam,#5eaf8e)] whitespace-nowrap">
                     amy@hygaar.com
                   </a>
-                  <a href="tel:+18132610282" className="[word-break:break-word] mt-[6px] font-inter font-bold leading-[22.05px] not-italic relative shrink-0 text-[15px] text-[color:var(--seafoam,#5eaf8e)] whitespace-nowrap">
-                    +1 (813) 261-0282
-                  </a>
                 </div>
               </div>
             </div>
             <div className="bg-[#f7f9f7] border border-[#dee7e0] border-solid content-stretch drop-shadow-[0px_5px_8px_#1c47330a] flex flex-[252.25_0_0] flex-col h-full items-start min-h-[229px] min-w-px px-[23px] py-[21px] relative rounded-[19px]">
               <div className="bg-[#fcfdfc] border border-[#d4e1d8] border-solid relative rounded-[10px] shrink-0 size-[38px]">
-                <div className="absolute left-[8.5px] size-[20px] top-[8px]">
+                <div className="absolute inset-0 m-auto size-[28px]">
                   <Icon name="insta" className="absolute inset-0 block size-full text-[#2f6e59]" />
                 </div>
               </div>
@@ -110,7 +101,7 @@ function PageDesktop() {
             </div>
             <div className="bg-[#f7f9f7] border border-[#dee7e0] border-solid content-stretch drop-shadow-[0px_5px_8px_#1c47330a] flex flex-col h-full items-start min-h-[229px] px-[23px] py-[21px] relative rounded-[19px] shrink-0 max-lg:w-full">
               <div className="bg-[#fcfdfc] border border-[#d4e1d8] border-solid relative rounded-[10px] shrink-0 size-[38px]">
-                <div className="absolute left-[5.25px] size-[26px] top-[5px]">
+                <div className="absolute inset-0 m-auto size-[26px]">
                   <Icon name="fb" className="absolute inset-0 block size-full text-[#2f6e59]" />
                 </div>
               </div>
