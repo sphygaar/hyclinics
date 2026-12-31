@@ -17,20 +17,20 @@ function PageDesktop() {
         <div className="content-stretch flex flex-col items-center relative shrink-0 w-full">
           <NavPill />
         </div>
-        <div className="content-stretch flex flex-col h-[257px] items-start pt-[50px] relative shrink-0 w-[1249px] self-center">
+        <div className="content-stretch flex flex-col items-start pt-[50px] pb-[55px] relative shrink-0 w-[1249px] self-center">
           <div className="content-stretch flex flex-col items-center relative shrink-0 w-full">
-            <p className="[word-break:break-word] font-inter font-bold leading-[18px] not-italic relative shrink-0 text-[#d6ebdf] text-[24px] text-center tracking-[1.5px] uppercase whitespace-nowrap">
+            <p className="[word-break:break-word] font-inter font-bold leading-[29px] not-italic relative shrink-0 text-[#d6ebdf] text-[24px] text-center uppercase whitespace-nowrap">
               Get in touch
             </p>
           </div>
-          <div className="content-stretch flex flex-col h-[145px] items-center pt-[12px] relative shrink-0 w-[1249px]">
+          <div className="content-stretch flex flex-col items-center pt-[18px] relative shrink-0 w-[1249px]">
             <div className="[word-break:break-word] font-manrope font-medium leading-[0] relative shrink-0 text-[62px] text-[color:var(--color-text-secondary,white)] text-center whitespace-nowrap">
-              <p className="leading-[50px] mb-0">Talk to the team</p>
-              <p className="leading-[50px]">behind HyClinics.</p>
+              <p className="leading-[71px] mb-0">Talk to the team</p>
+              <p className="leading-[71px]">behind HyClinics.</p>
             </div>
           </div>
-          <div className="content-stretch flex flex-col h-[44px] items-center pt-[15px] relative shrink-0 w-[1249px]">
-            <p className="[word-break:break-word] font-inter font-normal leading-[28.5px] not-italic relative shrink-0 text-[#eff6f1] text-[19px] text-center whitespace-nowrap">
+          <div className="content-stretch flex flex-col items-center pt-[24px] relative shrink-0 w-[1249px]">
+            <p className="[word-break:break-word] font-inter font-normal leading-[30px] not-italic relative shrink-0 text-[#eff6f1] text-[20px] text-center whitespace-nowrap">
               Tell us about your practice and what you’d like to improve.
             </p>
           </div>
@@ -54,7 +54,7 @@ function PageDesktop() {
               <p className="[word-break:break-word] font-inter font-normal leading-[22.05px] not-italic relative shrink-0 text-[#4a6358] text-[15px] w-[252.25px]">
                 A 30-minute conversation about your practice and where HyClinics can help.<br />Or call on <a href="tel:+18132610282" className="whitespace-nowrap underline underline-offset-[3px]">+1 (813) 261-0282</a>
               </p>
-              <div className="flex min-h-px flex-[1_0_0] flex-col items-start justify-end pt-[16px]"><HyClinicsButton href="/book-a-call">Book my call<svg width="11" height="11" viewBox="0 0 11 11" fill="none" className="ml-[4px] inline-block"><path d="M2 9l7-7M3.5 2H9v5.5" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round"/></svg></HyClinicsButton></div>
+              <div className="flex min-h-px flex-[1_0_0] flex-col items-start justify-end pt-[16px]"><HyClinicsButton href="/book-a-call">Book my audit call<svg width="11" height="11" viewBox="0 0 11 11" fill="none" className="ml-[4px] inline-block"><path d="M2 9l7-7M3.5 2H9v5.5" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round"/></svg></HyClinicsButton></div>
             </div>
             <div className="bg-[#f7f9f7] border border-[#dee7e0] border-solid content-stretch drop-shadow-[0px_5px_8px_#1c47330a] flex flex-col h-full items-start min-h-[229px] px-[23px] py-[21px] relative rounded-[19px] shrink-0 max-lg:w-full">
               <div className="bg-[#fcfdfc] border border-[#d4e1d8] border-solid relative rounded-[10px] shrink-0 size-[38px]">
