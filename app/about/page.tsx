@@ -1,3 +1,4 @@
+import AboutReveal from "@/components/motion/AboutReveal";
 import AboutMobile from "@/components/mobile/pages/AboutMobile";
 import Link from "next/link";
 import { NavPill } from "@/components/SiteNav";
@@ -47,18 +48,16 @@ function AboutUs() {
           <div className="content-stretch flex items-center justify-center pb-[74px] pt-[68px] relative shrink-0 w-[1249px]" data-node-id="471:89" data-name="Container">
             <div className="content-stretch flex flex-[675_0_0] flex-col items-center justify-center min-w-px relative" data-node-id="471:90" data-name="Container">
               <div className="content-stretch flex flex-col items-center justify-center relative shrink-0 w-full" data-node-id="471:91" data-name="Paragraph">
-                <p className="[word-break:break-word] font-inter font-bold leading-[0] not-italic relative shrink-0 text-[#e8f8ec] text-[0px] tracking-[1.1px] uppercase whitespace-nowrap" data-node-id="471:92">
-                  <span className="leading-[17px] text-[24px]">Abo</span>
-                  <span className="leading-[17px] text-[24px]">u</span>
-                  <span className="leading-[17px] text-[24px]">t Us</span>
+                <p className="font-inter font-bold leading-[29px] not-italic relative shrink-0 text-[#e8f8ec] text-[24px] uppercase whitespace-nowrap" data-node-id="471:92">
+                  About Us
                 </p>
               </div>
-              <div className="content-stretch flex flex-col h-[74px] items-center justify-center pt-[var(--spacing-2,8px)] relative shrink-0 w-[675px]" data-node-id="471:94" data-name="Heading 1">
-                <p className="[word-break:break-word] font-manrope font-medium leading-[50px] relative shrink-0 text-[62px] text-[color:var(--color-text-secondary,white)] whitespace-nowrap" data-node-id="471:95">
+              <div className="content-stretch flex flex-col items-center justify-center pt-[18px] relative shrink-0 w-[675px]" data-node-id="471:94" data-name="Heading 1">
+                <p className="[word-break:break-word] font-manrope font-medium leading-[71px] relative shrink-0 text-[62px] text-[color:var(--color-text-secondary,white)] whitespace-nowrap" data-node-id="471:95">
                   About HyClinics
                 </p>
               </div>
-              <div className="content-stretch flex flex-col items-center justify-center pt-[17px] relative shrink-0" data-node-id="471:101" data-name="Paragraph:margin">
+              <div className="content-stretch flex flex-col items-center justify-center pt-[24px] relative shrink-0" data-node-id="471:101" data-name="Paragraph:margin">
                 <p className="[word-break:break-word] font-inter font-normal leading-[30px] not-italic relative shrink-0 text-[#f3faf5] text-[20px] text-center w-[640px]" data-node-id="471:98">
                   We believe the care you put into your practice should come through online, too. That’s why our creative, marketing and technology experts focus exclusively on helping dental practices like yours get discovered, recognized and chosen.
                 </p>
@@ -583,11 +582,6 @@ function AboutUs() {
                       <p className="leading-[20px]">Privacy Policy</p>
                     </Link>
                   </div>
-                  <div className="content-stretch flex flex-col h-full items-start relative shrink-0" data-node-id="584:20000" data-name="List Item">
-                    <Link href="/terms" className="[word-break:break-word] block cursor-pointer font-inter font-normal leading-[0] not-italic relative shrink-0 text-[#d5e5dd] text-[14px] whitespace-nowrap" data-node-id="584:20001">
-                      <p className="leading-[20px]">Terms</p>
-                    </Link>
-                  </div>
                 </div>
               </div>
             </div>
@@ -603,9 +597,9 @@ function PageDesktop() {
 }
 export default function Page() {
   return (
-    <>
+    <AboutReveal>
       <div className="hidden lg:block"><PageDesktop /></div>
       <AboutMobile />
-    </>
+    </AboutReveal>
   );
 }
