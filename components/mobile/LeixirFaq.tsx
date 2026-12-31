@@ -9,7 +9,7 @@ export default function LeixirFaq() {
       {faqs.map(({ q, a }, i) => {
         const isOpen = open === i;
         return (
-          <div key={q} className="border-t border-[#d7e3dc]">
+          <div data-leixir-reveal="" key={q} className="border-t border-[#d7e3dc]">
             <button type="button" aria-expanded={isOpen} onClick={() => setOpen(isOpen ? null : i)} className={`flex w-full items-center justify-between gap-[13px] pt-[22px] text-left text-[#29654f] ${isOpen ? "pb-[14px]" : "pb-[21px]"}`}>
               <span className="font-manrope text-[20.5px] font-medium leading-[25.4px] tracking-[-.035em] text-[#10372c]">{q}</span>
               <span className="relative size-[20px] flex-none" aria-hidden="true">

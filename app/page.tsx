@@ -1,9 +1,9 @@
+import HomeReveal from "@/components/motion/HomeReveal";
 import HomeMobile from "@/components/mobile/pages/HomeMobile";
 import Link from "next/link";
 import { Icon } from "@/components/Icons";
 import { NavPill } from "@/components/SiteNav";
 import { BusinessProfileScreen, DentalSeoScreen, WebsiteScreen } from "@/components/ServiceScreens";
-import ContactForm from "@/components/ContactForm";
 import ServiceFaq from "@/components/ServiceFaq";
 import FlowingHeroGradient from "@/components/motion/FlowingHeroGradient";
 import HeroHeadlineReveal from "@/components/motion/HeroHeadlineReveal";
@@ -13,6 +13,7 @@ import WhyItWorksMotion from "@/components/motion/WhyItWorksMotion";
 import RevealText from "@/components/motion/RevealText";
 import ServiceScrollMotion from "@/components/motion/ServiceScrollMotion";
 import ComparisonMotion from "@/components/motion/ComparisonMotion";
+import HeroUrlForm from "@/components/HeroUrlForm";
 import HyClinicsButton from "@/components/hyclinics-button/HyClinicsButton";
 /*fullbleed*/
 const img01FreeAiVisibilityAudit = "/assets/7cbe2129612ea5a0.png";
@@ -100,21 +101,13 @@ function Homepage() {
         
         <div className="content-stretch flex flex-col flex-1 gap-[55px] items-center relative shrink-0 w-[1160px]" data-node-id="554:10781">
           <NavPill />
-          <div className="bg-[#0f271c91] border-[#ffffff4a] border-[0.8px] border-solid content-stretch flex h-[32px] items-center justify-center px-[14px] py-[10px] relative rounded-[16px] shrink-0 mt-auto" data-node-id="554:10796" data-name="Audience">
-            <p className="[word-break:break-word] font-inter font-medium leading-[14.848px] not-italic relative shrink-0 text-[11.6px] text-[color:var(--white,white)] text-center tracking-[7.5%] uppercase whitespace-nowrap" data-node-id="554:10797">
-              YOUR ONE-STOP DENTAL MARKETING PARTNER
-            </p>
-          </div>
-          <HeroHeadlineReveal lines={["Good care deserves", "to be known."]} className="[word-break:break-word] font-manrope font-medium leading-[89px] relative shrink-0 text-[88px] text-[color:var(--white,white)] text-center tracking-[-5%] w-[754px]" />
+          <HeroHeadlineReveal lines={["Good care deserves", "to be known."]} className="[word-break:break-word] font-manrope font-medium leading-[89px] relative shrink-0 mt-auto text-[88px] text-[color:var(--white,white)] text-center tracking-[-5%] w-[754px]" />
           <p className="[word-break:break-word] font-inter font-normal leading-[28px] not-italic relative shrink-0 text-[24px] text-[color:var(--white,white)] text-center tracking-[-1.9%] w-[652px]" data-node-id="554:10799">
             We help nearby patients find and choose your practice on Google Search, Maps and AI.
           </p>
-          <div className="bg-[#0f1a1633] content-stretch flex gap-[137px] h-[62px] items-center pb-[6px] pl-[24px] pr-[16px] pt-[8px] max-lg:gap-[16px]! max-lg:h-[62px]! max-lg:justify-between! relative rounded-[32px] shrink-0 w-[460px]" data-node-id="554:10800" data-name="paste link">
-            <p className="[word-break:break-word] font-inter font-normal leading-[28px] not-italic relative shrink-0 text-[19px] text-[color:var(--white,white)] tracking-[-1.9%] w-[166px]" data-node-id="554:10801">
-              yourpractice.co.us
-            </p>
-            <HyClinicsButton href="/free-audit" className="shrink-0">Free Audit</HyClinicsButton>
-          </div>
+          <HeroUrlForm className="bg-[#0f1a1633] content-stretch flex gap-[16px] h-[62px] items-center pb-[6px] pl-[24px] pr-[16px] pt-[8px] max-lg:gap-[16px]! max-lg:h-[62px]! max-lg:justify-between! relative rounded-[32px] shrink-0 w-[460px]" inputClassName="min-w-0 flex-1 bg-transparent font-inter text-[19px] leading-[28px] tracking-[-1.9%] text-white outline-none placeholder:text-white">
+            <HyClinicsButton type="submit" className="shrink-0">Free Audit</HyClinicsButton>
+          </HeroUrlForm>
           <p className="[word-break:break-word] font-inter font-normal leading-[28px] not-italic relative shrink-0 text-[19px] text-[color:var(--white,white)] text-center tracking-[-1.9%] w-[678px] mb-auto" data-node-id="554:10803">
             Get your free online visibility report within three business days. No obligation.
           </p>
@@ -140,7 +133,7 @@ function Homepage() {
             backgroundImage: "url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 1249 355' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(72.7 22.088 -79.254 30.768 522 134.12)'><stop stop-color='rgba(51,120,92,1)' offset='0'/><stop stop-color='rgba(77,138,112,1)' offset='0.1262'/><stop stop-color='rgba(103,155,133,1)' offset='0.2524'/><stop stop-color='rgba(154,190,173,1)' offset='0.50481'/><stop stop-color='rgba(114,164,136,1)' offset='1'/></radialGradient></defs></svg>\")"
           }} data-name="Section">
             <div className="content-stretch flex flex-col items-start relative shrink-0 w-[219px]" data-node-id="554:11436" data-name="Header">
-              <RevealText as="p" once text="Top influences when patients choose a new doctor." className="[word-break:break-word] font-manrope font-medium leading-[1.15] relative shrink-0 text-[32px] text-[color:var(--color-action-primary-text,#073d35)] w-[219px]" />
+              <RevealText as="p" text="Top influences when patients choose a new doctor." className="[word-break:break-word] font-manrope font-medium leading-[1.15] relative shrink-0 text-[32px] text-[color:var(--color-action-primary-text,#073d35)] w-[219px]" />
             </div>
             <div className="content-stretch flex flex-[946_0_0] gap-[12px] items-start min-w-px relative" data-node-id="554:11438" data-name="Container">
               <div className="bg-[var(--color-action-secondary-hover-bg,white)] border border-[#e7efe9] border-solid content-stretch drop-shadow-[0px_4px_6px_#21483412] flex flex-[209.5_0_0] flex-col h-[296.969px] items-start min-w-px p-[var(--spacing-2,8px)] relative rounded-[16px]" data-node-id="554:11439" data-name="Article">
@@ -538,7 +531,7 @@ function Homepage() {
                   </p>
                 </div>
                 <div className="content-stretch flex flex-col items-start max-w-[510px] min-h-[66px] pt-[11px] relative shrink-0 w-[510px]" data-node-id="554:11602" data-name="Heading 2">
-                  <RevealText as="p" once text="We start by getting every detail of your online presence right." className="[word-break:break-word] font-manrope font-medium leading-[40px] relative shrink-0 text-[32px] text-[color:var(--hyclinics-white,white)] w-[510px]" />
+                  <RevealText as="p" replay text="We start by getting every detail of your online presence right." className="[word-break:break-word] font-manrope font-medium leading-[40px] relative shrink-0 text-[32px] text-[color:var(--hyclinics-white,white)] w-[510px]" />
                 </div>
                 <div className="content-stretch flex flex-col items-start pt-[var(--spacing-4,16px)] relative shrink-0 w-full" data-node-id="554:11604" data-name="List:margin">
                   <div className="content-stretch flex flex-col gap-[10px] items-start pt-[10px] relative shrink-0 w-full" data-node-id="554:11605" data-name="List">
@@ -678,7 +671,7 @@ function Homepage() {
                   </p>
                 </div>
                 <div className="content-stretch flex flex-col items-start max-w-[510px] min-h-[66px] pt-[11px] relative shrink-0 w-[510px]" data-node-id="554:11663" data-name="Heading 2">
-                  <RevealText as="p" once text="Keep your practice easy to find and hard to overlook." className="[word-break:break-word] font-manrope font-medium leading-[40px] relative shrink-0 text-[#15231c] text-[32px] w-[510px]" />
+                  <RevealText as="p" replay text="Keep your practice easy to find and hard to overlook." className="[word-break:break-word] font-manrope font-medium leading-[40px] relative shrink-0 text-[#15231c] text-[32px] w-[510px]" />
                 </div>
                 <div className="content-stretch flex flex-col items-start pt-[var(--spacing-4,16px)] relative shrink-0 w-full" data-node-id="554:11665" data-name="List:margin">
                   <div className="content-stretch flex flex-col gap-[10px] items-start pt-[10px] relative shrink-0 w-full" data-node-id="554:11666" data-name="List">
@@ -2261,22 +2254,6 @@ function Homepage() {
         </div>
       </div></div>
       <ServiceFaq slug="home" actions />
-      <div className="relative w-full shrink-0 bg-[var(--forest,#0f1a16)] mb-[-1px] shrink-0"><div className="relative mx-auto w-full max-w-[1441px] min-h-[559px] pb-[106px] pt-[103px]" data-node-id="554:12584" data-name="Listing review">
-        <div className="[word-break:break-word] absolute h-[335px] left-[76px] top-[102px] w-[620px]" data-node-id="554:12585" data-name="Review introduction">
-          <p className="absolute font-inter font-bold leading-[16px] left-0 not-italic text-[24px] text-[color:var(--muted,#d1ded5)] top-0 tracking-[7.5%] w-[530px]" data-node-id="554:12586">
-            PRACTICE SUPPORT
-          </p>
-          <RevealText text="Let’s look at your listing." className="absolute font-manrope font-medium leading-[76.875px] left-0 text-[75px] text-[color:var(--white,white)] top-[41px] tracking-[-5.6%] w-[600px]" />
-          <p className="absolute font-inter font-normal leading-[0] left-0 not-italic text-[0px] text-[color:var(--muted,#d1ded5)] top-[221px] tracking-[-1.7%] w-[382px]" data-node-id="554:12588">
-            <span className="leading-[28px] text-[19px]">Share your practice details. We’ll</span>
-            <span className="leading-[28px] text-[19px]">{` `}</span>
-            <span className="leading-[28px] text-[19px]">review how your listing appears to nearby patients.</span>
-          </p>
-        </div>
-        <div className="ml-[805px] w-[559px]" data-node-id="554:12589" data-name="Listing review form">
-          <ContactForm />
-        </div>
-      </div></div>
       <div className="relative w-full shrink-0 bg-[#0f1a16] shrink-0"><div className="relative mx-auto w-full max-w-[1441px] content-stretch flex flex-col h-[409px] items-start pb-[36px] pt-[56px] px-[76px]" data-node-id="584:19226" data-name="Main Content - Hyclinics footer (Hyclinics · Footer redesign)">
         <div className="gap-x-[53px] gap-y-[53px] grid grid-cols-[____310px_144px_304px_372px] grid-rows-[_237px] relative shrink-0 w-full" data-node-id="584:19227" data-name="Container">
           <div className="col-1 content-stretch flex flex-col items-start justify-self-stretch relative row-1 self-stretch shrink-0" data-node-id="584:19228" data-name="Container">
@@ -2437,11 +2414,6 @@ function Homepage() {
                     <p className="leading-[20px]">Privacy Policy</p>
                   </Link>
                 </div>
-                <div className="content-stretch flex flex-col h-full items-start relative shrink-0" data-node-id="584:19298" data-name="List Item">
-                  <Link href="/terms" className="[word-break:break-word] block cursor-pointer font-inter font-normal leading-[0] not-italic relative shrink-0 text-[#d5e5dd] text-[14px] whitespace-nowrap" data-node-id="584:19299">
-                    <p className="leading-[20px]">Terms</p>
-                  </Link>
-                </div>
               </div>
             </div>
           </div>
@@ -2460,9 +2432,9 @@ function PageDesktop() {
 }
 export default function Page() {
   return (
-    <>
+    <HomeReveal>
       <div className="hidden lg:block"><PageDesktop /></div>
       <HomeMobile />
-    </>
+    </HomeReveal>
   );
 }

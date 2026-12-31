@@ -1,3 +1,4 @@
+import HeroUrlForm from "@/components/HeroUrlForm";
 import Link from "next/link";
 import Image from "next/image";
 import MobileNav from "@/components/mobile/MobileNav";
@@ -5,7 +6,6 @@ import FlowingHeroGradient from "@/components/motion/FlowingHeroGradient";
 import HeroHeadlineReveal from "@/components/motion/HeroHeadlineReveal";
 import LocalVisibilityAnimation from "@/components/motion/LocalVisibilityAnimation";
 import RevealText from "@/components/motion/RevealText";
-import ContactForm from "@/components/ContactForm";
 import { HomeFaq } from "@/components/mobile/HomeInteractive";
 import { MBtn, MPage, MobileFooter } from "@/components/mobile/ui";
 import { BusinessProfileScreen, DentalSeoScreen, WebsiteScreen } from "@/components/ServiceScreens";
@@ -121,13 +121,11 @@ export default function HomeMobile() {
       <section className="relative flex min-h-[501px] flex-col items-center overflow-hidden px-5 pb-[69px] pt-[103px] text-center text-white">
         <FlowingHeroGradient><Image src="/assets/7cbe2129612ea5a0.png" alt="" fill preload sizes="1152px" className="object-cover" /></FlowingHeroGradient>
         <MobileNav />
-        <p className="relative m-0 flex h-[21px] items-center rounded-full border border-white/20 bg-[#0f1a16]/55 px-[7px] text-[10px] font-medium uppercase">Your one-stop dental marketing partner</p>
         <HeroHeadlineReveal lines={["Good care deserves", "to be known."]} className="relative m-0 mt-[29px] font-manrope text-[36px] font-medium leading-[41px]" />
         <p className="relative m-0 mt-[28px] max-w-[330px] text-[15px] leading-[17px]">We help nearby patients find and choose your practice on Google Search, Maps and AI.</p>
-        <Link href="/free-audit" className="relative mt-[29px] flex h-[50px] w-full max-w-[310px] items-center justify-between rounded-[25px] bg-[#0f1a16]/30 pl-[24px] pr-[7px]">
-          <span className="text-[14px]">yourpractice.co.us</span>
-          <span className="hc-button" data-variant="primary" data-size="small" style={{ fontSize: 12, width: 94, padding: 0 }}><span className="hc-button__label">Free Audit</span></span>
-        </Link>
+        <HeroUrlForm className="relative mt-[29px] flex h-[50px] w-full max-w-[310px] items-center justify-between rounded-[25px] bg-[#0f1a16]/30 pl-[24px] pr-[7px] gap-[10px]" inputClassName="min-w-0 flex-1 bg-transparent text-[16px] text-white outline-none placeholder:text-white">
+          <button type="submit" className="hc-button" data-variant="primary" data-size="small" style={{ fontSize: 12, width: 94, padding: 0 }}><span className="hc-button__label">Free Audit</span></button>
+        </HeroUrlForm>
         <p className="relative m-0 mt-[27px] max-w-[300px] text-[13px] leading-[15px]">Get your free online visibility report within three business days. No obligation.</p>
       </section>
 
@@ -139,7 +137,7 @@ export default function HomeMobile() {
           <p className="m-0 mt-[33px] text-center font-manrope text-[20px] font-medium capitalize leading-[24px] tracking-[0.02em] text-[#33785c] max-[439px]:text-[18px] max-[389px]:text-[16px]">We focus on the 3-5 miles around you.</p>
         </div>
         <div className="mt-[42px]">
-          <RevealText as="h3" once text="Top influences when patients choose a new doctor." className="m-0 max-w-[310px] px-5 sm:max-w-none font-manrope text-[18px] font-medium leading-[21px] text-[#063f35]" />
+          <RevealText as="h3" text="Top influences when patients choose a new doctor." className="m-0 max-w-[310px] px-5 sm:max-w-none font-manrope text-[18px] font-medium leading-[21px] text-[#063f35]" />
           <div tabIndex={0} role="region" aria-label="Top influences, scroll sideways" className="mt-[20px] flex snap-x snap-mandatory scroll-px-5 gap-[13px] overflow-x-auto px-5 pb-[4px] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
             {INFLUENCES.map((c) => (
               <div key={c.title} className="w-[269px] flex-none snap-start rounded-[17px] border border-[#e7efe9] bg-white p-[8px] pb-[14px]">
@@ -189,12 +187,12 @@ export default function HomeMobile() {
         <div className="mt-[47px] rounded-[27px] border border-[#e4ebe5] bg-[length:100%_100%] px-[10px] pb-[13px] pt-[43px]" style={{ backgroundImage: MONTH_BG }}>
           <div className="px-[31px]">
             <p className={`${EYEBROW} text-[16px] text-[#063f35]`}>Month 1</p>
-            <RevealText as="h3" once text="We start by getting every detail of your online presence right." className="m-0 mt-[14px] max-w-[305px] font-manrope text-[18px] font-medium leading-[21px] text-white" />
+            <RevealText as="h3" replay text="We start by getting every detail of your online presence right." className="m-0 mt-[14px] max-w-[305px] font-manrope text-[18px] font-medium leading-[21px] text-white" />
             <div className="mt-[49px]"><Checks items={MONTH_ONE} dark /></div>
           </div>
           <div className="mt-[26px] rounded-[20px] border border-[#d8e7df] bg-white px-[31px] pb-[37px] pt-[33px]">
             <p className={`${EYEBROW} text-[16px] text-[#5eaf8e]`}>Every month thereafter</p>
-            <RevealText as="h3" once text="Keep your practice easy to find and hard to overlook." className="m-0 mt-[14px] max-w-[305px] font-manrope text-[18px] font-medium leading-[21px] text-[#0f1a16]" />
+            <RevealText as="h3" replay text="Keep your practice easy to find and hard to overlook." className="m-0 mt-[14px] max-w-[305px] font-manrope text-[18px] font-medium leading-[21px] text-[#0f1a16]" />
             <div className="mt-[49px]"><Checks items={EVERY_MONTH} /></div>
           </div>
         </div>
@@ -271,12 +269,6 @@ export default function HomeMobile() {
         <div className="mt-[57px]"><HomeFaq /></div>
       </section>
 
-      <section className="bg-[#0f1a16] px-5 pt-[28px] text-white">
-        <p className={`${EYEBROW} text-[#d1ded5]`}>Practice support</p>
-        <RevealText text="Let’s look at your listing." className={`${H2} mt-[13px]`} />
-        <p className="m-0 mt-[12px] max-w-[340px] text-[15px] leading-[23px] text-[#d1ded5]">Share your practice details. We’ll review how your listing appears to nearby patients.</p>
-        <ContactForm mobile />
-      </section>
       <MobileFooter />
     </MPage>
   );

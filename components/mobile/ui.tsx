@@ -77,7 +77,6 @@ export function MobileFooter() {
           <a href="http://facebook.com/people/HyClinics/61595463295738/" target="_blank" rel="noreferrer">Facebook</a>
           <span aria-hidden="true" className="h-5 w-px bg-[#668478]" />
           <Link href="/privacy">Privacy Policy</Link>
-          <Link href="/terms">Terms</Link>
         </div>
         <p className="m-0 mt-[30px] text-center text-[13px] leading-[20px] text-[#c1d5cc]">© 2026 HyClinics</p>
       </div>

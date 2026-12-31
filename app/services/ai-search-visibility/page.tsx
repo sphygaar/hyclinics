@@ -431,11 +431,6 @@ function AiSearchVisibility() {
                       <p className="leading-[20px]">Privacy Policy</p>
                     </Link>
                   </div>
-                  <div className="content-stretch flex flex-col h-full items-start relative shrink-0" data-node-id="584:19688" data-name="List Item">
-                    <Link href="/terms" className="[word-break:break-word] block cursor-pointer font-inter font-normal leading-[0] not-italic relative shrink-0 text-[#d5e5dd] text-[14px] whitespace-nowrap" data-node-id="584:19689">
-                      <p className="leading-[20px]">Terms</p>
-                    </Link>
-                  </div>
                 </div>
               </div>
             </div>

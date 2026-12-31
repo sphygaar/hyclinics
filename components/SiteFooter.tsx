@@ -39,7 +39,6 @@ export default function SiteFooter() {
             <a href="http://facebook.com/people/HyClinics/61595463295738/" target="_blank" rel="noreferrer">Facebook</a>
             <span className="h-[14px] w-px bg-[#668478]" />
             <Link href="/privacy">Privacy Policy</Link>
-            <Link href="/terms">Terms</Link>
           </div>
         </div>
       </div>

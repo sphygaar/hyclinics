@@ -1,3 +1,4 @@
+import ServicesReveal from "@/components/motion/ServicesReveal";
 import ServicesMobile from "@/components/mobile/pages/ServicesMobile";
 import Link from "next/link";
 import { Icon } from "@/components/Icons";
@@ -39,21 +40,21 @@ function ServicesPage() {
           <NavPill />
         </div>
         <div className="content-stretch flex flex-col items-center relative shrink-0 w-full" data-node-id="468:3284" data-name="Container:margin">
-          <div className="content-stretch flex flex-col gap-[10px] items-start max-w-[1249px] pb-[91px] pt-[81px] relative shrink-0 w-[1249px]" data-node-id="468:3285" data-name="Container">
+          <div className="content-stretch flex flex-col items-start max-w-[1249px] pb-[91px] pt-[81px] relative shrink-0 w-[1249px]" data-node-id="468:3285" data-name="Container">
             <div className="content-stretch flex flex-col items-center relative shrink-0 w-full" data-node-id="468:3286" data-name="Paragraph">
-              <p className="[word-break:break-word] font-inter font-bold leading-[17px] not-italic relative shrink-0 text-[#e8f8ec] text-[24px] text-center tracking-[1.1px] uppercase whitespace-nowrap" data-node-id="468:3287">
+              <p className="[word-break:break-word] font-inter font-bold leading-[29px] not-italic relative shrink-0 text-[#e8f8ec] text-[24px] text-center uppercase whitespace-nowrap" data-node-id="468:3287">
                 Services
               </p>
             </div>
-            <div className="content-stretch flex flex-col items-center pt-[var(--spacing-2,8px)] relative shrink-0 w-full" data-node-id="468:3288" data-name="Heading 1:margin">
+            <div className="content-stretch flex flex-col items-center pt-[18px] relative shrink-0 w-full" data-node-id="468:3288" data-name="Heading 1:margin">
               <div className="content-stretch flex flex-col items-center max-w-[940px] relative shrink-0 w-[940px]" data-node-id="468:3289" data-name="Heading 1">
                 <div className="[word-break:break-word] font-manrope font-medium leading-[0] relative shrink-0 text-[62px] text-[color:var(--color-text-secondary,white)] text-center whitespace-nowrap" data-node-id="468:3290">
-                  <p className="leading-[50px] mb-0">How Hyclinics helps</p>
-                  <p className="leading-[50px]">dental practices.</p>
+                  <p className="leading-[71px] mb-0">How Hyclinics helps</p>
+                  <p className="leading-[71px]">dental practices.</p>
                 </div>
               </div>
             </div>
-            <div className="content-stretch flex flex-col items-center pt-[17px] relative shrink-0 w-full" data-node-id="468:3291" data-name="Paragraph:margin">
+            <div className="content-stretch flex flex-col items-center pt-[24px] relative shrink-0 w-full" data-node-id="468:3291" data-name="Paragraph:margin">
               <p className="[word-break:break-word] font-inter font-normal leading-[30px] not-italic relative shrink-0 text-[#f3faf5] text-[20px] text-center w-[630px]" data-node-id="468:3292">
                 We help dental practices improve their online visibility, attract more patients, and grow their business.
               </p>
@@ -1672,11 +1673,6 @@ function ServicesPage() {
                       <p className="leading-[20px]">Privacy Policy</p>
                     </Link>
                   </div>
-                  <div className="content-stretch flex flex-col h-full items-start relative shrink-0" data-node-id="584:19376" data-name="List Item">
-                    <Link href="/terms" className="[word-break:break-word] block cursor-pointer font-inter font-normal leading-[0] not-italic relative shrink-0 text-[#d5e5dd] text-[14px] whitespace-nowrap" data-node-id="584:19377">
-                      <p className="leading-[20px]">Terms</p>
-                    </Link>
-                  </div>
                 </div>
               </div>
             </div>
@@ -1692,9 +1688,9 @@ function PageDesktop() {
 }
 export default function Page() {
   return (
-    <>
+    <ServicesReveal>
       <div className="hidden lg:block"><PageDesktop /></div>
       <ServicesMobile />
-    </>
+    </ServicesReveal>
   );
 }

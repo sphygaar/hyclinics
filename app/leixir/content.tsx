@@ -55,14 +55,14 @@ export function Brand({ white = false, scale = 1 }: { white?: boolean; scale?: n
       <img src={`${A}hyclinics-${white ? "white" : "dark"}.svg`} alt="HyClinics" className="block max-w-none" style={{ width: px(157), height: px(35.18) }} />
       <span className={`opacity-[.23] ${white ? "bg-white" : "bg-[#0f1a16]"}`} style={{ width: Math.max(0.6, scale), height: px(36) }} />
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src={`${A}leixir-${white ? "white" : "color"}.svg`} alt="Leixir Dental Laboratory Group" className="block max-w-none" style={{ width: px(132), height: px(45) }} />
+      <img src={`${A}leixir-${white ? "white" : "color"}.png`} alt="Leixir Dental Laboratory Group" className="block max-w-none" style={{ width: px(132), height: px(132 * 535 / 1868) }} />
     </span>
   );
 }
 
 export function Label({ children, dot, className, mobile = false }: { children: ReactNode; dot: string; className: string; mobile?: boolean }) {
   return (
-    <p className={`m-0 flex items-center font-inter font-semibold uppercase ${mobile ? "gap-[9px] text-[11px] leading-[15px] tracking-[.11em]" : "gap-[12px] text-[13px] leading-[18px] tracking-[.125em]"} ${className}`}>
+    <p data-leixir-reveal="" className={`m-0 flex items-center font-inter font-semibold uppercase ${mobile ? "gap-[9px] text-[11px] leading-[15px] tracking-[.11em]" : "gap-[12px] text-[13px] leading-[18px] tracking-[.125em]"} ${className}`}>
       <span className="size-[8px] flex-none rounded-full" style={{ background: dot }} />{children}
     </p>
   );
@@ -71,7 +71,7 @@ export function Label({ children, dot, className, mobile = false }: { children: 
 /** Photo cropped the way the Figma frame crops it. */
 export function Photo({ name, alt, className, crop, lazy = true }: { name: string; alt: string; className: string; crop: string; lazy?: boolean }) {
   return (
-    <div className={`relative overflow-hidden ${className}`}>
+    <div {...(lazy ? { "data-leixir-reveal": "" } : {})} className={`relative overflow-hidden ${className}`}>
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img src={`${A}${name}.webp`} alt={alt} loading={lazy ? "lazy" : "eager"} className={`absolute max-w-none ${crop}`} />
     </div>
