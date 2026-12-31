@@ -47,11 +47,11 @@ async function SpecialtyDesktop({
           <SiteNav />
           <div className="mt-[45px] flex items-start gap-[46px] px-[96px]">
             <div className="w-[660px] shrink-0 text-white">
-              <p className="pl-[12px] font-manrope text-[22px] font-bold uppercase text-[#e5f1ec]">{s.eyebrow}</p>
-              <h1 className="mt-[16px] font-manrope text-[56px] font-bold leading-[58px]">
+              <p className="font-inter text-[24px] font-bold leading-[29px] uppercase text-[#e5f1ec]">{s.eyebrow}</p>
+              <h1 className="mt-[18px] font-manrope text-[56px] font-bold leading-[63px]">
                 {s.title.map(t => <span key={t} className="block">{t}</span>)}
               </h1>
-              <div className="mt-[26px] flex flex-col gap-[10px] font-inter text-[17px] leading-[28px]">
+              <div className="mt-[24px] flex flex-col gap-[10px] font-inter text-[17px] leading-[26px]">
                 {s.lead.map(p => <p key={p}>{p}</p>)}
               </div>
               <div className="mt-[34px]"><HyClinicsButton href="/free-audit">Free Audit</HyClinicsButton></div>

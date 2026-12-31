@@ -37,19 +37,19 @@ function FaqPage() {
         <div className="content-stretch flex flex-col items-center relative shrink-0 w-full" data-node-id="511:103" data-name="Container:margin">
           <NavPill />
         </div>
-        <div className="content-stretch flex flex-col h-[198px] items-start pt-[57px] relative shrink-0 w-[1249px]" data-node-id="511:91" data-name="Container">
+        <div className="content-stretch flex flex-col items-start pt-[57px] relative shrink-0 w-[1249px]" data-node-id="511:91" data-name="Container">
           <div className="content-stretch flex flex-col items-center relative shrink-0 w-full" data-node-id="511:92" data-name="Paragraph">
-            <p className="[word-break:break-word] font-inter font-bold leading-[19.2px] not-italic relative shrink-0 text-[#d6ebdf] text-[24px] text-center uppercase whitespace-nowrap" data-node-id="511:93">
+            <p className="[word-break:break-word] font-inter font-bold leading-[29px] not-italic relative shrink-0 text-[#d6ebdf] text-[24px] text-center uppercase whitespace-nowrap" data-node-id="511:93">
               Help center
             </p>
           </div>
-          <div className="content-stretch flex flex-col h-[78px] items-center pt-[10px] relative shrink-0 w-[1249px]" data-node-id="511:95" data-name="Heading 1">
-            <p className="[word-break:break-word] font-manrope font-medium leading-[50px] relative shrink-0 text-[62px] text-[color:var(--color-text-secondary,white)] text-center whitespace-nowrap" data-node-id="511:96">
+          <div className="content-stretch flex flex-col items-center pt-[18px] relative shrink-0 w-[1249px]" data-node-id="511:95" data-name="Heading 1">
+            <p className="[word-break:break-word] font-manrope font-medium leading-[71px] relative shrink-0 text-[62px] text-[color:var(--color-text-secondary,white)] text-center whitespace-nowrap" data-node-id="511:96">
               Frequently asked questions
             </p>
           </div>
-          <div className="content-stretch flex flex-col h-[43px] items-center pt-[14px] relative shrink-0 w-[1249px]" data-node-id="511:98" data-name="Paragraph">
-            <p className="[word-break:break-word] font-inter font-normal leading-[28.8px] not-italic relative shrink-0 text-[#eff6f1] text-[18px] text-center whitespace-nowrap" data-node-id="511:99">
+          <div className="content-stretch flex flex-col items-center pt-[24px] relative shrink-0 w-[1249px]" data-node-id="511:98" data-name="Paragraph">
+            <p className="[word-break:break-word] font-inter font-normal leading-[30px] not-italic relative shrink-0 text-[#eff6f1] text-[20px] text-center whitespace-nowrap" data-node-id="511:99">
               Find answers about HyClinics, our work, and what you get with a free audit.
             </p>
           </div>
@@ -919,11 +919,6 @@ function FaqPage() {
                   <div className="content-stretch flex flex-col h-full items-start relative shrink-0" data-node-id="584:20076" data-name="List Item">
                     <Link href="/privacy" className="[word-break:break-word] block cursor-pointer font-inter font-normal leading-[0] not-italic relative shrink-0 text-[#d5e5dd] text-[14px] whitespace-nowrap" data-node-id="584:20077">
                       <p className="leading-[20px]">Privacy Policy</p>
-                    </Link>
-                  </div>
-                  <div className="content-stretch flex flex-col h-full items-start relative shrink-0" data-node-id="584:20078" data-name="List Item">
-                    <Link href="/terms" className="[word-break:break-word] block cursor-pointer font-inter font-normal leading-[0] not-italic relative shrink-0 text-[#d5e5dd] text-[14px] whitespace-nowrap" data-node-id="584:20079">
-                      <p className="leading-[20px]">Terms</p>
                     </Link>
                   </div>
                 </div>
