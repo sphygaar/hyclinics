@@ -112,13 +112,13 @@ function FreeAuditDesktop() {
                 </div>
                 <div className="col-[1/span_2] content-stretch flex flex-col items-start justify-self-stretch relative row-2 self-stretch shrink-0">
                   <div className="content-stretch flex flex-col items-start relative shrink-0 w-full">
-                    <p className="[word-break:break-word] font-inter font-bold leading-[0] not-italic relative shrink-0 text-[#152b23] text-[0px] whitespace-nowrap">
-                      <span className="leading-[21px] text-[14px]">{`Website `}</span>
-                      <span className="font-inter font-normal leading-[21px] text-[#586f63] text-[14px]">(if you have one)</span>
+                    <p className="[word-break:break-word] font-inter font-bold leading-[0] not-italic relative shrink-0 text-[#152b23] text-[14px] whitespace-nowrap">
+                      <span className="leading-[21px]">{`Website `}</span>
+                      <span className="leading-[21px] text-[#265c48]">*</span>
                     </p>
                   </div>
                   <div className="content-stretch flex flex-col items-start pt-[5px] relative shrink-0 w-full">
-                    <input className="bg-[#fafcfb] border border-[#cdded2] border-solid rounded-[9px] px-[12px] py-[9px] h-[43px] w-full font-inter text-[14px] leading-[21px] text-[#152b23] placeholder:text-[#61796d] outline-none focus:border-[#5eaf8e]" type="text" name="website" maxLength={AUDIT_MAX.website} placeholder="yourpractice.com" value={f.website} onChange={(e) => setF({ ...f, website: e.target.value })} />
+                    <input className="bg-[#fafcfb] border border-[#cdded2] border-solid rounded-[9px] px-[12px] py-[9px] h-[43px] w-full font-inter text-[14px] leading-[21px] text-[#152b23] placeholder:text-[#61796d] outline-none focus:border-[#5eaf8e] aria-[invalid=true]:border-[#d92d20] aria-[invalid=true]:focus:border-[#d92d20]" type="text" name="website" {...invalid("website", errors.website)} maxLength={AUDIT_MAX.website} placeholder="yourpractice.com" value={f.website} onChange={(e) => setF({ ...f, website: e.target.value })} required /><FieldError name="website" message={errors.website} />
                   </div>
                 </div>
                 <div className="col-[1/span_2] content-stretch flex flex-col items-start justify-self-stretch relative row-3 self-stretch shrink-0">
@@ -190,12 +190,23 @@ function FreeAuditDesktop() {
                 <div className="col-[1/span_2] content-stretch flex flex-col items-start justify-self-stretch relative row-7 self-stretch shrink-0">
                   <div className="content-stretch flex flex-col items-start relative shrink-0 w-full">
                     <p className="[word-break:break-word] font-inter font-bold leading-[0] not-italic relative shrink-0 text-[#152b23] text-[14px] whitespace-nowrap">
-                      <span className="leading-[21px]">{`Please tell us the top 3–5 competitors in your area/locality. `}</span>
+                      <span className="leading-[21px]">{`Please tell us the top 3 competitors in your area/locality. `}</span>
                       <span className="leading-[21px] text-[#265c48]">*</span>
                     </p>
                   </div>
                   <div className="content-stretch flex flex-col items-start pt-[5px] relative shrink-0 w-full">
-                    <textarea className="bg-[#fafcfb] border border-[#cdded2] border-solid rounded-[9px] px-[12px] py-[9px] h-[84px] resize-none w-full font-inter text-[14px] leading-[21px] text-[#152b23] placeholder:text-[#61796d] outline-none focus:border-[#5eaf8e] aria-[invalid=true]:border-[#d92d20] aria-[invalid=true]:focus:border-[#d92d20]" name="competitors" {...invalid("competitors", errors.competitors)} maxLength={AUDIT_MAX.competitors} placeholder="List one competitor per line" value={f.competitors} onChange={(e) => setF({ ...f, competitors: e.target.value })} required /><FieldError name="competitors" message={errors.competitors} />
+                    <textarea className="bg-[#fafcfb] border border-[#cdded2] border-solid rounded-[9px] px-[12px] py-[9px] h-[84px] resize-none w-full font-inter text-[14px] leading-[21px] text-[#152b23] placeholder:text-[#61796d] outline-none focus:border-[#5eaf8e] aria-[invalid=true]:border-[#d92d20] aria-[invalid=true]:focus:border-[#d92d20]" name="competitors" {...invalid("competitors", errors.competitors)} maxLength={AUDIT_MAX.competitors} placeholder="Enter one to three competitors, one per line." value={f.competitors} onChange={(e) => setF({ ...f, competitors: e.target.value })} required /><FieldError name="competitors" message={errors.competitors} />
+                  </div>
+                </div>
+                <div className="col-[1/span_2] content-stretch flex flex-col items-start justify-self-stretch relative row-8 self-stretch shrink-0">
+                  <div className="content-stretch flex flex-col items-start relative shrink-0 w-full">
+                    <p className="[word-break:break-word] font-inter font-bold leading-[0] not-italic relative shrink-0 text-[#152b23] text-[14px] whitespace-nowrap">
+                      <span className="leading-[21px]">{`Preferred treatments `}</span>
+                      <span className="leading-[21px] text-[#265c48]">*</span>
+                    </p>
+                  </div>
+                  <div className="content-stretch flex flex-col items-start pt-[5px] relative shrink-0 w-full">
+                    <textarea className="bg-[#fafcfb] border border-[#cdded2] border-solid rounded-[9px] px-[12px] py-[9px] h-[84px] resize-none w-full font-inter text-[14px] leading-[21px] text-[#152b23] placeholder:text-[#61796d] outline-none focus:border-[#5eaf8e] aria-[invalid=true]:border-[#d92d20] aria-[invalid=true]:focus:border-[#d92d20]" name="priorities" {...invalid("priorities", errors.priorities)} maxLength={AUDIT_MAX.priorities} placeholder="Which treatments would you most like to grow?" value={f.priorities} onChange={(e) => setF({ ...f, priorities: e.target.value })} required /><FieldError name="priorities" message={errors.priorities} />
                   </div>
                 </div>
               </div>
@@ -235,13 +246,13 @@ function FreeAuditDesktop() {
                     </div>
                     <div className="col-2 content-stretch flex flex-col items-start justify-self-stretch relative row-2 self-stretch shrink-0">
                       <div className="content-stretch flex flex-col items-start relative shrink-0 w-full">
-                        <p className="[word-break:break-word] font-inter font-bold leading-[0] not-italic relative shrink-0 text-[#152b23] text-[0px] whitespace-nowrap">
-                          <span className="leading-[21px] text-[14px]">{`Phone `}</span>
-                          <span className="font-inter font-normal leading-[21px] text-[#586f63] text-[14px]">(optional)</span>
+                        <p className="[word-break:break-word] font-inter font-bold leading-[0] not-italic relative shrink-0 text-[#152b23] text-[14px] whitespace-nowrap">
+                          <span className="leading-[21px]">{`Phone `}</span>
+                          <span className="leading-[21px] text-[#265c48]">*</span>
                         </p>
                       </div>
                       <div className="content-stretch flex flex-col items-start pt-[5px] relative shrink-0 w-full">
-                        <input className="bg-[#fafcfb] border border-[#cdded2] border-solid rounded-[9px] px-[12px] py-[9px] h-[43px] w-full font-inter text-[14px] leading-[21px] text-[#152b23] placeholder:text-[#61796d] outline-none focus:border-[#5eaf8e]" type="tel" name="phone" maxLength={AUDIT_MAX.phone} placeholder="Phone number" value={f.phone} onChange={(e) => setF({ ...f, phone: e.target.value })} />
+                        <input className="bg-[#fafcfb] border border-[#cdded2] border-solid rounded-[9px] px-[12px] py-[9px] h-[43px] w-full font-inter text-[14px] leading-[21px] text-[#152b23] placeholder:text-[#61796d] outline-none focus:border-[#5eaf8e] aria-[invalid=true]:border-[#d92d20] aria-[invalid=true]:focus:border-[#d92d20]" type="tel" name="phone" {...invalid("phone", errors.phone)} maxLength={AUDIT_MAX.phone} placeholder="Phone number" value={f.phone} onChange={(e) => setF({ ...f, phone: e.target.value })} required /><FieldError name="phone" message={errors.phone} />
                       </div>
                     </div>
                   </div>

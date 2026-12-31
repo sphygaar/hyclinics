@@ -1,24 +1,31 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 
-const EMPTY = { practice: "", website: "", locality: "", city: "", state: "", postal: "", country: "United States", services: "", competitors: "", fullName: "", email: "", phone: "", bookCall: false, company: "" };
+const EMPTY = { practice: "", website: "", locality: "", city: "", state: "", postal: "", country: "United States", services: "", competitors: "", priorities: "", fullName: "", email: "", phone: "", bookCall: false, company: "" };
 
-/** Longest values the audit API accepts. */
-export const AUDIT_MAX = { practice: 160, website: 200, locality: 50, city: 100, state: 100, postal: 50, services: 1500, competitors: 400, fullName: 100, email: 200, phone: 30 };
+/** Longest values, the same as the audit form on hyclinics.com. The API also caps the whole address at 200. */
+export const AUDIT_MAX = { practice: 150, website: 200, locality: 50, city: 60, state: 50, postal: 10, services: 2000, competitors: 600, priorities: 2000, fullName: 100, email: 120, phone: 25 };
 
 const REQUIRED = {
   practice: "Please enter your practice name.",
+  website: "Please enter your website.",
   locality: "Please enter your locality.",
   city: "Please enter your town or city.",
   state: "Please enter your state.",
   postal: "Please enter your postal / zip code.",
   country: "Please choose your country.",
   services: "Please list the treatments you offer.",
-  competitors: "Please list your top 3–5 competitors.",
+  competitors: "Please list one to three competitors.",
+  priorities: "Please tell us which treatments you’d like to grow.",
   fullName: "Please enter your name.",
   email: "Please enter your email address.",
+  phone: "Please enter your phone number.",
 };
 export type AuditErrors = Partial<Record<keyof typeof REQUIRED, string>>;
+
+const DOMAIN = /^(https?:\/\/)?([a-z0-9-]+\.)+[a-z]{2,}(\/.*)?$/i;
+/** Competitors as typed, one per line, without the blank lines. */
+const competitorLines = (text: string) => text.split(/\r?\n/).map((line) => line.trim()).filter(Boolean);
 
 function check(f: typeof EMPTY): AuditErrors {
   const errors: AuditErrors = {};
@@ -26,6 +33,10 @@ function check(f: typeof EMPTY): AuditErrors {
     if (!f[key].trim()) errors[key] = message;
   }
   if (!errors.email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.email.trim())) errors.email = "Please enter a valid email address.";
+  if (!errors.website && !DOMAIN.test(f.website.trim())) errors.website = "Please enter a web address like yourpractice.com.";
+  if (competitorLines(f.competitors).length > 3) errors.competitors = "Please list up to three competitors, one per line.";
+  const digits = f.phone.replace(/\D/g, "").length;
+  if (!errors.phone && (digits < 7 || digits > 15)) errors.phone = "Please enter a valid phone number.";
   return errors;
 }
 
@@ -67,8 +78,8 @@ export function useAuditForm() {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           practice_name: f.practice, website: f.website, locality: f.locality, city: f.city, region: f.state, postal_code: f.postal,
-          country: f.country, // The console has no competitors field yet, so the answer also travels with the treatments to reach the team.
-          treatments: `${f.services}\n\nTop competitors: ${f.competitors}`, competitors: f.competitors, contact_name: f.fullName, email: f.email, phone: f.phone, wants_call: f.bookCall, company: f.company,
+          country: f.country, treatments: f.services, competitors: competitorLines(f.competitors).join("\n"), priority_treatments: f.priorities,
+          contact_name: f.fullName, email: f.email, phone: f.phone, wants_call: f.bookCall, company: f.company,
         }),
       });
       if (res.ok) {
