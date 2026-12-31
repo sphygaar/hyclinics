@@ -51,14 +51,21 @@ export async function eventTypeUri(): Promise<string> {
   return cachedEventType;
 }
 
-/** Available start times (ISO, UTC) between two instants. Calendly allows at most 31 days per call. */
+/** Available start times (ISO, UTC) between two instants. Calendly allows at most 31 days per call, so longer ranges are fetched in 28-day pieces. */
 export async function availableTimes(startISO: string, endISO: string): Promise<string[]> {
   const et = await eventTypeUri();
-  const q = new URLSearchParams({ event_type: et, start_time: startISO, end_time: endISO });
-  const data = await cal(`/event_type_available_times?${q}`);
-  return ((data.collection || []) as { status: string; start_time: string }[])
-    .filter((s) => s.status === "available")
-    .map((s) => s.start_time);
+  const DAY = 86400000;
+  const end = new Date(endISO).getTime();
+  const pieces: [number, number][] = [];
+  for (let from = new Date(startISO).getTime(); from < end; from += 28 * DAY) pieces.push([from, Math.min(from + 28 * DAY, end)]);
+  const all = await Promise.all(
+    pieces.map(async ([a, b]) => {
+      const q = new URLSearchParams({ event_type: et, start_time: new Date(a).toISOString(), end_time: new Date(b).toISOString() });
+      const data = await cal(`/event_type_available_times?${q}`);
+      return ((data.collection || []) as { status: string; start_time: string }[]).filter((x) => x.status === "available").map((x) => x.start_time);
+    })
+  );
+  return Array.from(new Set(all.flat())).sort();
 }
 
 export async function bookInvitee(p: {

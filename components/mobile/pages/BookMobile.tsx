@@ -35,6 +35,7 @@ export default function BookMobile() {
   const [done, setDone] = useState(false);
   const [busy, setBusy] = useState(false);
   const [bookErr, setBookErr] = useState("");
+  const [reload, setReload] = useState(0); // bumped to fetch the times again, e.g. after a slot was taken
   const [tzLabel, setTzLabel] = useState("");
   const [f, setF] = useState({ first: "", last: "", email: "", phone: "", notes: "" });
 
@@ -49,13 +50,13 @@ export default function BookMobile() {
     if (!ym.y) return;
     let live = true;
     setLoading(true); setLoadErr(""); setSlotsIso([]); setSlot(null); setDay(0);
-    fetch(`/api/calendly/availability?month=${ym.y}-${String(ym.m + 1).padStart(2, "0")}`)
+    fetch(`/api/calendly/availability?month=${ym.y}-${String(ym.m + 1).padStart(2, "0")}`, { cache: "no-store" })
       .then(async (r) => { const j = await r.json(); if (!r.ok) throw new Error(j.error || "failed"); return j.slots as string[]; })
       .then((sl) => { if (live) setSlotsIso(sl); })
       .catch(() => { if (live) setLoadErr("Booking times couldn't be loaded right now. Please try again, or email amy@hygaar.com."); })
       .finally(() => { if (live) setLoading(false); });
     return () => { live = false; };
-  }, [ym]);
+  }, [ym, reload]);
 
   const byDay = useMemo(() => {
     const m: Record<number, string[]> = {};
@@ -95,7 +96,7 @@ export default function BookMobile() {
         body: JSON.stringify({ start: startIso, first: f.first, last: f.last, email: f.email, notes: f.notes, timezone: TZ }),
       });
       const j = await r.json().catch(() => ({}));
-      if (!r.ok) { setBookErr((j.error || "We couldn't book that time. Please try again.") + (j.detail ? ` (${j.detail})` : "")); if (r.status === 409) setStep(1); return; }
+      if (!r.ok) { setBookErr((j.error || "We couldn't book that time. Please try again.") + (j.detail ? ` (${j.detail})` : "")); if (r.status === 409) { setStep(1); setReload((n) => n + 1); } return; }
       window.scrollTo(0, 0);
       setDone(true);
     } catch {
